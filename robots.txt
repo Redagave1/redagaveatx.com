@@ -30,3 +30,5 @@ Sitemap: https://www.redagaveatx.com/sitemap.xml
 
 # AI Knowledge File
 # See https://www.redagaveatx.com/llms.txt for structured business data
+
+Sitemap: https://www.redagaveatx.com/sitemap-images.xml

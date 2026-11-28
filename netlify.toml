@@ -117,6 +117,24 @@
   force = true
 
 [[redirects]]
+  from = "/blog/steel-pergolas-austin-tx.html"
+  to = "/blog/steel-pergolas-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/landscaping-permit-austin-tx.html"
+  to = "/blog/landscaping-permit-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/welded-steel-edging-install-austin-tx.html"
+  to = "/blog/welded-steel-edging-install-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/austin-water-rebates-landscaping-austin-tx.html"
   to = "/blog/austin-water-rebates-landscaping-austin-tx"
   status = 301

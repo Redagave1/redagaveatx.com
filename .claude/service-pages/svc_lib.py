@@ -68,7 +68,7 @@ def build(ROOT, sp):
 </main>"""
     areas = sp.get("areas", ["Austin", "Westlake Hills", "Lakeway", "Barton Creek", "Bee Cave", "Circle C", "Tarrytown", "Cedar Park", "Round Rock", "Pflugerville"])
     service = {"@context": "https://schema.org", "@type": "Service", "name": sp["service_name"], "serviceType": sp["service_type"], "url": url, "image": sp["og_img"],
-               "provider": {"@type": "LandscapeService", "@id": "https://www.redagaveatx.com/#business", "name": "Red Agave Landscape", "url": "https://www.redagaveatx.com",
+               "provider": {"@type": "HomeAndConstructionBusiness", "@id": "https://www.redagaveatx.com/#business", "name": "Red Agave Landscape", "url": "https://www.redagaveatx.com",
                             "telephone": "+15126957566", "areaServed": [{"@type": "City", "name": a} for a in areas]},
                "description": sp["service_desc"]}
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}

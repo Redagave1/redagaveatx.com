@@ -123,6 +123,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/welded-steel-fire-pits-austin-tx.html"
+  to = "/blog/welded-steel-fire-pits-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/steel-pergolas-austin-tx.html"
   to = "/blog/steel-pergolas-austin-tx"
   status = 301

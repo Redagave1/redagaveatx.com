@@ -63,7 +63,6 @@
     <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_6297.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_6345.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_6356.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_6363.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_6683.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_6686.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_6687.webp</image:loc></image:image>
@@ -1336,5 +1335,13 @@
     <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_8345.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_5474.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/IMG_9007.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/welded-steel-fire-pits-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/se-austin-fire-water/24-water-feature-fire-pits-overview-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/se-austin-fire-water/16-floating-fire-pit-curved-steel-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_8339.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/zoom-boulder-fire-pit-obsidian-look-fire-glass-1125.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/IMG_9007.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/se-austin-fire-water/17-fire-pit-burner-pan-boulders-1200.webp</image:loc></image:image>
   </url>
 </urlset>

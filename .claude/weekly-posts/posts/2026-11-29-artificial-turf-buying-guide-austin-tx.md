@@ -41,7 +41,7 @@ A drainage number describes the turf, not your yard. The rate on a spec sheet is
 
 ## Which Turf Does Red Agave Install?
 
-Epic MAX and Ultra Real are our first choices, and Fresh Cut is the third. We like American Syn-Turf because it is American made, because it states its turf is lead free and PFAS free, and because it puts its specs and its warranty in writing.
+Epic MAX and Ultra Real are our first choices, and Fresh Cut is the third. We like American Syn-Turf because it is American made, because it states its turf is lead free and PFAS free, and because it puts its specs and its warranty in writing. Red Agave Landscape is an American Syn-Turf certified installer.
 
 [Epic MAX](https://www.americansynturf.com/epicmax) and [Fresh Cut](https://www.americansynturf.com/freshcut) are AST products. [Ultra Real](https://www.globalsynturf.com/ultra-real-turf) is a Global Syn-Turf product, listed as UltraReal. These are the lines each maker publishes:
 
@@ -112,6 +112,7 @@ The turf, not the labor. AST's [Limited Product Warranty](https://www.americansy
 - **What it covers:** wear of the turf from ultraviolet degradation
 - **Schedule:** 100 percent in years 1 to 8, 50 percent in years 9 to 12, and 25 percent in years 13 to 15
 - **Remedy:** replacement turf or a credit for the affected area. Labor, infill, and installation supplies are the purchaser's cost
+- **Installer:** it does not apply "when the turf is not installed by an AST certified professional installer." Red Agave is an AST certified installer
 - **Left out:** melting from reflection or an outside heat source, deformation from extreme heat, damage caused by dogs, matted or twisted blades, improper installation, and high traffic and sport areas, which have a separate warranty
 - **Owner:** the original purchaser only. It is not transferable
 - **Arizona:** limited to 3 years. No other state has a shorter term
@@ -181,13 +182,13 @@ One that publishes where the turf is made, a written residential warranty, a spe
 Read the spec sheet and the warranty before the price: where it is made, face weight, pile height, blade shape, infill amount, and what the warranty leaves out. Then plan for heat, reflected sun, and your HOA's rule.
 
 ### Which artificial turf does Red Agave install?
-Epic MAX, Ultra Real, and Fresh Cut. Epic MAX and Fresh Cut are American Syn-Turf products. Ultra Real is a Global Syn-Turf product, and it is the turf on our Crestview project in Austin.
+Epic MAX, Ultra Real, and Fresh Cut. Epic MAX and Fresh Cut are American Syn-Turf products, and Red Agave is an American Syn-Turf certified installer. Ultra Real is a Global Syn-Turf product, and it is the turf on our Crestview project in Austin.
 
 ### Is American Syn-Turf lead free and PFAS free?
 AST calls its turf "certified lead-free" and marks the Epic MAX and Fresh Cut spec sheets "LEAD FREE" and "PFAS COMPLIANT." A lab certificate it posts for the Epic Series gives the lead result as "Less than one part per million."
 
 ### What does an artificial turf warranty cover?
-The turf, not the labor. AST's 15-year residential warranty covers wear from ultraviolet degradation at 100 percent in years 1 to 8, 50 percent in years 9 to 12, and 25 percent in years 13 to 15.
+The turf, not the labor. AST's 15-year residential warranty covers wear from ultraviolet degradation at 100 percent in years 1 to 8, 50 percent in years 9 to 12, and 25 percent in years 13 to 15. It applies only when an AST certified installer lays the turf, and Red Agave is one.
 
 ### Does a turf warranty cover melting from window reflection?
 No, under AST's warranty. It leaves out melting from reflection or an outside heat source, and it names windows, vinyl fences, and concrete or stucco walls.

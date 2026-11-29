@@ -35,7 +35,7 @@ The base is the part you never see, and it decides how the turf drains and how l
 
 A lawn where there was none. The lot was bare ground under mature trees, with no grade and no planting. We terraced it into two connected levels and laid turf across both, so the two levels read as one lawn.
 
-- **Turf:** Ultra Real, made by American Synthetic Turf, on a crushed decomposed granite base
+- **Turf:** Ultra Real, made by Global Syn-Turf, on a crushed decomposed granite base
 - **Levels:** two connected terraces
 - **Fire pit:** a black boulder drilled on site, with the gas burner run through the stone
 - **Bench:** a second black boulder, set as a floating bench

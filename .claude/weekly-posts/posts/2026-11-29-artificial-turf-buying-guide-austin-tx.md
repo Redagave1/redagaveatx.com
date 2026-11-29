@@ -16,7 +16,7 @@ related:
   - synthetic-turf-cost-austin-tx | Synthetic Turf Cost in Austin, TX | What drives the price of an artificial turf installation.
   - artificial-turf-vs-real-grass-austin-tx | Artificial Turf vs Real Grass in Austin, TX | Water, heat, upkeep, and where each one belongs in a yard.
 ---
-**The best artificial turf brand is one that publishes four things for the exact product you are buying: where it is made, a written residential warranty, a full spec sheet, and its lead and PFAS statements.** Red Agave Landscape installs three turfs most: Epic MAX, Ultra Real, and Fresh Cut. Epic MAX and Fresh Cut are made by American Syn-Turf (AST), which many people call American Synthetic Turf. AST says its products are "made in the U.S.A, no exceptions," gives residential landscape turf a 15-year limited warranty, and marks both spec sheets "LEAD FREE" and "PFAS COMPLIANT." Every maker fact here comes from that maker's own site or catalog, read on November 29, 2026.
+**The best artificial turf brand is one that publishes four things for the exact product you are buying: where it is made, a written residential warranty, a full spec sheet, and its lead and PFAS statements.** Red Agave Landscape installs three turfs most: Epic MAX, Ultra Real, and Fresh Cut. Epic MAX and Fresh Cut are made by American Syn-Turf (AST), which many people call American Synthetic Turf. Ultra Real is made by Global Syn-Turf (GST). AST says its products are "made in the U.S.A, no exceptions," gives residential landscape turf a 15-year limited warranty, and marks both spec sheets "LEAD FREE" and "PFAS COMPLIANT." Every maker fact here comes from that maker's own site or catalog, read on November 29, 2026.
 
 [[fig images/projects/madison/IMG_8976-800.webp | Artificial turf with a boulder raised above it and a standing boulder, running to concrete pads and a dark gravel court with a boulder fire pit, with two tapered steel planters near the fence, in Crestview, Austin || Ultra Real turf on a yard we built in Crestview, Austin, in 2024.]]
 
@@ -43,26 +43,28 @@ A drainage number describes the turf, not your yard. The rate on a spec sheet is
 
 Epic MAX and Ultra Real are our first choices, and Fresh Cut is the third. We like American Syn-Turf because it is American made, because it states its turf is lead free and PFAS free, and because it puts its specs and its warranty in writing.
 
-[Epic MAX](https://www.americansynturf.com/epicmax) and [Fresh Cut](https://www.americansynturf.com/freshcut) are AST products. These are the lines AST publishes for each:
+[Epic MAX](https://www.americansynturf.com/epicmax) and [Fresh Cut](https://www.americansynturf.com/freshcut) are AST products. [Ultra Real](https://www.globalsynturf.com/ultra-real-turf) is a Global Syn-Turf product, listed as UltraReal. These are the lines each maker publishes:
 
-| Spec | Epic MAX | Fresh Cut |
-|---|---|---|
-| Pile height | 2 inches | 1 5/8 inches |
-| Face weight | 80 oz per square yard | 90 oz per square yard |
-| Total weight | 106 oz per square yard | 116 oz per square yard |
-| Blade shapes | S and Diamond | Mini W |
-| Face colors | Field, Apple, Emerald, and Tan | Field and Emerald |
-| Thatch | Green and tan | Green and tan |
-| Tuft bind, ASTM D1335 | 15+ lb of force | 10+ lb of force |
-| Permeability, ASTM F1551 | 122.3 inches per hour | 145.3 inches per hour |
-| Warranty line | 15-year manufacturer's warranty | 15-year manufacturer's warranty |
+| Spec | Epic MAX | Ultra Real | Fresh Cut |
+|---|---|---|---|
+| Maker | American Syn-Turf | Global Syn-Turf | American Syn-Turf |
+| Pile height | 2 inches | 2 inches | 1 5/8 inches |
+| Face weight | 80 oz per square yard | 65 oz per square yard | 90 oz per square yard |
+| Blade shapes | S and Diamond | Diamond, S, Little S, and W | Mini W |
+| Face colors | Field, Apple, Emerald, and Tan | Field Green, Apple Green, Olive Green, and Light Brown | Field and Emerald |
+| Thatch | Green and tan | Brown and green | Green and tan |
+| Tuft bind, ASTM D1335 | 15+ lb of force | 13+ lb of force | 10+ lb of force |
+| Permeability, ASTM F1551 | 122.3 inches per hour | 91.5 inches per hour | 145.3 inches per hour |
+| Warranty line | 15-year manufacturer's warranty | 15-year manufacturer's warranty | 15-year manufacturer's warranty |
 
-These lines come from the spec sheets for [Epic MAX](https://www.americansynturf.com/images/docs/specs-epic-max-2-24.pdf) and [Fresh Cut](https://www.americansynturf.com/images/docs/spec-sheet-design-fresh-cut-feb-24u.pdf), and from AST's product pages and catalog. Both use PE monofilament blades over a PP curled thatch, and both sheets are marked lead free and PFAS compliant.
+These lines come from the spec sheets for [Epic MAX](https://www.americansynturf.com/images/docs/specs-epic-max-2-24.pdf), [Ultra Real](https://www.globalsynturf.com/images/docs/spec-sheet-design-ultrareal-mar-24u3.pdf), and [Fresh Cut](https://www.americansynturf.com/images/docs/spec-sheet-design-fresh-cut-feb-24u.pdf), and from the makers' product pages and AST's catalog. All three use PE monofilament blades over a PP curled thatch, and all three sheets are marked lead free and PFAS compliant.
 
 - **Epic MAX, for look:** four face colors in two blade shapes over a two-tone thatch. AST counts six colors and three fiber shapes in the blend, and that mix is what reads as a real lawn up close
-- **Epic MAX, for durability:** 80 ounces of face yarn and the highest tuft bind of the two, at 15 pounds of force or more
-- **Fresh Cut:** the denser and the shorter of the two, with 90 ounces of face yarn in a mini W blade. AST's catalog says it "looks like a freshly cut lawn"
-- **Ultra Real:** the turf on our [Crestview project](../projects/madison), shown on this page
+- **Epic MAX, for durability:** 80 ounces of face yarn and the highest tuft bind of the three, at 15 pounds of force or more
+- **Ultra Real:** the turf on our [Crestview project](../projects/madison). Four face colors in four blade shapes over a brown and green thatch, at 65 ounces of face yarn. GST says its S blades give a soft feel and its W blades are built for resilience
+- **Fresh Cut:** the densest and the shortest of the three, with 90 ounces of face yarn in a mini W blade. AST's catalog says it "looks like a freshly cut lawn"
+
+The American Syn-Turf version of Ultra Real is [AST Supreme 60](https://www.americansynturf.com/ast-supreme-60). AST lists it at 1 1/2 inches of pile and 60 ounces of face weight, in W, S, and Diamond blades, and calls it "proudly made in the USA."
 
 [[fig images/projects/madison/IMG_9065-800.webp | Boulder fire pit burning on a square of artificial grass framed in concrete, with a steel planter on turf tiers behind, in Austin ;; images/projects/madison/IMG_9107-800.webp | Black tapered steel planter lit under its rim on stepped tiers of artificial grass edged in steel at dusk in Austin || The same Crestview yard: a square of turf under the boulder fire pit, and turf tiers held by steel.]]
 
@@ -159,8 +161,8 @@ Red Agave Landscape has built in Austin since 2009, with more than 750 projects 
 
 We read each of these on November 29, 2026. Makers change products and terms, so check the current page before you buy.
 
-- American Syn-Turf: the [Epic MAX](https://www.americansynturf.com/epicmax) and [Fresh Cut](https://www.americansynturf.com/freshcut) pages and spec sheets, the [Limited Product Warranty](https://www.americansynturf.com/images/docs/AST_Limited_Product_Warranty_Updated.pdf), the [PFAS page](https://www.americansynturf.com/pfas-free-turf), the [About page](https://www.americansynturf.com/about), the Epic Series lead certificate, and the American Syn-Turf Artificial Grass Catalog
-- Global Syn-Turf: the [About page](https://www.globalsynturf.com/about), the [warranty page](https://www.globalsynturf.com/artificial-grass-warranty), and the [locations page](https://www.globalsynturf.com/locations/)
+- American Syn-Turf: the [Epic MAX](https://www.americansynturf.com/epicmax) and [Fresh Cut](https://www.americansynturf.com/freshcut) pages and spec sheets, the [Limited Product Warranty](https://www.americansynturf.com/images/docs/AST_Limited_Product_Warranty_Updated.pdf), the [PFAS page](https://www.americansynturf.com/pfas-free-turf), the [AST Supreme 60 page](https://www.americansynturf.com/ast-supreme-60), the [About page](https://www.americansynturf.com/about), the Epic Series lead certificate, and the American Syn-Turf Artificial Grass Catalog
+- Global Syn-Turf: the [UltraReal page](https://www.globalsynturf.com/ultra-real-turf) and spec sheet, the [About page](https://www.globalsynturf.com/about), the [warranty page](https://www.globalsynturf.com/artificial-grass-warranty), and the [locations page](https://www.globalsynturf.com/locations/)
 - SYNLawn: [Manufacturing](https://www.synlawn.com/services/manufacturing/) and [Warranty](https://www.synlawn.com/resources/warranty/)
 - TigerTurf: [Technology Behind TigerTurf](https://tigerturf.com/us/technology-behind-tigerturf/) and [Warranty and Certifications](https://tigerturf.com/us/warranty-and-certifications/)
 - ProGreen: [American Manufacturing](https://progreen.com/why-progreen/american-manufacturing/), [Warranty](https://progreen.com/why-progreen/warranty/), and [15 Year Warranty](https://progreen.com/why-progreen/warranty/15-year-warranty/)
@@ -179,7 +181,7 @@ One that publishes where the turf is made, a written residential warranty, a spe
 Read the spec sheet and the warranty before the price: where it is made, face weight, pile height, blade shape, infill amount, and what the warranty leaves out. Then plan for heat, reflected sun, and your HOA's rule.
 
 ### Which artificial turf does Red Agave install?
-Epic MAX, Ultra Real, and Fresh Cut. Epic MAX and Fresh Cut are American Syn-Turf products, and Ultra Real is the turf on our Crestview project in Austin.
+Epic MAX, Ultra Real, and Fresh Cut. Epic MAX and Fresh Cut are American Syn-Turf products. Ultra Real is a Global Syn-Turf product, and it is the turf on our Crestview project in Austin.
 
 ### Is American Syn-Turf lead free and PFAS free?
 AST calls its turf "certified lead-free" and marks the Epic MAX and Fresh Cut spec sheets "LEAD FREE" and "PFAS COMPLIANT." A lab certificate it posts for the Epic Series gives the lead result as "Less than one part per million."

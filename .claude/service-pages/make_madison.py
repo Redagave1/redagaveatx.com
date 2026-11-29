@@ -37,7 +37,7 @@ PLANTS = ["Weeping redbud", "Native sedge", "Variegated cast iron plant", "Gayfe
 
 FAQS = [
  ("What was this backyard before Red Agave built it?",
-  "A bare piece of dirt next to the pool. The ground had a slight slope, so Red Agave terraced it slightly, stepping down to the seating area. The turf is Ultra Real, made by American Synthetic Turf. The pool was already there."),
+  "A bare piece of dirt next to the pool. The ground had a slight slope, so Red Agave terraced it slightly, stepping down to the seating area. The turf is Ultra Real, made by Global Syn-Turf. The pool was already there."),
  ("What are the V-shaped steel planters, and how are they lit?",
   "They are tapered steel planters, and there are two of them. Each one has a light in its upper rim and a cutout with a second low voltage light. The COB lights are BTF. Each planter sits on two turf steps."),
  ("How does the boulder fire pit float?",
@@ -59,7 +59,7 @@ SPEC = {
  "desc": "Crestview, Austin backyard by Red Agave: terraced turf, two lit tapered steel planters, a floating boulder fire pit and bench, and marbled concrete.",
  "og_title": "Madison: Floating Boulder Fire Pit and Tapered Steel Planters | Red Agave",
  "headline": "Madison: Floating Boulder Fire Pit, Tapered Steel Planters, and Terraced Turf in Crestview, Austin, TX",
- "schema_desc": "A bare piece of dirt next to an existing pool in Crestview, Austin, terraced slightly down to the seating area and finished in Ultra Real turf by American Synthetic Turf. Two tapered steel planters, each on two turf steps, each with a light in its upper rim and a cutout with a second low voltage light. A floating fire pit made from a black diamond boulder, drilled and mounted on an oil field pipe that carries the gas line, with mirrors mounted under the boulder and the top carved out and filled with fire glass that looks like obsidian. A floating bench, also with mirrors under it. Smooth concrete with a marbling effect, formed with 1/4-inch by 4-inch steel that remains in place. BTF COB lights, low voltage lighting, and a deck stained with Ready Seal. Planted with weeping redbud, native sedge, variegated cast iron plant, gayfeather, Japanese yews, Japanese maple, cherry laurel, ferns, and philodendron. Designed and built by Red Agave Landscape in 2024.",
+ "schema_desc": "A bare piece of dirt next to an existing pool in Crestview, Austin, terraced slightly down to the seating area and finished in Ultra Real turf by Global Syn-Turf. Two tapered steel planters, each on two turf steps, each with a light in its upper rim and a cutout with a second low voltage light. A floating fire pit made from a black diamond boulder, drilled and mounted on an oil field pipe that carries the gas line, with mirrors mounted under the boulder and the top carved out and filled with fire glass that looks like obsidian. A floating bench, also with mirrors under it. Smooth concrete with a marbling effect, formed with 1/4-inch by 4-inch steel that remains in place. BTF COB lights, low voltage lighting, and a deck stained with Ready Seal. Planted with weeping redbud, native sedge, variegated cast iron plant, gayfeather, Japanese yews, Japanese maple, cherry laurel, ferns, and philodendron. Designed and built by Red Agave Landscape in 2024.",
  "schema_images": [D + "floating-boulder-fire-pit-tapered-planter-share.webp", D + "IMG_9096.webp", D + "IMG_9007.webp"],
  "share": D + "floating-boulder-fire-pit-tapered-planter-share.webp",
  "area": "Crestview, Austin, TX",
@@ -75,7 +75,7 @@ SPEC = {
  "h2": "Bare dirt by the pool. Now turf, steel, and fire.",
  "pulse": "Turf &middot; Steel &middot; Boulder &middot; Concrete",
  "paras": [
-  'Red Agave Landscape designed and built this backyard in Crestview, Austin, in 2024: a slightly terraced yard in <a href="../services/turf-installation-austin-tx">artificial turf</a>, with two lit tapered steel planters, a floating boulder fire pit, a floating bench, and marbled concrete formed in steel. It started as a bare piece of dirt next to the pool. The ground had a slight slope, so we terraced it slightly, stepping down to the seating area. The turf is Ultra Real, made by American Synthetic Turf.',
+  'Red Agave Landscape designed and built this backyard in Crestview, Austin, in 2024: a slightly terraced yard in <a href="../services/turf-installation-austin-tx">artificial turf</a>, with two lit tapered steel planters, a floating boulder fire pit, a floating bench, and marbled concrete formed in steel. It started as a bare piece of dirt next to the pool. The ground had a slight slope, so we terraced it slightly, stepping down to the seating area. The turf is Ultra Real, made by Global Syn-Turf.',
   'There are two <a href="../services/custom-planters-austin-tx">tapered steel planters</a>, each shaped like a V. Each one sits on two turf steps. Each has a light in its upper rim, and a cutout in the steel with a second low voltage light. The COB lights are BTF, and the <a href="../services/landscape-lighting-austin-tx">lighting</a> in this yard is low voltage. A weeping redbud grows in each planter.',
   'The <a href="../services/fire-pits-austin-tx">fire pit</a> is a black diamond boulder. The owner of Red Agave drilled a hole in the bottom of the boulder and mounted it on an oil field pipe. Mirrors are mounted under the boulder, so it looks like it is floating. The gas line goes through the pipe. A hole was drilled through the boulder for the gas line. The top was carved out and filled with fire glass that looks like obsidian. A second boulder floats above the turf as a bench, with mirrors mounted under it as well.',
   'The <a href="../services/marbled-concrete-patios-austin-tx">concrete</a> was finished smooth with a marbling effect. It is formed with 1/4-inch by 4-inch steel, and the steel remains in place. The planting is weeping redbud, native sedge, variegated cast iron plant, gayfeather, Japanese yews, Japanese maple, cherry laurel, ferns, and philodendron. The deck is stained with Ready Seal.',
@@ -124,7 +124,7 @@ SPEC = {
  "bp": {
   "title": "The <em>blueprint</em>.",
   "chapters": [
-   ("01 / Ground", "Turf + Terraces", ["Bare piece of dirt next to the pool", "Slight slope", "Slight terracing down to the seating area", "Ultra Real artificial turf", "Made by American Synthetic Turf"]),
+   ("01 / Ground", "Turf + Terraces", ["Bare piece of dirt next to the pool", "Slight slope", "Slight terracing down to the seating area", "Ultra Real artificial turf", "Made by Global Syn-Turf"]),
    ("02 / Steel", "Tapered Planters", ["Two tapered steel planters", "V shape", "Light in the upper rim", "Cutout with a second low voltage light", "Each on two turf steps"]),
    ("03 / Fire", "Floating Fire Pit", ["Black diamond boulder", "Hole drilled in the bottom", "Mounted on an oil field pipe", "Mirrors mounted under the boulder", "Gas line through the pipe", "Hole drilled through the boulder for the gas line", "Top carved out", "Fire glass that looks like obsidian"]),
    ("04 / Stone", "Floating Bench", ["Floating bench", "Mirrors mounted under the bench"]),
@@ -152,3 +152,12 @@ SPEC = {
 }
 
 build(ROOT, SPEC)
+
+# The landscape design link at the end of the last FAQ answer is visible text only (it was added to the built page on
+# 2026-11-28). proj_lib escapes FAQ answers, so the link is put back here after every build; the data block keeps the plain answer.
+_p = os.path.join(ROOT, "projects", "madison.html")
+_h = open(_p, encoding="utf-8").read()
+_old = 'and the CAD plan is included.</div>'
+_new = 'and the CAD plan is included. See <a href="../services/landscape-design-austin-tx">how our landscape designer works</a>.</div>'
+assert _h.count(_old) == 1, _h.count(_old)
+open(_p, "w", encoding="utf-8").write(_h.replace(_old, _new))

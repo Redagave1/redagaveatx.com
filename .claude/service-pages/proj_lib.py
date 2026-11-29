@@ -25,7 +25,7 @@ SITE = "https://www.redagaveatx.com"
 BANNED = ["bare steel", "raw steel", "—", "&mdash;", "–", "&ndash;", " may ", " might ", "not sure", "uncertain", "we think", "probably",
           "it depends", "perhaps", "possibly", "likely", " seems ", "appears to", "subcontract", "butcher", "design fee", "$", "Corten",
           "neighbor", "Southern Love", "Google Business", "warranty", "Blazyk", "Hopeland", "Flycatcher", "Fly Catcher", "Axehandle",
-          "Dormarion", "Riverview", "Madison", "Ulit", "Silhouette", "Allison"]
+          "Dormarion", "Riverview", "Madison", "Ulit", "Allison"]
 # pages built by the scripts in this folder; a link to one of these is allowed before the file exists
 PLANNED = {"southeast-austin-water-feature", "south-austin-screened-room", "east-austin-steel-edging-boulders",
            "pool-ipe-deck-bamboo-screen", "boulder-stream-steel-fire-trough", "courtyard-stream-japanese-maple",

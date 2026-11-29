@@ -1161,6 +1161,12 @@
   force = true
 
 [[redirects]]
+  from = "/projects/silhouette"
+  to = "/projects/southeast-austin-water-feature"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/projects/south-austin-screened-room.html"
   to = "/projects/south-austin-screened-room"
   status = 301

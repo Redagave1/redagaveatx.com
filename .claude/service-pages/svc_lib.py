@@ -3,7 +3,7 @@ import re, json, html, os
 
 H3 = 'style="font-family:\'Montserrat\',sans-serif;font-size:17px;font-weight:600;color:var(--cream);margin:32px 0 12px"'
 BANNED = ["bare steel", "—", "&mdash;", " may ", " might ", "not sure", "uncertain", "we think", "probably", "it depends", "subcontract", "butcher",
-          "design fee", "$", "Corten", "neighbor", "Southern Love", "Blazyk", "Hopeland", "Flycatcher", "Axehandle", "Silhouette", "Allison"]
+          "design fee", "$", "Corten", "neighbor", "Southern Love", "Blazyk", "Hopeland", "Flycatcher", "Axehandle", "Allison"]
 
 def fig(items, cap, wide=False):
     """wide=True keeps a pair of landscape photos at 4:3 instead of cropping them to 3:4."""

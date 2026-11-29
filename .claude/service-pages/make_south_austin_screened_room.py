@@ -121,7 +121,7 @@ SPEC = {
   ("../blog/patio-cover-permit-austin-tx", "Patio cover permits"),
   ("../contact", "Free consultation"),
  ],
- "next": {"href": "southeast-austin-water-feature", "eb": "Next / 10", "title": "Fire and <em>Water.</em>",
+ "next": {"href": "southeast-austin-water-feature", "eb": "Next / 10", "title": "<em>Silhouette.</em>",
           "im": IM("Round raised water feature with a curved steel fire pit burning in front and a steel planter behind, at dusk in Southeast Austin",
                    (SE + "24-water-feature-fire-pits-overview-800.webp", 800), (SE + "24-water-feature-fire-pits-overview-1200.webp", 1200))},
 }

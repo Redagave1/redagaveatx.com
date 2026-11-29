@@ -15,7 +15,7 @@ SITE = "https://www.redagaveatx.com"
 HERE = os.path.dirname(os.path.abspath(__file__))
 BANNED = ["bare steel", "raw steel", "—", "&mdash;", " may ", " might ", "not sure", "uncertain", "we think", "probably", "it depends",
           "subcontract", "butcher", "design fee", "$", "Corten", "neighbor", "Southern Love", "Cutters", "Blazyk", "Hopeland", "Flycatcher",
-          "Fly Catcher", "Axehandle", "Dormarion", "Riverview", "Madison", "Ulit", "Silhouette", "Allison"]
+          "Fly Catcher", "Axehandle", "Dormarion", "Riverview", "Madison", "Ulit", "Allison"]
 KNOWN = set()   # slugs being built in this run (a page may link to one that is written after it)
 e = lambda x: html.escape(x, quote=True)
 ld = lambda d: '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"

@@ -217,5 +217,5 @@ HOA approval guides (Jensen asked 2026-11-25, from a pasted outside review's ide
 
 Artificial turf buying guide (Jensen asked 2026-11-29: compare turf companies; Red Agave likes American Synthetic Turf's Epic Max, Ultra Real and Fresh Cut). Every maker fact was read from the maker's own site on 2026-11-29, or from the American Syn-Turf catalog Jensen sent the same day. Held until Jensen answers:
 - **Ultra Real (answered 2026-11-29):** Jensen: "ultra real is 65oz. The american branded version goes by ast supreme 60". Ultra Real is Global Syn-Turf's UltraReal; its specs are now on the guide, and the maker name was corrected on Madison, featured, llms.txt, Hopeland, Round Rock, the turf service page and the install guide.
-- **The warranty's installer condition is left off the page.** American Syn-Turf's warranty does not apply when the turf is not installed by "an AST certified professional installer". Add it once Jensen says whether Red Agave is one.
+- **Certified installer (answered 2026-11-29):** Jensen: "yes we are certified". The warranty's installer condition and the certification are on the guide, the turf service page and llms.txt.
 - **No infill numbers.** The spec sheets say 1.0 lb per square foot; the catalog recommends 3 lb (Epic Max) and 2 lb (Fresh Cut).

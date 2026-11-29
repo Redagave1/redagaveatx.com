@@ -95,7 +95,7 @@ Yes. Artificial grass reaches 140 to 160 degrees in direct sun without a cool in
 
 15 to 25 years in Texas, when the fiber is UV-stabilized. Cheaper turf can break down within 5 to 8 years. Base preparation and drainage decide the rest, which is why the four steps above start with the ground and end with the grass.
 
-For what drives the price, see our [synthetic turf cost guide](synthetic-turf-cost-austin-tx). Every Red Agave project starts with a free consultation, and the CAD plan is included.
+For what drives the price, see our [synthetic turf cost guide](synthetic-turf-cost-austin-tx). To compare brands, warranties, and spec sheets, see our [artificial turf buying guide](artificial-turf-buying-guide-austin-tx). Every Red Agave project starts with a free consultation, and the CAD plan is included.
 
 ## FAQ: Questions We Hear
 

@@ -4,9 +4,10 @@
 Run from the repo root after adding pages or photos:
     python3 .claude/geo-plan/build_image_sitemap.py
 Every page URL in sitemap.xml is listed with the photos that page shows.
-The gallery loads its photos by script, so its list is read from the IMAGES array.
+The gallery's photo tiles are real <img> tags, written by build_gallery_tiles.py.
 """
 import os, re, sys
+from urllib.parse import quote, unquote
 from xml.sax.saxutils import escape
 
 SITE = 'https://www.redagaveatx.com'
@@ -38,7 +39,7 @@ def images_for(f):
         s = re.search(r'\bsrc="([^"]+)"', tag)
         if not s:
             continue
-        src = s.group(1)
+        src = unquote(s.group(1))   # file names with spaces or brackets are percent-encoded in the HTML
         if any(k in src for k in SKIP) or src.startswith('http') or "'" in src:
             continue
         path = src.lstrip('/') if src.startswith('/') else os.path.normpath(os.path.join(os.path.dirname(f), src))
@@ -72,7 +73,7 @@ def main():
         pages += 1; total += len(imgs)
         lines.append('  <url><loc>%s</loc>' % escape(u))
         for p in imgs:
-            lines.append('    <image:image><image:loc>%s/%s</image:loc></image:image>' % (SITE, escape(p.replace(' ', '%20'))))
+            lines.append('    <image:image><image:loc>%s/%s</image:loc></image:image>' % (SITE, escape(quote(p))))
         lines.append('  </url>')
     lines.append('</urlset>')
     open('sitemap-images.xml', 'w', encoding='utf-8').write('\n'.join(lines) + '\n')

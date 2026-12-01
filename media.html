@@ -311,15 +311,15 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
   var YT_CHANNEL = 'UCW_zBL9s7D1fptQC2cwLF4g';
 
   var IG_POSTS = [
-    { img: 'images/gallery/DSC03875.webp',  url: 'https://www.instagram.com/redagaveatx/' },
-    { img: 'images/gallery/IMG_8182.webp',  url: 'https://www.instagram.com/redagaveatx/' },
-    { img: 'images/gallery/DSC04001.webp',  url: 'https://www.instagram.com/redagaveatx/' },
-    { img: 'images/gallery/IMG_0990.webp',  url: 'https://www.instagram.com/redagaveatx/' },
-    { img: 'images/gallery/IMG_2706.webp',  url: 'https://www.instagram.com/redagaveatx/' },
-    { img: 'images/gallery/IMG_6284.webp',  url: 'https://www.instagram.com/redagaveatx/' },
-    { img: 'images/gallery/IMG_3861.webp',  url: 'https://www.instagram.com/redagaveatx/' },
-    { img: 'images/gallery/DSC04042.webp',  url: 'https://www.instagram.com/redagaveatx/' },
-    { img: 'images/gallery/IMG_5448.webp',  url: 'https://www.instagram.com/redagaveatx/' },
+    { img: 'images/gallery/DSC03875-600.webp', alt: 'Square limestone block fire pit with a smooth cap in black gravel, with a pale gravel path and a row of concrete pads along a wood fence behind, in Austin', url: 'https://www.instagram.com/redagaveatx/' },
+    { img: 'images/gallery/IMG_8182-600.webp', alt: 'Boulder pond with mist rising from the rocks on the left, ferns and grasses in a steel-edged bed, and a steel fire pit burning behind at dusk, in Austin', url: 'https://www.instagram.com/redagaveatx/' },
+    { img: 'images/gallery/DSC04001-600.webp', alt: 'Large concrete pads with dark gravel joints in the foreground leading to a small wood deck with white cushioned chairs under trees, a hanging wicker chair at right, in Austin', url: 'https://www.instagram.com/redagaveatx/' },
+    { img: 'images/gallery/IMG_0990-600.webp', alt: 'Rusted steel corner bed with a yellow-flowering groundcover, a young palm, a large pale agave and purple fountain grass in gravel in front of a white house, in Austin', url: 'https://www.instagram.com/redagaveatx/' },
+    { img: 'images/gallery/IMG_2706-600.webp', alt: 'Wide flagstone steps with smooth concrete risers climbing through turf to a horizontal cedar fence and gate, in strong afternoon sun and shadow, in Austin', url: 'https://www.instagram.com/redagaveatx/' },
+    { img: 'images/gallery/IMG_6284-600.webp', alt: 'Courtyard stream in Austin seen from above, with boulders, dark crushed rock, a Japanese maple, ferns, purple-leaved plants, and bright green grasses, beside a wood wall and a glass wall', url: 'https://www.instagram.com/redagaveatx/' },
+    { img: 'images/gallery/IMG_3861-600.webp', alt: 'Walk of large dark pads set in white gravel crossing tan gravel to raised landings at a glass-fronted building with blue steel columns and cactus planters, in Austin', url: 'https://www.instagram.com/redagaveatx/' },
+    { img: 'images/gallery/DSC04042-600.webp', alt: 'Wood rocking chair on an ipe deck beside a dark pool with pale coping, with loungers and a bamboo screen behind, in Austin', url: 'https://www.instagram.com/redagaveatx/' },
+    { img: 'images/gallery/IMG_5448-600.webp', alt: 'Patio of large dark stone slabs with grey gravel joints, clumps of grasses along a steel-edged raised lawn and a black horizontal slat fence behind, in Austin', url: 'https://www.instagram.com/redagaveatx/' },
   ];
 
   var grid = document.getElementById('yt-grid');
@@ -360,11 +360,12 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
     var img = document.createElement('img');
     img.alt = safeTitle;
     img.loading = 'lazy';
+    // phones and small cards get the 480 pixel thumbnail; the 1280 pixel one is for wide screens
     var thumbSteps = [
-      'https://img.youtube.com/vi/'+id+'/maxresdefault.jpg',
       'https://img.youtube.com/vi/'+id+'/hqdefault.jpg',
       'https://img.youtube.com/vi/'+id+'/mqdefault.jpg'
     ];
+    if (!isShort && window.innerWidth > 1024) thumbSteps.unshift('https://img.youtube.com/vi/'+id+'/maxresdefault.jpg');
     var thumbIdx = 0;
     img.src = thumbSteps[thumbIdx];
     img.onerror = function() { if (++thumbIdx < thumbSteps.length) this.src = thumbSteps[thumbIdx]; };
@@ -465,7 +466,11 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
       live.appendChild(f);
     }
     var io = new IntersectionObserver(function(en){ if (en[0].isIntersecting) { io.disconnect(); mount(); } }, {rootMargin: '400px 0px'});
-    io.observe(live);
+    // The embed is several megabytes, so it waits for the visitor's first scroll, touch, key or pointer move.
+    // Until then the photo grid below it shows.
+    var evs = ['scroll','touchstart','pointerdown','pointermove','keydown'];
+    function arm(){ evs.forEach(function(ev){ window.removeEventListener(ev, arm); }); io.observe(live); }
+    evs.forEach(function(ev){ window.addEventListener(ev, arm, {passive:true}); });
   })();
 
   // ── Instagram static grid (fallback) ─────────────────────
@@ -478,7 +483,7 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
       a.rel = 'noopener';
       a.className = 'ig-card';
       a.setAttribute('aria-label', 'View on Instagram');
-      a.innerHTML = '<img src="'+post.img+'" alt="Red Agave Landscape" loading="lazy">'
+      a.innerHTML = '<img src="'+post.img+'" alt="'+post.alt.replace(/"/g,'&quot;')+'" loading="lazy" decoding="async" width="600" height="450">'
         +'<div class="ig-card-ov">'
         +'<svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect x="1" y="1" width="30" height="30" rx="7" stroke="rgba(240,234,214,0.8)" stroke-width="1.5"/><rect x="8" y="8" width="16" height="16" rx="4" stroke="rgba(240,234,214,0.8)" stroke-width="1.5"/><circle cx="16" cy="16" r="4" stroke="rgba(240,234,214,0.8)" stroke-width="1.5"/><circle cx="23" cy="9" r="1.2" fill="rgba(240,234,214,0.8)"/></svg>'
         +'</div>';

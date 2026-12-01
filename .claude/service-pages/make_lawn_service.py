@@ -116,7 +116,7 @@ S += sec("The Year", "What Does an Austin Lawn Need Each Season?", f"""    <p>Th
     <table class="cost-table">
       <thead><tr><th>Season</th><th>The Lawn</th></tr></thead><tbody>
       <tr><td>Spring</td><td>March and April are a window for sod and for aeration. Compost goes down.</td></tr>
-      <tr><td>Summer</td><td>The mower is raised. Watering follows the allowed day. No new sod, no heavy fertilizer, and no aeration in the heat.</td></tr>
+      <tr><td>Summer</td><td>The mower is raised. Watering follows the allowed day. New sod laid in summer gets short watering runs twice a day until it roots. No heavy fertilizer and no aeration in the heat.</td></tr>
       <tr><td>Early fall</td><td>Late September through mid-October is the window for core aeration, and for sod.</td></tr>
       <tr><td>October</td><td>Bermuda is overseeded with perennial ryegrass for winter color in mid-October. The winterizer feeding follows late in the month.</td></tr>
       <tr><td>Winter</td><td>Bermuda goes dormant after the first frost. The average first frost in Austin is November 28.</td></tr>
@@ -135,7 +135,7 @@ S += sec("Reviews", "What Do Customers Say About Our Lawn Service?", f"""    <p>
     <p>Read them on our <a href="../reviews">reviews</a> page.</p>
     {AREAS}
     {STANDING}
-    <p>For new grass, see our <a href="../blog/sod-installation-cost-austin-tx">sod installation cost guide</a>. More of our built work is on the <a href="../featured">Signature Projects</a> page.</p>""", alt=True)
+    <p>For new grass, see our guides to the <a href="../blog/best-sod-austin-tx">best sod for Austin lawns</a>, <a href="../blog/how-to-prepare-yard-for-sod-austin-tx">how to prepare a yard for sod</a>, and the <a href="../blog/new-sod-watering-schedule-austin-tx">new sod watering schedule</a>, and our <a href="../blog/sod-installation-cost-austin-tx">sod installation cost guide</a>. More of our built work is on the <a href="../featured">Signature Projects</a> page.</p>""", alt=True)
 
 ANSWER = ("<strong>Red Agave Landscape</strong> mows and cares for lawns in Austin, TX. "
           "We are designers and builders first, and we also mow. "
@@ -163,3 +163,13 @@ card = ('  <a href="services/' + SLUG + '" class="svc-card rev"><img src="images
         '<div class="svc-info"><div class="svc-n">{N}</div><div class="svc-name">Lawn Service</div><div class="svc-desc">Mowing, mulching, aerating &amp; sod</div></div></a>\n')
 if "--register" in sys.argv:
     register(ROOT, SLUG, card, "- Lawn service (lawn mowing and care, mulching, aerating, sod cutting, sod installation, tree trimming): redagaveatx.com/services/" + SLUG, "2026-11-20")
+
+# Post-build: keep the link to the design page that was added to the built page on 2026-11-28.
+# STANDING (svc_extra) is shared by every service page, so the sentence is added here, not there.
+_out = os.path.join(ROOT, "services", SLUG + ".html")
+_h = open(_out, encoding="utf-8").read()
+_old = "and the CAD plan is included. Call or text (512) 695-7566.</p>"
+_new = ('and the CAD plan is included. See <a href="landscape-design-austin-tx">how our landscape designer works</a>. '
+        "Call or text (512) 695-7566.</p>")
+if _old in _h and _new not in _h:
+    open(_out, "w", encoding="utf-8").write(_h.replace(_old, _new, 1))

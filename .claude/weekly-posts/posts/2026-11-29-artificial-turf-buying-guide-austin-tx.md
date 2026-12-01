@@ -37,7 +37,7 @@ By what the maker puts in writing. A sample shows how turf looks and feels. The 
 
 Taller is not always better. AST's product pages say a taller pile feels softer and springs back less after impact.
 
-A drainage number describes the turf, not your yard. The rate on a spec sheet is water passing through the turf itself. The base under it decides how the yard drains, and our [installation guide](artificial-grass-installation-austin-tx) shows what goes there.
+A drainage number describes the turf, not your yard. The rate on a spec sheet is water passing through the turf itself. The base under it decides how the yard drains, and our [installation guide](artificial-grass-installation-austin-tx) shows what goes there. After the turf is down, our [artificial turf care guide](artificial-turf-care-austin-tx) covers rinsing, pet odor, and infill.
 
 ## Which Turf Does Red Agave Install?
 

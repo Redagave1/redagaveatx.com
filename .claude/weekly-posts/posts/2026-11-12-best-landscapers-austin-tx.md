@@ -74,7 +74,7 @@ Then ask to see the work. A company that has built a lot can show a lot:
 
 ## What Should Be on Paper Before You Sign?
 
-The plan, the materials, and the numbers. At Red Agave you approve materials, plants, and every detail in writing, with an itemized quote, before construction starts. We bring material and color samples, and you approve every selection before we order.
+The plan, the materials, and the numbers. At Red Agave you approve materials, plants, and every detail in writing, with an itemized quote, before construction starts. Our guide to [comparing outdoor living bids](outdoor-living-contractor-austin-tx) shows what each line of a bid should name. We bring material and color samples, and you approve every selection before we order.
 
 Every Red Agave project starts with a free consultation, and the CAD plan is included. For more questions to ask, see our guide on [how to choose a landscaper in Austin](how-to-choose-landscaper-austin-tx).
 

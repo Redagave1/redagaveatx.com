@@ -117,6 +117,36 @@
   force = true
 
 [[redirects]]
+  from = "/blog/artificial-turf-care-austin-tx.html"
+  to = "/blog/artificial-turf-care-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/outdoor-living-contractor-austin-tx.html"
+  to = "/blog/outdoor-living-contractor-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/best-sod-austin-tx.html"
+  to = "/blog/best-sod-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/new-sod-watering-schedule-austin-tx.html"
+  to = "/blog/new-sod-watering-schedule-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-to-prepare-yard-for-sod-austin-tx.html"
+  to = "/blog/how-to-prepare-yard-for-sod-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/artificial-turf-buying-guide-austin-tx.html"
   to = "/blog/artificial-turf-buying-guide-austin-tx"
   status = 301

@@ -117,6 +117,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/plants-around-a-fire-pit-austin-tx.html"
+  to = "/blog/plants-around-a-fire-pit-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/artificial-turf-care-austin-tx.html"
   to = "/blog/artificial-turf-care-austin-tx"
   status = 301

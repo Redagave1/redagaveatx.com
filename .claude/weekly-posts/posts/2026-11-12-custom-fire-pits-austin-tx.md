@@ -72,7 +72,7 @@ See our [custom fire pits](../services/fire-pits-austin-tx) page, our notes on [
 
 Gas. The curved fire pit has a custom burner and burns over dark fire glass. The square pan has a ring burner.
 
-Our guide to [gas and wood fire pits](gas-vs-wood-fire-pit-austin-tx) compares the two for Austin yards, including what a burn ban means for each.
+Our guide to [gas and wood fire pits](gas-vs-wood-fire-pit-austin-tx) compares the two for Austin yards, including what a burn ban means for each. For the planting, see what we put [around three of our fire pits](plants-around-a-fire-pit-austin-tx) and what the City says about plants near a flame.
 
 ## What Did We Build?
 

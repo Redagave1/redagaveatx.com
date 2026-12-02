@@ -115,3 +115,87 @@ Austin, Texas
 512-695-7566
 https://www.redagaveatx.com
 ```
+
+## Hopeland, prepared 2026-12-02 (not sent)
+
+Jensen, 2026-12-02: "just use the description from the website". Text below is the Hopeland project page's own description (design intent, takeoff and plan sections), put in the first person. 14 full-size photos (2400 x 3200, location data removed) are in `~/Desktop/Red Agave Press/Hopeland/` with both emails as text files; the zip is `press/red-agave-hopeland-photos.zip` (26 MB, not committed until Jensen says yes). Neither site asks for exclusive projects. Waiting on Jensen's yes to send.
+
+### Email to Homedit (Hopeland)
+
+```
+To: contact@homedit.com
+Subject: Project Submission – Hopeland, Circle C backyard by Red Agave Landscape
+
+Hello Homedit team,
+
+I own Red Agave Landscape, a landscape design and build company in Austin, Texas. I would like to submit another of our residential projects, Hopeland, for a feature on Homedit.
+
+Project: Hopeland
+Location: Circle C, Austin, Texas
+Design and build: Red Agave Landscape
+Photo credit: Red Agave Landscape
+Photos: 14 JPEGs, 2400 x 3200 px
+Download link (zip file, 26 MB): https://www.redagaveatx.com/press/red-agave-hopeland-photos.zip
+Website: https://www.redagaveatx.com
+Project page and design plan: https://www.redagaveatx.com/projects/hopeland
+
+Description
+
+Hopeland is a backyard in Circle C, in Austin, Texas, finished in 2024. The yard came to us at the end of its life: a failing flagstone patio, a sun-bleached pergola, and dirt where the lawn had given up. Most landscapers would have demoed it. We didn't lift a single stone. We built the new yard directly over the bones of the old one.
+
+Dekorators 'Sea Salt' composite decking covers the old flagstone in one continuous plane. The original pergola was reframed and capped with custom-cut steel triangles that throw geometric shadows across the deck through a Texas afternoon. Two oversized steps drop into the yard, and the lower one carries a hand-set boulder fire pit in front of the cabana.
+
+Geometric poured-concrete pavers, cut on the diagonal, thread through Global Syn-Turf 'Ultra Real' turf, with river rock in the joints and native limestone boulders cast directly into the pour. Cantilevered steel planters trace the perimeter, each with COB strip lighting under the rim, and poured concrete curbs hold the line.
+
+We drew the yard on our own plan before the build. The plan set out the main deck off the house, the two deck steps, a square deck with the fire pit at its center, and the diagonal pavers. The plan is shown on the project page. The yard was built by our own crew.
+
+I am glad to send more photos or details.
+
+Thank you,
+
+Jensen Mehrens
+Red Agave Landscape
+Austin, Texas
+512-695-7566
+https://www.redagaveatx.com
+```
+
+### Email to One Kindesign (Hopeland)
+
+```
+To: admin@onekindesign.com
+Subject: Project submission: Hopeland, an Austin backyard with a steel triangle pergola
+
+Hello One Kindesign team,
+
+I own Red Agave Landscape, a landscape design and build company in Austin, Texas. I would like to submit another of our projects, Hopeland, for a feature.
+
+Project: Hopeland
+Location: Circle C, Austin, Texas
+Design and build: Red Agave Landscape
+Photo credit: Red Agave Landscape
+Photos: 14 JPEGs, 2400 x 3200 px
+Download link (zip file, 26 MB): https://www.redagaveatx.com/press/red-agave-hopeland-photos.zip
+Website: https://www.redagaveatx.com
+Project page and design plan: https://www.redagaveatx.com/projects/hopeland
+
+Description
+
+Hopeland is a backyard in Circle C, in Austin, Texas, finished in 2024. The yard came to us at the end of its life: a failing flagstone patio, a sun-bleached pergola, and dirt where the lawn had given up. Most landscapers would have demoed it. We didn't lift a single stone. We built the new yard directly over the bones of the old one.
+
+Dekorators 'Sea Salt' composite decking covers the old flagstone in one continuous plane. The original pergola was reframed and capped with custom-cut steel triangles that throw geometric shadows across the deck through a Texas afternoon. Two oversized steps drop into the yard, and the lower one carries a hand-set boulder fire pit in front of the cabana.
+
+Geometric poured-concrete pavers, cut on the diagonal, thread through Global Syn-Turf 'Ultra Real' turf, with river rock in the joints and native limestone boulders cast directly into the pour. Cantilevered steel planters trace the perimeter, each with COB strip lighting under the rim, and poured concrete curbs hold the line.
+
+We drew the yard on our own plan before the build. The plan set out the main deck off the house, the two deck steps, a square deck with the fire pit at its center, and the diagonal pavers. The plan is shown on the project page. The yard was built by our own crew.
+
+I am glad to send more photos or details.
+
+Thank you,
+
+Jensen Mehrens
+Red Agave Landscape
+Austin, Texas
+512-695-7566
+https://www.redagaveatx.com
+```

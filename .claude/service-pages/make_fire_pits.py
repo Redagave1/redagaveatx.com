@@ -75,7 +75,7 @@ S += sec("Built Work", "What Kinds of Fire Pits Does Red Agave Build?", f"""    
     {fig([I(P + "hopeland/IMG_9652-800.webp", "Low deck platform with a boulder fire pit and light under its edge, with small lights set in river rock, in Circle C, Austin"),
           I(P + "axehandle/IMG_8512.webp", "Square steel fire pit turned like a diamond, seen from above with flames over volcanic rock, among granite boulders, ferns, and river rock beside concrete pads, in Pearson Ranch, Northwest Austin")],
          "Left: a boulder fire pit on a deck platform in Circle C. Right: a welded steel fire pit among boulders in Pearson Ranch.")}
-    <p>More on how these are made is in our post on <a href="../blog/welded-steel-fire-pits-austin-tx">welded steel and boulder fire pits</a>, and one yard is shown from plan to finish in <a href="../blog/custom-fire-pits-austin-tx">custom fire pits in Austin</a>.</p>""")
+    <p>More on how these are made is in our post on <a href="../blog/welded-steel-fire-pits-austin-tx">welded steel and boulder fire pits</a>, the Crestview boulder is taken part by part in <a href="../blog/floating-boulder-fire-pit-austin-tx">how a floating boulder fire pit is built</a>, and one yard is shown from plan to finish in <a href="../blog/custom-fire-pits-austin-tx">custom fire pits in Austin</a>.</p>""")
 
 S += sec("Materials", "What Are Our Fire Pits Made Of?", f"""    <p>Steel, stone, and concrete, with a burner made for each one.</p>
     <ul>

@@ -9,6 +9,7 @@ FACT NOTE: every build detail is the owner's, taken from the project pages and p
 in a deck step, Pearson Ranch steel fire pit, Cedar Creek, Southeast Austin). Owner, 2026-11-28: we weld fire pits from
 1/4 inch steel, the designs cannot be bought online, boulder fire pits are granite, limestone and basalt, and the
 burners are made custom. The City's wood fire rules were read on austintexas.gov on 2026-11-22.
+Owner, 2026-12-02: "we also do wood burning fire pits."
 Dropped from the old page because no owner source exists: bowl sizes, "3 to 7 days", HOA claims, the permit answer,
 price tiers. No prices on service pages.
 """
@@ -33,13 +34,13 @@ FAQS = [
     ("Who builds custom fire pits in Austin, TX?",
      "Red Agave Landscape designs and builds custom fire pits in Austin, TX. We weld 1/4 inch steel, set fire into granite, limestone, and basalt boulders, pour concrete fire pits, and make our own burners. The fire pit, the seating area, the lighting, and the planting are drawn on one plan and built by our own crew."),
     ("What kinds of fire pits do you build?",
-     "Welded steel fire pits, boulder fire pits, concrete fire pits, and fire pits that look like they float. Built examples include a boulder that floats on a steel pipe in Crestview, a steel fire pan anchored into a boulder in Southwest Austin, and a concrete fire pit on hidden legs in East Austin."),
+     "Welded steel fire pits, boulder fire pits, concrete fire pits, and fire pits that look like they float, gas or wood-burning. Built examples include a boulder that floats on a steel pipe in Crestview, a steel fire pan anchored into a boulder in Southwest Austin, and a concrete fire pit on hidden legs in East Austin."),
     ("Do you make your own fire pits and burners?",
      "Yes. We cut and weld the steel and make the burners ourselves, so each fire pit is made for its spot. These are not catalog fire pits, and the designs cannot be bought online."),
     ("What is a floating fire pit?",
      "A fire pit built so that what holds it up is hidden. In Crestview a boulder sits on a steel pipe over mirrors, with the gas line inside the pipe. In East Austin a concrete fire pit stands on hidden legs with light under it."),
-    ("Are wood-burning fire pits allowed in Austin?",
-     "Austin Fire's rules for a recreational wood fire at a single-family home: no more than 3 feet across and 2 feet high, at least 25 feet from structures and other combustible materials, with dry grass and leaves cleared for 10 feet around it."),
+    ("Do you build wood-burning fire pits?",
+     "Yes. We build wood-burning fire pits as well as gas fire pits. Austin Fire's rules for a recreational wood fire at a single-family home: no more than 3 feet across and 2 feet high, at least 25 feet from structures and other combustible materials, with dry grass and leaves cleared for 10 feet around it."),
     ("Who connects the gas line for a gas fire pit?",
      "A licensed plumber makes the gas connection. We plan the route of the gas line on the drawing, build the fire pit and its burner, and bring in the plumber for the connection."),
     ("How much does a custom fire pit cost in Austin?",
@@ -87,8 +88,8 @@ S += sec("Materials", "What Are Our Fire Pits Made Of?", f"""    <p>Steel, stone
           I(P + "se-austin-fire-water/17-fire-pit-burner-pan-boulders-800.webp", "Square steel fire pit pan with a ring burner resting between two boulders in Southeast Austin")],
          "Left: a steel fire pit with aqua fire glass beside a pool in Cedar Creek. Right: a steel pan and its ring burner set between two boulders in Southeast Austin.", wide=True)}""", alt=True)
 
-S += sec("Fuel", "Gas or Wood?", f"""    <p>We make our own gas burners, and a licensed plumber makes the gas connection. Gas lights at once and leaves no ash, which suits a fire pit on a deck, by a pool, or close to the house.</p>
-    <p>Wood has its own rules in Austin. Austin Fire's page on <a href="https://www.austintexas.gov/fire/recreational-fire-safety-single-family-homes-and-duplexes" target="_blank" rel="noopener">recreational fire safety</a> sets them for single-family homes and duplexes:</p>
+S += sec("Fuel", "Gas or Wood?", f"""    <p>We build both. For a gas fire pit we make the burner ourselves, and a licensed plumber makes the gas connection. Gas lights at once and leaves no ash, which suits a fire pit on a deck, by a pool, or close to the house.</p>
+    <p>We also build wood-burning fire pits. Wood has its own rules in Austin. Austin Fire's page on <a href="https://www.austintexas.gov/fire/recreational-fire-safety-single-family-homes-and-duplexes" target="_blank" rel="noopener">recreational fire safety</a> sets them for single-family homes and duplexes:</p>
     <ul>
       <li>A recreational fire is no more than 3 feet across and 2 feet high.</li>
       <li>It is at least 25 feet from structures and other combustible materials.</li>
@@ -132,7 +133,7 @@ S += sec("Fire Pit or Fireplace", "Fire Pit or Outdoor Fireplace?", f"""    <p>A
     {STANDING}""")
 
 ANSWER = ("Red Agave Landscape designs and builds custom fire pits in Austin, TX: welded 1/4 inch steel fire pits, boulder fire pits in granite, limestone, and basalt, "
-          "concrete fire pits, and fire pits that look like they float. We weld the steel and make the burners ourselves, so the designs are not ones you can buy online. "
+          "concrete fire pits, and fire pits that look like they float, for gas or for wood. We weld the steel and make the burners ourselves, so the designs are not ones you can buy online. "
           "The fire pit, the seating area, the lighting, and the planting are drawn on one plan by the owner and built by our own crew. "
           "We have built more than 750 projects in the Austin area since 2009. Call or text 512-695-7566.")
 
@@ -141,7 +142,7 @@ check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 build(ROOT, dict(
     slug=SLUG, crumb="Fire Pits", h1="Custom Fire Pits",
     title="Custom Fire Pits & Installation in Austin, TX | Red Agave",
-    desc="Custom fire pits in Austin, TX: welded steel, boulder, concrete, and floating fire pits, designed and installed by our own crew. Free consultation.",
+    desc="Custom fire pits in Austin, TX, gas or wood-burning: welded steel, boulder, concrete, and floating fire pits built by our own crew. Free consultation.",
     og_img="https://www.redagaveatx.com/images/projects/madison/floating-boulder-fire-pit-tapered-planter-share.webp",
     bg_l="../images/gallery/IMG_5491.webp",
     bg_s="../images/gallery/IMG_5491-640.webp",
@@ -149,4 +150,4 @@ build(ROOT, dict(
     answer=ANSWER,
     sections=S, faqs=FAQS, cta="Design Your Fire Pit",
     service_name="Custom Fire Pits", service_type="Fire pit design and installation",
-    service_desc="Custom fire pit design and installation in Austin, TX from Red Agave Landscape: welded 1/4 inch steel fire pits, boulder fire pits in granite, limestone, and basalt, concrete fire pits, floating fire pits, and burners made in-house, drawn on one plan and built by our own crew."))
+    service_desc="Custom fire pit design and installation in Austin, TX from Red Agave Landscape: welded 1/4 inch steel fire pits, boulder fire pits in granite, limestone, and basalt, concrete fire pits, floating fire pits, gas and wood-burning, with burners made in-house, drawn on one plan and built by our own crew."))

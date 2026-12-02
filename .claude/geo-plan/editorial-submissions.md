@@ -116,9 +116,13 @@ Austin, Texas
 https://www.redagaveatx.com
 ```
 
-## Hopeland, prepared 2026-12-02 (not sent)
+## Hopeland, sent 2026-12-02
 
-Jensen, 2026-12-02: "just use the description from the website". Text below is the Hopeland project page's own description (design intent, takeoff and plan sections), put in the first person. 14 full-size photos (2400 x 3200, location data removed) are in `~/Desktop/Red Agave Press/Hopeland/` with both emails as text files; the zip is `press/red-agave-hopeland-photos.zip` (26 MB, not committed until Jensen says yes). Neither site asks for exclusive projects. Waiting on Jensen's yes to send.
+Jensen, 2026-12-02: "just use the description from the website", then "yes" to sending it to both sites. Text below is the Hopeland project page's own description (design intent, takeoff and plan sections), put in the first person. Both emails went out from the business Gmail in Chrome: to contact@homedit.com and to admin@onekindesign.com. Neither site asks for exclusive projects.
+
+- 14 full-size photos (2400 x 3200, location data removed): `~/Desktop/Red Agave Press/Hopeland/`.
+- Download link in the emails: https://www.redagaveatx.com/press/red-agave-hopeland-photos.zip (26 MB, not linked from any page, noindex).
+- Checked right after sending: no bounce and no reply yet for any of the four emails.
 
 ### Email to Homedit (Hopeland)
 

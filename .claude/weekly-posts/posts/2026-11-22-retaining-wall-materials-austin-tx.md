@@ -56,7 +56,7 @@ When the wall should match the house. Limestone is quarried in Central Texas, an
 
 For a tall wall, block does the structural work and the face is chosen to match the house. We face block in limestone, chopped stone, ledgestone, and Austin stone, or finish it in stucco.
 
-Our wall in Holly, East Austin, shows the method. It is a freestanding CMU block wall, so it holds no soil. We welded an angle steel ledge to the top of the block and mortared 2-by-4-foot pieces of black cantera onto it. COB strip light runs under the steel. See [Riverview](../projects/riverview) and our [masonry and concrete](../services/masonry-concrete-austin-tx) page.
+Our wall in Holly, East Austin, shows the method. It is a freestanding CMU block wall, so it holds no soil. We filled the blocks with concrete, bolted 2-inch angle iron onto the wall, and set and mortared 2-by-4-foot pieces of black cantera on it. COB strip light runs under the steel. See [Riverview](../projects/riverview) and our [masonry and concrete](../services/masonry-concrete-austin-tx) page.
 
 ## What Is a Gabion Wall?
 

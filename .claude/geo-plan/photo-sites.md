@@ -82,3 +82,7 @@ Photo set: the 40 round 1 Pinterest photos (the best shot of each job), with the
 - Several descriptions still hold pasted draft text ("YouTube Description", "Option 2: Short & Punchy", "MOV + 1", "MP4 + 1") and one title starts with "lightbox reels 9x16".
 - Older descriptions say "Red Agave Lawn + Landscape", "Red Agave Landscaping" and "best landscapers Austin 2025".
 - Two descriptions say "raw steel" and "Corten steel".
+
+## Brownbook (brownbook.net), started 2026-12-01
+
+Jensen asked to be signed up. Free listing; its own search showed no Red Agave listing. "Add a business" step 1 filled in the Browser pane: Red Agave Landscape, category Landscaping Services, 820 Indian Tree Trail, Austin, 78748, United States, 512-695-7566, website, Facebook and Instagram links, tag Landscape Designer. Email field on the listing left empty. Step 2 is account creation (email, password, terms box): Jensen's part. After he verifies the email: claim the listing, then add description, hours, photos and the Posten Ln address. Direct search URLs hit a robot check in the pane; the on-page search box works.

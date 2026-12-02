@@ -9,7 +9,7 @@ FACT NOTE: every build detail is the owner's, taken from the project pages and p
 in a deck step, Pearson Ranch steel fire pit, Cedar Creek, Southeast Austin). Owner, 2026-11-28: we weld fire pits from
 1/4 inch steel, the designs cannot be bought online, boulder fire pits are granite, limestone and basalt, and the
 burners are made custom. The City's wood fire rules were read on austintexas.gov on 2026-11-22.
-Owner, 2026-12-02: "we also do wood burning fire pits."
+Owner, 2026-12-02: "we also do wood burning fire pits." and "they need fire brick".
 Dropped from the old page because no owner source exists: bowl sizes, "3 to 7 days", HOA claims, the permit answer,
 price tiers. No prices on service pages.
 """
@@ -40,7 +40,7 @@ FAQS = [
     ("What is a floating fire pit?",
      "A fire pit built so that what holds it up is hidden. In Crestview a boulder sits on a steel pipe over mirrors, with the gas line inside the pipe. In East Austin a concrete fire pit stands on hidden legs with light under it."),
     ("Do you build wood-burning fire pits?",
-     "Yes. We build wood-burning fire pits as well as gas fire pits. Austin Fire's rules for a recreational wood fire at a single-family home: no more than 3 feet across and 2 feet high, at least 25 feet from structures and other combustible materials, with dry grass and leaves cleared for 10 feet around it."),
+     "Yes. We build wood-burning fire pits as well as gas fire pits, and we line them with fire brick. Austin Fire's rules for a recreational wood fire at a single-family home: no more than 3 feet across and 2 feet high, at least 25 feet from structures and other combustible materials, with dry grass and leaves cleared for 10 feet around it."),
     ("Who connects the gas line for a gas fire pit?",
      "A licensed plumber makes the gas connection. We plan the route of the gas line on the drawing, build the fire pit and its burner, and bring in the plumber for the connection."),
     ("How much does a custom fire pit cost in Austin?",
@@ -82,6 +82,7 @@ S += sec("Materials", "What Are Our Fire Pits Made Of?", f"""    <p>Steel, stone
       <li><strong>Concrete:</strong> poured for the yard, as in the floating fire pit in East Austin.</li>
       <li><strong>Burners:</strong> made by us for each fire pit, so the flame fits the shape.</li>
       <li><strong>Fill:</strong> volcanic rock or fire glass over the burner.</li>
+      <li><strong>Fire brick:</strong> the lining of a wood-burning fire pit.</li>
     </ul>
     <p>A fire pit from a catalog comes in the sizes the catalog has. Ours is made for the spot, and the designs cannot be bought online. The same 1/4 inch steel goes into our <a href="steel-edging-austin-tx">steel edging</a> and <a href="custom-planters-austin-tx">custom planters</a>, so the fire pit matches the rest of the yard.</p>
     {fig([I(P + "flycatcher/IMG_8855-800.webp", "Artificial grass running up to the stone coping of a pool, beside a floating steel fire pit filled with aqua fire glass, in Cedar Creek, TX"),
@@ -89,7 +90,7 @@ S += sec("Materials", "What Are Our Fire Pits Made Of?", f"""    <p>Steel, stone
          "Left: a steel fire pit with aqua fire glass beside a pool in Cedar Creek. Right: a steel pan and its ring burner set between two boulders in Southeast Austin.", wide=True)}""", alt=True)
 
 S += sec("Fuel", "Gas or Wood?", f"""    <p>We build both. For a gas fire pit we make the burner ourselves, and a licensed plumber makes the gas connection. Gas lights at once and leaves no ash, which suits a fire pit on a deck, by a pool, or close to the house.</p>
-    <p>We also build wood-burning fire pits. Wood has its own rules in Austin. Austin Fire's page on <a href="https://www.austintexas.gov/fire/recreational-fire-safety-single-family-homes-and-duplexes" target="_blank" rel="noopener">recreational fire safety</a> sets them for single-family homes and duplexes:</p>
+    <p>We also build wood-burning fire pits. A wood-burning fire pit needs fire brick, so we line ours with it. Wood has its own rules in Austin. Austin Fire's page on <a href="https://www.austintexas.gov/fire/recreational-fire-safety-single-family-homes-and-duplexes" target="_blank" rel="noopener">recreational fire safety</a> sets them for single-family homes and duplexes:</p>
     <ul>
       <li>A recreational fire is no more than 3 feet across and 2 feet high.</li>
       <li>It is at least 25 feet from structures and other combustible materials.</li>

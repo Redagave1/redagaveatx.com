@@ -30,6 +30,12 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
+# ── Press photo downloads: for editors, kept out of search ──
+[[headers]]
+  for = "/press/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 # ── Old URLs from a previous version of the site ──
 [[redirects]]
   from = "/landscape.html"

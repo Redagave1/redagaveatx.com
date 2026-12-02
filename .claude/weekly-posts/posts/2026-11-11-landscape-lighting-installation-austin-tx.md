@@ -4,7 +4,7 @@ date: 2026-11-11
 format: decision
 target: landscape lighting installation austin tx; landscape lighting austin; landscape lighting austin tx; led landscape lighting austin; outdoor lighting company austin tx
 title: Landscape Lighting Installation in Austin, TX | Red Agave
-description: How Red Agave installs landscape lighting in Austin, TX: 24V light built into pergolas, steel planters, and deck edges, shown on three real projects.
+description: How Red Agave installs landscape lighting in Austin, TX: 12V and 24V light built into pergolas, steel planters, and deck edges, on three real projects.
 h1: Landscape Lighting Installation in Austin, TX: Light Under the Beams, Not in the Sky
 crumb: Landscape Lighting Installation
 excerpt: Where the light goes, how the cable gets through a finished yard, and what Austin heat does to a system, shown on three real builds.
@@ -16,7 +16,7 @@ related:
   - cob-vs-led-landscape-lighting-austin-tx | COB vs LED Landscape Lighting | What FCOB, COB, and standard LED strips each look like at night.
   - landscape-lighting-cost-austin-tx | Landscape Lighting Cost in Austin, TX | What drives the price of a lighting system in Austin.
 ---
-**Red Agave Landscape installs landscape lighting in Austin, TX as part of the structure: under pergola beams, under the rims of steel planters, and along steel and deck edges.** The light lands on the table, the step, and the plants, and the source stays out of sight. Our FCOB and COB systems run on 24V low voltage, are planned in zones, and are controlled from a phone. Every system is designed and installed by our own crew.
+**Red Agave Landscape installs landscape lighting in Austin, TX as part of the structure: under pergola beams, under the rims of steel planters, and along steel and deck edges.** The light lands on the table, the step, and the plants, and the source stays out of sight. Our FCOB and COB systems are low voltage, 12-volt or 24-volt, are planned in zones, and are controlled from a phone. Every system is designed and installed by our own crew.
 
 [[fig images/projects/hopeland/IMG_9683.webp | Black dome pendant lights hanging under pergola beams over a dining table at dusk, with a lit steel planter and a slatted cabana beyond, in Circle C, Austin || Circle C at dusk. The pendants hang under the pergola beams and light the table. Beyond them, a steel planter glows from under its rim.]]
 
@@ -44,7 +44,7 @@ In all three, the light is part of something we were already building. See our [
 
 ## How Does the Cable Get Through a Finished Yard?
 
-Along lines the yard already has. Low-voltage 24V wiring needs far less digging than line-voltage work, so lighting is one of the easiest upgrades to add to a finished landscape.
+Along lines the yard already has. Low-voltage wiring, 12-volt or 24-volt, needs far less digging than line-voltage work, so lighting is one of the easiest upgrades to add to a finished landscape.
 
 The wiring runs three ways:
 
@@ -60,7 +60,7 @@ The cleanest route is the one planned with the build. On the Circle C, Lewis Mou
 
 ## What Powers the System, and What Keeps It Aimed?
 
-Power comes from 24V weatherproof transformers. They feed zoned circuits with dimmable drivers, and an app-based controller runs the zones: scenes, sunset triggers, timers, and a manual override.
+Power is low voltage: we install 12-volt and 24-volt lighting. A 12-volt landscape transformer puts out AC, and COB lights run on DC. We convert the 12-volt AC to DC, and then 12-volt COB lights can be added to a 12-volt transformer. On 24 volts, the COB lights run on a power pack that plugs into an outdoor outlet. The power feeds zoned circuits with dimmable drivers, and an app-based controller runs the zones: scenes, sunset triggers, timers, and a manual override.
 
 Aim is the easier half, because most of our light has no aim to lose. A pendant hangs where the beam holds it. A ribbon under a steel rim or in an edge channel stays in the steel. There is no stake to straighten.
 
@@ -78,7 +78,7 @@ The plan. A lighting system is a set of zones, and we plan it zone by zone, so y
 
 - **Walk the property:** we mark what should be seen after dark: trees, walls, paths, steps, and seating
 - **Map the zones:** fixture types and color temperature for each zone. 2700K warm white is the usual starting point.
-- **Install:** 24V wiring, weatherproof transformers, and concealed fixtures, built into pergolas, planters, steps, and hardscape
+- **Install:** 12-volt or 24-volt wiring, weatherproof transformers, and concealed fixtures, built into pergolas, planters, steps, and hardscape
 - **Program:** scenes, sunset triggers, timers, and manual override, set up on your phone before we hand it over
 
 Light that is built into a structure is decided with the structure, so lighting is on the plan from the first meeting.
@@ -92,7 +92,7 @@ Every Red Agave project starts with a free consultation, and the CAD plan is inc
 - **Pendants and downlights:** under pergola beams and roofs, over tables and counters
 - **Step and path lights:** recessed step lights and bollards
 - **Controls:** zones, scenes, and timers from an app
-- **Power:** 24V weatherproof transformers and low-voltage wiring
+- **Power:** 12-volt or 24-volt, with weatherproof transformers and low-voltage wiring
 
 For layout rules by fixture type, see our [Austin landscape lighting guide](landscape-lighting-guide-austin-tx). We serve the Austin area, from [Circle C](../locations/circle-c-tx) to Tarrytown and Dripping Springs.
 
@@ -101,7 +101,7 @@ For layout rules by fixture type, see our [Austin landscape lighting guide](land
 ## FAQ: Questions We Hear
 
 ### Can you add landscape lighting to a finished yard in Austin?
-Yes. Low-voltage 24V wiring needs far less digging than line-voltage work. It runs through planting beds, along hardscape edges, and through conduit, with little disturbance to established plantings and hardscape.
+Yes. Low-voltage wiring needs far less digging than line-voltage work. If the yard already has a 12-volt transformer, we can add 12-volt COB lights to it once we convert the 12-volt AC to DC. The wiring runs through planting beds, along hardscape edges, and through conduit, with little disturbance to established plantings and hardscape.
 
 ### What is FCOB lighting?
 FCOB stands for flip chip on board. It is a ribbon that gives a continuous line of light with no dots. We use it under planter rims, along steel edges, on steps, and under pergola beams.

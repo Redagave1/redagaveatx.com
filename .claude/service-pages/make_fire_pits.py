@@ -9,7 +9,7 @@ FACT NOTE: every build detail is the owner's, taken from the project pages and p
 in a deck step, Pearson Ranch steel fire pit, Cedar Creek, Southeast Austin). Owner, 2026-11-28: we weld fire pits from
 1/4 inch steel, the designs cannot be bought online, boulder fire pits are granite, limestone and basalt, and the
 burners are made custom. The City's wood fire rules were read on austintexas.gov on 2026-11-22.
-Owner, 2026-12-02: "we also do wood burning fire pits." and "they need fire brick".
+Owner, 2026-12-02: "we also do wood burning fire pits." and "they need fire brick". Owner, 2026-12-02: "fire pits 2-5 days. Yes wood fire ones need fire brick".
 Dropped from the old page because no owner source exists: bowl sizes, "3 to 7 days", HOA claims, the permit answer,
 price tiers. No prices on service pages.
 """
@@ -41,6 +41,8 @@ FAQS = [
      "A fire pit built so that what holds it up is hidden. In Crestview a boulder sits on a steel pipe over mirrors, with the gas line inside the pipe. In East Austin a concrete fire pit stands on hidden legs with light under it."),
     ("Do you build wood-burning fire pits?",
      "Yes. We build wood-burning fire pits as well as gas fire pits, and we line them with fire brick. Austin Fire's rules for a recreational wood fire at a single-family home: no more than 3 feet across and 2 feet high, at least 25 feet from structures and other combustible materials, with dry grass and leaves cleared for 10 feet around it."),
+    ("How long does it take to build a fire pit?",
+     "Most fire pits take 2 to 5 days to build. The drawing and the itemized quote come first, and the gas connection is made by a licensed plumber."),
     ("Who connects the gas line for a gas fire pit?",
      "A licensed plumber makes the gas connection. We plan the route of the gas line on the drawing, build the fire pit and its burner, and bring in the plumber for the connection."),
     ("How much does a custom fire pit cost in Austin?",
@@ -104,6 +106,7 @@ S += sec("Process", "How Is a Fire Pit Designed and Installed?", f"""    <p>On o
       {step(3, "Itemized Quote", "You get an itemized written quote and approve the materials in writing before we build.")}
       {step(4, "Build", "Our own crew cuts and welds the steel, sets the boulder, or pours the concrete, and makes the burner. A licensed plumber makes the gas connection.")}
       {step(5, "First Fire", "We light it with you and walk through how it runs.")}
+    <p>Most fire pits take 2 to 5 days to build.</p>
     <p>See how a project runs on our <a href="../process">process</a> page, how the drawing is made on our <a href="landscape-design-austin-tx">landscape design</a> page, and finished drawings on our <a href="../designs">design plans</a> page.</p>""", alt=True)
 
 S += sec("The Setting", "What Goes Around a Fire Pit?", f"""    <p>A fire pit is the center of a seating area, so we design the two together.</p>

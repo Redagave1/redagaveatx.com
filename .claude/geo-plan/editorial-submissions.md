@@ -13,14 +13,23 @@ Status file for free project submissions to design sites. Started 2026-12-01 aft
 | Decor Home Ideas | No | Roundup site. General and advertising addresses only. Skipped. |
 | The Builder Market | No | A lead-selling platform for contractors, not a magazine. Skipped (no paid listings). |
 
-## Prepared, not sent
+## Sent 2026-12-02
 
-Photo sets (full-size originals resized to 2400 px wide, location data removed) are in `~/Desktop/Red Agave Press/`, with each email as a text file beside its photos. The same sets are zipped in `press/` in the site worktree (not committed, not published).
+Jensen said "chrome up send the emails" on 2026-12-02. Both emails went out from the business Gmail in Chrome, with the text below.
 
-- **Madison to One Kindesign:** 16 photos. Text from Jensen's own Madison facts.
-- **Riverview to Homedit:** 15 photos (13 finished, one before, one of the steel forms). Text from Jensen's own Riverview facts; description is 244 words.
+| Project | Site | Sent to | Photos |
+|---|---|---|---|
+| Riverview | Homedit | contact@homedit.com | 15 (13 finished, one before, one of the steel forms) |
+| Madison | One Kindesign | admin@onekindesign.com | 16 |
 
-Waiting on Jensen: where the download link lives (hidden file on redagaveatx.com, or WeTransfer / Drive from Jensen's own account) and a yes on the email text. The Gmail connector returned `invalid_grant` on 2026-12-01, so sending goes through Gmail in Chrome or Jensen sends.
+**Download links (in the emails):** the two zips are on the site, not linked from any page and marked noindex in `netlify.toml` (`/press/*`).
+
+- https://www.redagaveatx.com/press/red-agave-riverview-photos.zip
+- https://www.redagaveatx.com/press/red-agave-madison-photos.zip
+
+Keep both files in place while the editors may still download them. The same photos, with each email as a text file, are in `~/Desktop/Red Agave Press/`.
+
+**Next:** watch the business inbox for replies. If nothing comes in two to three weeks, one short follow-up each (ask Jensen first). Hopeland needs a paragraph of facts from Jensen before it can be submitted. Livingetc cold pitch not started.
 
 ## Email to Homedit
 
@@ -37,7 +46,7 @@ Location: Holly neighborhood, East Austin, Texas
 Design and build: Red Agave Landscape
 Photo credit: Red Agave Landscape
 Photos: 15 JPEGs, 2400 px wide
-Download link: PHOTO_LINK_RIVERVIEW
+Download link (zip file, 36 MB): https://www.redagaveatx.com/press/red-agave-riverview-photos.zip
 Project page: https://www.redagaveatx.com/projects/riverview
 
 Description
@@ -78,7 +87,7 @@ Location: Crestview neighborhood, Austin, Texas
 Design and build: Red Agave Landscape
 Photo credit: Red Agave Landscape
 Photos: 16 high-resolution JPEGs, 2400 x 3200 px
-Download link: PHOTO_LINK_MADISON
+Download link (zip file, 36 MB): https://www.redagaveatx.com/press/red-agave-madison-photos.zip
 Website: https://www.redagaveatx.com
 Project page: https://www.redagaveatx.com/projects/madison
 

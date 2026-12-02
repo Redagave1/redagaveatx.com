@@ -90,3 +90,27 @@ Jensen asked to be signed up. Free listing; its own search showed no Red Agave l
 **Live 2026-12-02:** Jensen created the account and the listing in Chrome and claimed it: https://www.brownbook.net/business/56179021/red-agave-landscape (category Landscaping Services, his own description, phone, email, website, Instagram). The half-filled form in the Browser pane was dropped, so there is one listing only. Added the same day through Chrome (Brownbook is signed in there, not in the Browser pane): 820 Indian Tree Trail, 78748; display website; Facebook link; business tags (landscape design, landscaping, fire pits, pergolas, landscape lighting, steel planters); location tags (Austin, Texas); nine services; hours (daily 6 AM to 8 PM, Tuesday to 8:30 PM); logo; six photos (three Madison, three Riverview, 1600 px, no location data). No prices, no payment options. "Manage Blinx Page" on My Businesses is a separate product: left alone. Not done: the Posten Ln address (a listing holds one address).
 
 Editing notes: the first keystroke in a clean form loses focus (the SAVE button appears and the form redraws), so type one character, then select all and retype; values set without real typing are not saved. Tags and services: type, wait 2 to 3 seconds, press Return on the "Create" option. Time boxes take "0600AM" typed into the focused field.
+
+## Behance (behance.net), started 2026-12-02
+
+Jensen asked "can you submit to behance". Chrome was already signed in to an empty Behance profile under Jensen's name: https://www.behance.net/jensenmehrens. Free account; every "Start Free Trial", "Boost" and "Behance Pro" prompt was left alone.
+
+**Profile filled in:** headline "Landscape design and build, Austin, Texas", company Red Agave Landscape, Austin, Texas, website https://www.redagaveatx.com. Not done: profile photo and banner (Jensen's own account picture, his call), About Me, work experience, LinkedIn verification.
+
+**Projects published 2026-12-02** (category Landscape Design + Architecture, ten tags each, a short description with redagaveatx.com, the full text in a text block with a link to the project page):
+
+| Project | Photos | Link |
+|---|---|---|
+| Madison | 10 | https://www.behance.net/gallery/259356337/Madison-Floating-Boulder-Fire-Pit-Backyard-Austin |
+| Riverview | 10 (last two: before wall, steel forms) | https://www.behance.net/gallery/259356767/Riverview-Cantera-Wall-and-Floating-Fire-Pit-Austin |
+| Hopeland | 11 | https://www.behance.net/gallery/259356969/Hopeland-Steel-Triangle-Pergola-and-Deck-Austin |
+
+Text is the same owner-approved wording used for the editorial emails (`editorial-submissions.md`). Photos are 1920 px copies of the press sets, no location data. No prices, no customer names.
+
+**Next projects** need full-size originals and text first: Dormarion, Blazyk, Ulit, Fly Catcher, Axehandle, Chrysler Bend, Silhouette.
+
+**How to add a project (Chrome):**
+1. Open https://www.behance.net/portfolio/editor. The editor has no file box until "Image" is clicked, and that click opens the Mac file picker. Before clicking, run a small script in the page that catches the file box the editor creates (override `HTMLInputElement.prototype.click` for `type=file` and append the input to the page), then click "Add an Image", find the file input and upload to it. Upload calls must stay under 10 MB, so five or six 1920 px photos at a time. Repeat the click for each batch.
+2. First photo, then "Text", then the rest. In the text block type a blank line between paragraphs (two line breaks), or the published page shows one solid block.
+3. "Settings": title, tags (type, wait two seconds, Return; never press Escape, it closes the box and loses everything), then click the heading to close the suggestions. Category: open the picker with its button, use the search box, tick by element (the list shifts when a category chip appears). Description is under Additional Details. Then "Publish" inside the box.
+4. To change a published project, edit, then Settings, then "Update Project" inside the box (the top "Update Project" button did nothing).

@@ -51,7 +51,8 @@ S += sec("The Work", "Do We Mow?", f"""    <p>Yes. We are designers and builders
       </tbody></table>
     {fig([(L + "lawn-steel-edged-beds-gravel-fire-court-1200.webp", 1200, 900, "Green lawn framed by steel-edged planting beds and a river rock path, behind a dark gravel court with a concrete fire pit and white chairs")],
          "A lawn framed by steel-edged beds, a river rock path, and a gravel fire court.")}
-    <p>The same company builds the rest of the yard. See everything we build on our <a href="hardscaping-austin-tx">hardscaping</a> page and our <a href="design-build-austin-tx">design-build</a> page.</p>""")
+    <p>The same company builds the rest of the yard. See everything we build on our <a href="hardscaping-austin-tx">hardscaping</a> page and our <a href="design-build-austin-tx">design-build</a> page.</p>
+    <p>Managing a property? Our guide to <a href="../blog/property-management-landscaping-austin-tx">landscaping for property managers</a> covers our insurance, what a visit includes, and the City of Austin rules that land on the owner.</p>""")
 
 S += sec("Mowing Height", "How High Should Austin Grass Be Cut?", f"""    <p>Higher than most lawns are cut. Taller grass shades the soil, slows evaporation, and keeps the roots 10 to 15 degrees cooler than scalped turf.</p>
     <table class="cost-table">

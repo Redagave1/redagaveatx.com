@@ -97,6 +97,8 @@ The plan starts with the trees. The design is drawn around the trunks you have, 
 
 Every Red Agave project starts with a free consultation, and the CAD plan is included. The owner draws the plan, and our own crew builds it. For pricing, see our [deck cost guide](deck-cost-austin-tx). For permits, see our [deck permit guide](deck-permit-austin-tx).
 
+Trimming the oak has its own rules. Oaks are not trimmed from February 1 through June 30, and every cut is painted at once: see [when to trim oak trees](when-to-trim-oak-trees-austin-tx).
+
 ## FAQ: Questions We Hear
 
 ### Is a deck or a patio better under an oak tree?

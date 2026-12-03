@@ -123,6 +123,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/when-to-trim-oak-trees-austin-tx.html"
+  to = "/blog/when-to-trim-oak-trees-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/property-management-landscaping-austin-tx.html"
   to = "/blog/property-management-landscaping-austin-tx"
   status = 301

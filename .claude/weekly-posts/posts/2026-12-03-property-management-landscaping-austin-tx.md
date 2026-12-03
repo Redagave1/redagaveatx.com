@@ -135,7 +135,7 @@ The exception is oaks where oak wilt is present, and that covers Austin. The sam
 | Oak | Yes. Right away, in every season. |
 | Any other tree | No. The old advice to seal cuts no longer stands. |
 
-Hold any tree crew to both rules: the season and the paint.
+Hold any tree crew to both rules: the season and the paint. Our guide on [when to trim oak trees](when-to-trim-oak-trees-austin-tx) has the full calendar and the exceptions.
 
 ## How Is a Managed Property Watered Under Austin's Rules?
 

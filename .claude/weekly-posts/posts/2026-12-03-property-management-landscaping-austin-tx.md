@@ -56,7 +56,7 @@ Four jobs, done in one visit.
 - **Leaf cleanup.** Leaves are cleared with high-powered backpack blowers.
 - **Haul-away.** What we cut and clear leaves the property with us.
 
-A fall cleanup is the same visit. Whether it is one house in the fall or a property a manager looks after all year, the work is to mow, trim the bushes, clear the leaves, and haul it all away.
+A [fall cleanup](fall-yard-cleanup-austin-tx) is the same visit. Whether it is one house in the fall or a property a manager looks after all year, the work is to mow, trim the bushes, clear the leaves, and haul it all away.
 
 Nothing is left at the curb. Our [lawn service](../services/lawn-service-austin-tx) page lists the rest of our lawn and yard work, with mowing heights for each Austin grass.
 
@@ -84,7 +84,7 @@ It is the yard's share of getting a property ready for its next tenant or for a 
 - Junk is loaded and hauled away.
 - Where the lawn is gone, we lay sod.
 
-One company and one quote cover all five.
+One company and one quote cover all five. Our guide to [make-ready yard cleanup](make-ready-yard-cleanup-austin-tx) has more for realtors and managers.
 
 ## What Does the City of Austin Require of a Yard?
 
@@ -168,7 +168,7 @@ Sod goes down when the lawn is gone. Winter rye goes down when the owner wants a
 | How much seed | 5 to 10 pounds per 1,000 square feet |
 | The cost in spring | In a cool spring the ryegrass holds on and delays the lawn's recovery |
 
-For a manager, that makes winter rye a choice for the properties where a green lawn in January matters: a leasing office, an entry, or a house going on the market.
+For a manager, that makes winter rye a choice for the properties where a green lawn in January matters: a leasing office, an entry, or a house going on the market. Our [winter rye](winter-rye-grass-austin-tx) guide covers what it does for the soil.
 
 [[fig images/blog/best-sod-austin-tx/dormant-winter-lawn-flagstone-patio-800.webp | Straw-colored winter lawn in front of a curved two-level flagstone patio banded in dark steel, outside sliding glass doors with a holiday wreath, in Austin || A warm-season lawn in winter in Austin. Winter rye is seeded over a lawn like this to keep it green until spring.]]
 

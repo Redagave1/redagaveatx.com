@@ -123,6 +123,24 @@
   force = true
 
 [[redirects]]
+  from = "/blog/make-ready-yard-cleanup-austin-tx.html"
+  to = "/blog/make-ready-yard-cleanup-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/fall-yard-cleanup-austin-tx.html"
+  to = "/blog/fall-yard-cleanup-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/winter-rye-grass-austin-tx.html"
+  to = "/blog/winter-rye-grass-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/how-to-light-a-stone-wall-austin-tx.html"
   to = "/blog/how-to-light-a-stone-wall-austin-tx"
   status = 301

@@ -77,6 +77,8 @@ The Texas Oak Wilt site answers the questions that follow in its [pruning questi
 
 The City of Austin gives owners the same rule: "Always paint fresh pruning cuts and stumps of oak trees with wound dressing or latex paint immediately after pruning."
 
+The paint itself is under study, and the rule has not changed. The [April 2026 minutes](https://texasoakwilt.org/assets/Documents/advisory-committee/2026_04_Oak%20Wilt%20Advisory%20Committee%20Meeting%20Minutes.pdf) of the Oak Wilt Advisory Committee, which seats Texas A&M Forest Service, the City of Austin, and Travis County, describe a project on the "volatile compounds attracting beetles to oak wounds." It tested 40 trees in Central Texas and 40 in Wisconsin, with asphalt-based, acetone-based, and latex-based paints against cuts left unpainted, and the study is repeating in 2026 with more controls. Until the guidelines are revised, every cut on an oak is painted at once.
+
 Mowing crews make wounds too. In a [2024 notice on oak wilt](https://tfsweb.tamu.edu/prevent-the-spread-of-oak-wilt-in-texas-2/), Texas A&M Forest Service lists the wounds that should be painted over on an oak: those from "pruning, construction activities, livestock, land clearing, lawnmowers, string trimmers and storms." A mower that scrapes a surface root and a string trimmer that nicks a trunk both make that list.
 
 ## Should Cuts on Other Trees Be Sealed?
@@ -138,6 +140,7 @@ Each rule on this page was read on its source on December 3, 2026.
 |---|---|
 | The season, the two windows, the exceptions, tools | Texas Oak Wilt: [pruning guidelines for prevention of oak wilt](https://texasoakwilt.org/resources/oak-wilt-studies/pruning-guidelines-for-prevention) |
 | Paint | Texas Oak Wilt: [pruning questions](https://texasoakwilt.org/faq/pruning) |
+| The 2026 paint study | Oak Wilt Advisory Committee: [meeting minutes, April 22, 2026](https://texasoakwilt.org/assets/Documents/advisory-committee/2026_04_Oak%20Wilt%20Advisory%20Committee%20Meeting%20Minutes.pdf) |
 | Wounds from mowers and trimmers, and the 76 counties | Texas A&M Forest Service: [Prevent the spread of oak wilt in Texas](https://tfsweb.tamu.edu/prevent-the-spread-of-oak-wilt-in-texas-2/) |
 | Sealing cuts on other trees, and how to make a cut | Texas A&M AgriLife: [proper pruning techniques](https://aggie-horticulture.tamu.edu/earthkind/landscape/proper-pruning-techniques/) |
 | Summer and winter pruning, paint, power lines, clearances | City of Austin: [right-of-way maintenance](https://www.austintexas.gov/transportation-public-works/right-way-maintenance) |

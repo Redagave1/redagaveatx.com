@@ -98,6 +98,8 @@ For layout rules by fixture type, see our [Austin landscape lighting guide](land
 
 [[fig images/projects/se-austin-fire-water/18-finished-steel-planter-800.webp | Tapered steel planter base packed with river rock and lit from inside in a Southeast Austin backyard ;; images/projects/se-austin-fire-water/19-finished-water-feature-fire-pit-dusk-800.webp | Round water feature and curved steel fire pit at dusk with light strips along the steel edging in Southeast Austin || Southeast Austin: a planter base lit from inside, and light strips along the steel edging at dusk.]]
 
+For a wall, the light can sit under a ledge built for it: see [how to light a stone wall](how-to-light-a-stone-wall-austin-tx), with the black cantera wall we built in East Austin.
+
 ## FAQ: Questions We Hear
 
 ### Can you add landscape lighting to a finished yard in Austin?

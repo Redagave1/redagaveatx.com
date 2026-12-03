@@ -123,6 +123,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/how-to-light-a-stone-wall-austin-tx.html"
+  to = "/blog/how-to-light-a-stone-wall-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/when-to-trim-oak-trees-austin-tx.html"
   to = "/blog/when-to-trim-oak-trees-austin-tx"
   status = 301

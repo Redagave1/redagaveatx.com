@@ -18,7 +18,11 @@ FAQS = [
     ("Does Red Agave mow lawns?",
      "Yes. Red Agave Landscape is a design-build landscaper first, and we also mow. Lawn service is still part of what we do in Austin, TX. Call or text (512) 695-7566."),
     ("What lawn services do you offer in Austin?",
-     "Lawn service, mulching, aerating, sod cutting, sod installation, and tree trimming. We also build the steel edging that keeps a lawn out of the beds."),
+     "Lawn service, bush trimming, tree trimming, leaf cleanup, property cleanup, junk removal, mulching, aerating, sod cutting, sod installation, and winter rye. We also build the steel edging that keeps a lawn out of the beds."),
+    ("What does a lawn and cleanup visit include?",
+     "Four jobs in one visit: we mow, trim the bushes, clear the leaves with high-powered backpack blowers, and haul it all away. A fall cleanup and a visit to a managed property are the same work."),
+    ("Is Red Agave insured?",
+     "Yes. We carry workers' compensation and general liability insurance. Ask us for the certificate of insurance."),
     ("How high should St. Augustine grass be cut in Austin?",
      "3.5 to 4 inches in summer. That is the highest setting on most mowers. Taller grass shades the soil and keeps the roots cooler."),
     ("How high should Bermuda grass be cut in Austin?",
@@ -48,6 +52,10 @@ S += sec("The Work", "Do We Mow?", f"""    <p>Yes. We are designers and builders
       <tr><td>Sod cutting</td><td>Removal and prep</td></tr>
       <tr><td>Sod installation</td><td>Bermuda, Zoysia, and St. Augustine</td></tr>
       <tr><td>Tree trimming</td><td>Shaping and removal</td></tr>
+      <tr><td>Bush trimming</td><td>Shaping, and keeping walks and windows clear</td></tr>
+      <tr><td>Leaf cleanup and haul-away</td><td>Cleared with backpack blowers and hauled off</td></tr>
+      <tr><td>Property cleanup and junk removal</td><td>Make-ready work for managers and realtors</td></tr>
+      <tr><td>Winter rye</td><td>A green lawn through winter</td></tr>
       </tbody></table>
     {fig([(L + "lawn-steel-edged-beds-gravel-fire-court-1200.webp", 1200, 900, "Green lawn framed by steel-edged planting beds and a river rock path, behind a dark gravel court with a concrete fire pit and white chairs")],
          "A lawn framed by steel-edged beds, a river rock path, and a gravel fire court.")}

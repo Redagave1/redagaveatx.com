@@ -35,6 +35,13 @@ esc = lambda x: html.escape(x, quote=True)
 ld = lambda d: '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
 
 
+# "hero_wide" (optional): a 3:2 band cut from the hero photo's full-size original, served to wide screens only.
+# A 1200-wide upright photo is stretched about 1.7 times on a 2000-wide screen (Jensen, 2026-12-05: "it still looks grainy").
+# Cut the band at top = (H - W/1.5) * (the y fraction of hero_pos), so wide screens show the same part of the photo as before.
+WIDE_MQ = "(min-width:900px) and (orientation:landscape)"
+NARROW_MQ = "not all and (min-width:900px) and (orientation:landscape)"
+
+
 def IM(alt, *files):
     """An image. files are (site-relative path, width) pairs, smallest first; the last one is the default src."""
     assert files and alt.strip()
@@ -87,11 +94,15 @@ def _hero(sp, sig):
     back = '<a href="../featured" class="thr-back t-eyebrow">All Work</a>' if sig else '<a href="./" class="thr-back t-eyebrow">All Projects</a>'
     first = f'Project / {sp["num"]}' if sig else "Project"
     num = f'\n      <span class="line-mask" data-delay="3"><span class="thr-num">{sp["num"]}</span></span>' if sig else ""
+    himg = tag(sp["hero"], "100vw", cls="thr-img", lazy=False, extra=' fetchpriority="high"')
+    hw = sp.get("hero_wide")
+    if hw:
+        himg = f'<picture><source media="{WIDE_MQ}" srcset="{_set(hw)}" sizes="100vw">{himg}</picture>'
     return f"""<!-- 1. THRESHOLD HERO -->
 <section class="thr">
   {back}
   <div class="thr-media">
-    {tag(sp["hero"], "100vw", cls="thr-img", lazy=False, extra=' fetchpriority="high"')}
+    {himg}
   </div>
   <div class="thr-scrim"></div>
   <div class="thr-inner">
@@ -333,8 +344,14 @@ def build(ROOT, sp):
         {"@type": "ListItem", "position": 2, "name": mid[0], "item": mid[1]},
         {"@type": "ListItem", "position": 3, "name": sp["crumb"], "item": url}]}
     pos = f'.thr-img{{object-position:{sp["hero_pos"]}}}\n' if sp.get("hero_pos") else ""
+    hw = sp.get("hero_wide")
     pre_img = (f'<link rel="preload" as="image" href="{_src(hero)}"' +
-               (f' imagesrcset="{_set(hero)}" imagesizes="100vw"' if len(hero["files"]) > 1 else "") + ' fetchpriority="high">\n')
+               (f' imagesrcset="{_set(hero)}" imagesizes="100vw"' if len(hero["files"]) > 1 else "") +
+               (f' media="{NARROW_MQ}"' if hw else "") + ' fetchpriority="high">\n')
+    if hw:
+        pre_img += (f'<link rel="preload" as="image" href="{_src(hw)}" imagesrcset="{_set(hw)}" imagesizes="100vw" '
+                    f'media="{WIDE_MQ}" fetchpriority="high">\n')
+        pos += ".thr-media picture{display:contents}\n"
     new_head = (pre + f"<title>{esc(title)}</title>\n"
         f'<meta name="description" content="{esc(desc)}">\n'
         f'<link rel="canonical" href="{url}">\n' + pre_img + fonts + "\n"

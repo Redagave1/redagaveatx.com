@@ -56,6 +56,8 @@ Its size makes it the agave for built edges. On our Tarrytown project, the canti
 
 In gravel it works as the low layer. On the South Austin terrace in these photos, artichoke agaves sit in open gravel with [Texas tuberose](texas-tuberose-austin-tx), below a row of [Yucca rostrata](yucca-rostrata-austin-tx). A loose group with gravel showing between the plants reads better than a tight row, and it leaves room for the offsets to come.
 
+On Padua in Circle C, artichoke agaves follow the border of a fountain in obsidian gravel, beside a [walkway of triangle limestone pavers](front-walkway-ideas-austin-tx).
+
 Keep the spines in mind. Every leaf ends in one, so set the plants back from the edge of a walk and from the lip of a planter beside a seat.
 
 Artichoke agave belongs in a [xeriscape](../services/xeriscape-austin-tx) in full sun. We design and build plantings like these across Austin, including [Tarrytown](../locations/tarrytown-tx).

@@ -89,6 +89,7 @@ On steel. The idea on the Riverview wall is one we use on planters across Austin
 | [Madison](../projects/madison), Crestview | Under the upper rim of two tapered steel planters |
 | [Hopeland](../projects/hopeland), Circle C | Under the rims of cantilevered steel planters |
 | [Chrysler Bend](../projects/chrysler-bend), Southeast Austin | In the light rims of a floating triangle planter |
+| [Padua](../projects/padua), Circle C | In a channel in the steel edge along a [walkway of triangle pavers](front-walkway-ideas-austin-tx) |
 
 [[fig images/projects/riverview/IMG_0011-800.webp | Plume grasses at dusk in a black steel-edged bed of gravel, lit from inside the steel edge, beside artificial turf and a horizontal wood fence, in Holly, East Austin || The same yard on Riverview: grasses lit from inside a steel-edged bed.]]
 

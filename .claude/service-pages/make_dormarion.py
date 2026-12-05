@@ -101,7 +101,7 @@ SPEC = {
  "slug": "dormarion",
  "num": "08",
  "date": "2026-06-28",
- "modified": "2026-12-01",
+ "modified": "2026-12-05",
  "title": "Dormarion: Cantilevered Planters, Tarrytown | Red Agave",
  "desc": "Tarrytown, Austin front yard by Red Agave: two steel planters leveled, a cantilevered L planter of artichoke agaves, COB lights, a copper address sign.",
  "og_title": "Dormarion: Cantilevered Steel Planters and a Copper Address Sign | Red Agave",
@@ -115,8 +115,10 @@ SPEC = {
  "h1": "Dormarion",
  "meta_a": "Residence &middot; Tarrytown, Austin, TX",
  "kicker": "Cantilevered steel planter &middot; Angle iron rim &middot; COB lights &middot; Plasma cut address sign",
- "hero": im("Black steel planter in a front yard in Tarrytown, Austin, with large agaves and grasses in river rock on its upper level, a lower cantilevered planter of small artichoke agaves, and the house number and street name cut through the steel and glowing orange, above a bed of pale river rock and dark boulders",
-            "IMG_6319", big="IMG_6319-1200"),
+ "hero": IM("Black steel planter in a front yard in Tarrytown, Austin, with large agaves and grasses in river rock on its upper level, a lower cantilevered planter of small artichoke agaves, and the house number and street name cut through the steel and glowing orange, above a bed of pale river rock and dark boulders",
+            (D + "IMG_6319-tall-800.webp", 800), (D + "IMG_6319-tall-1200.webp", 1200)),
+ "hero_wide": IM("Black steel planter in a front yard in Tarrytown, Austin, with large agaves and grasses in river rock on its upper level, a lower cantilevered planter of small artichoke agaves, and the house number and street name cut through the steel and glowing orange, above a bed of pale river rock and dark boulders",
+                 (D + "IMG_6319-wide-1600.webp", 1600), (D + "IMG_6319-wide-2400.webp", 2400)),
  "hero_pos": "50% 46%",
  "nar_eb": "Design Intent &middot; Tarrytown, Austin",
  "h2": "Two steel planters, out of level. Now a cantilever, copper, and light.",
@@ -223,7 +225,7 @@ finally:
 
 # Move the builder's added CSS (CSS_ADD and the hero position rule) out of the shell block into a second <style> block.
 _h = "".join(_caught)
-_added = proj_lib.CSS_ADD + f'.thr-img{{object-position:{SPEC["hero_pos"]}}}\n'
+_added = proj_lib.CSS_ADD + f'.thr-img{{object-position:{SPEC["hero_pos"]}}}\n' + ".thr-media picture{display:contents}\n"
 assert _h.count("<style>") == 1 and _h.count(_added + "</style>") == 1
 _h = _h.replace(_added + "</style>", "</style>\n<style>" + _added + "</style>")
 assert re.search(r"<style>(.*?)</style>", _h, re.S).group(1) == _shell_css, "shell CSS changed"

@@ -68,6 +68,8 @@ SPEC = {
  "kicker": "Triangle pavers &middot; Obsidian gravel &middot; Lit steel edge &middot; Floating planter",
  "hero": im("Triangle limestone pavers set in black obsidian gravel at dusk, with artichoke agaves along a fountain faced in green mosaic tile and a lit tiled water wall under a floating planter between two stone columns, in Circle C, Austin",
             "triangle-pavers-water-wall-lit"),
+ "hero_wide": IM("Triangle limestone pavers set in black obsidian gravel at dusk, with artichoke agaves along a fountain faced in green mosaic tile and a lit tiled water wall under a floating planter between two stone columns, in Circle C, Austin",
+                 (D + "triangle-pavers-water-wall-lit-wide-1600.webp", 1600), (D + "triangle-pavers-water-wall-lit-wide-2400.webp", 2400)),
  "hero_pos": "50% 48%",
  "nar_eb": "Design Intent &middot; Circle C, Austin",
  "h2": "Cracked slabs out. Triangles in.",

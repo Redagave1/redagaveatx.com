@@ -123,6 +123,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/patio-contractor-austin-tx.html"
+  to = "/blog/patio-contractor-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/lawn-care-austin-tx.html"
   to = "/blog/lawn-care-austin-tx"
   status = 301

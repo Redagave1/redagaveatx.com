@@ -85,6 +85,8 @@ The size, the finish, the base, and the access to the yard drive the price. Our 
 
 Every Red Agave project starts with a free consultation, and the CAD plan is included.
 
+Comparing bids? Our [patio contractor guide](patio-contractor-austin-tx) lists what a patio bid should say, line by line.
+
 ## What Sources Did We Use?
 
 We read each of these in November 2026.

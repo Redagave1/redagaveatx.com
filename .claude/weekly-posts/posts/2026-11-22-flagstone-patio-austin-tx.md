@@ -96,6 +96,8 @@ An old patio can stay as the base for something new. In [Circle C](../locations/
 
 For what drives the price of a new patio, see our [patio cost guide](patio-cost-austin-tx). Every Red Agave project starts with a free consultation, and the CAD plan is included.
 
+Comparing bids? Our [patio contractor guide](patio-contractor-austin-tx) lists what a patio bid should say, line by line.
+
 ## What Sources Did We Use?
 
 We read each of these in November 2026.

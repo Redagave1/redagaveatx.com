@@ -140,7 +140,7 @@ It goes dormant. Bermudagrass, zoysia, and St. Augustine are warm-season grasses
 
 - **Water.** AgriLife's calendar: "Don't irrigate during the late fall, winter, or early spring when bermudagrass is dormant."
 - **Color.** A lawn seeded with [winter rye](winter-rye-grass-austin-tx) stays green until spring, and it is mowed through the winter.
-- **Leaves.** Our [fall yard cleanup](fall-yard-cleanup-austin-tx) guide covers when the leaves come down in Austin and which ones to haul.
+- **Leaves.** Our [fall yard cleanup](fall-yard-cleanup-austin-tx) guide covers when the leaves come down in Austin and which ones to haul, and our [spring yard cleanup](spring-yard-cleanup-austin-tx) guide covers the live oak drop and what to cut back.
 
 [[fig images/blog/best-sod-austin-tx/dormant-winter-lawn-flagstone-patio-800.webp | Straw-colored winter lawn in front of a curved two-level flagstone patio banded in dark steel, outside sliding glass doors with a holiday wreath, in Austin || A warm-season lawn in winter in Austin: dormant, not dead.]]
 

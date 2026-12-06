@@ -148,7 +148,7 @@ Eight lines. A visit from us covers the first four.
 | Trim the oaks | Late fall is best. Before February 1. Paint every cut. |
 | Seed winter rye | Only on an established lawn |
 | Turn the watering down | Stay on your watering day |
-| Book the spring cleanup | For yards under live oaks |
+| Book the [spring cleanup](spring-yard-cleanup-austin-tx) | For yards under live oaks |
 
 ## What Sources Did We Use?
 

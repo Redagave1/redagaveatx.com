@@ -95,7 +95,7 @@ Watering with a hand-held hose is allowed at any time under Austin Water's rules
 
 Yes. It grows while the rest of the yard rests. Dr. McAfee says annual ryegrass "grows quickly and requires frequent mowing," at a height of about 2 to 2.5 inches, most of all in late fall and early spring.
 
-We mow. A lawn in winter rye stays on the mowing schedule through the cold months. Our [lawn service](../services/lawn-service-austin-tx) page lists that work.
+We mow. A lawn in winter rye stays on the mowing schedule through the cold months. Our [lawn care guide](lawn-care-austin-tx) has Texas A&M's mowing height for each summer grass. Our [lawn service](../services/lawn-service-austin-tx) page lists that work.
 
 ## What Is the Catch in Spring?
 

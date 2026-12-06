@@ -24,11 +24,11 @@ FAQS = [
     ("Is Red Agave insured?",
      "Yes. We carry workers' compensation and general liability insurance. Ask us for the certificate of insurance."),
     ("How high should St. Augustine grass be cut in Austin?",
-     "3.5 to 4 inches in summer. That is the highest setting on most mowers. Taller grass shades the soil and keeps the roots cooler."),
+     "Texas A&M AgriLife Extension gives St. Augustinegrass a mowing range of 2.5 to 4 inches. Grass in shade is kept at the top of that range."),
     ("How high should Bermuda grass be cut in Austin?",
-     "1.5 to 2 inches in summer, at the higher end in extreme heat."),
+     "Texas A&M AgriLife Extension gives common bermudagrass a range of 1 to 3 inches, and recommends 1 to 2 inches for home lawns cut with a rotary mower."),
     ("How often does a lawn need mowing in an Austin summer?",
-     "By the grass. Bermuda is mowed every 5 to 7 days, St. Augustine and Zoysia every 7 to 10 days, and buffalo grass every 10 to 14 days. No mowing should take more than one third of the blade."),
+     "About weekly while the grass is growing. Texas A&M AgriLife Extension says bermudagrass home lawns must often be mowed weekly in the growing season, and that warm-season grasses can need mowing twice a week in peak summer growth. No mowing should take more than one third of the blade."),
     ("When should a lawn be aerated in Austin?",
      "Late September through mid-October, with core aeration. Aeration works once the soil has enough organic matter to hold the holes open, so compost comes first on a tired lawn."),
     ("Why is my grass thinning?",
@@ -62,16 +62,16 @@ S += sec("The Work", "Do We Mow?", f"""    <p>Yes. We are designers and builders
     <p>The same company builds the rest of the yard. See everything we build on our <a href="hardscaping-austin-tx">hardscaping</a> page and our <a href="design-build-austin-tx">design-build</a> page.</p>
     <p>Managing a property? Our guide to <a href="../blog/property-management-landscaping-austin-tx">landscaping for property managers</a> covers our insurance, what a visit includes, and the City of Austin rules that land on the owner. Oaks are trimmed on their own calendar: see <a href="../blog/when-to-trim-oak-trees-austin-tx">when to trim oak trees</a>. We also do <a href="../blog/fall-yard-cleanup-austin-tx">fall yard cleanups</a> and <a href="../blog/make-ready-yard-cleanup-austin-tx">make-ready cleanups</a>, and we seed <a href="../blog/winter-rye-grass-austin-tx">winter rye</a>.</p>""")
 
-S += sec("Mowing Height", "How High Should Austin Grass Be Cut?", f"""    <p>Higher than most lawns are cut. Taller grass shades the soil, slows evaporation, and keeps the roots 10 to 15 degrees cooler than scalped turf.</p>
+S += sec("Mowing Height", "How High Should Austin Grass Be Cut?", f"""    <p>Each grass has its own height. Texas A&amp;M AgriLife Extension's <a href="https://agrilifeextension.tamu.edu/wp-content/uploads/2026/03/mowing.pdf">mowing guide</a> gives a range for each grass and one optimal height inside it.</p>
     <table class="cost-table">
-      <thead><tr><th>Grass</th><th>Summer Height</th><th>Summer Mowing</th></tr></thead><tbody>
-      <tr><td>St. Augustine</td><td>3.5 to 4 inches</td><td>Every 7 to 10 days</td></tr>
-      <tr><td>Bermuda</td><td>1.5 to 2 inches</td><td>Every 5 to 7 days</td></tr>
-      <tr><td>Zoysia</td><td>2.5 to 3 inches</td><td>Every 7 to 10 days</td></tr>
-      <tr><td>Buffalo grass</td><td>3 to 4 inches</td><td>Every 10 to 14 days</td></tr>
+      <thead><tr><th>Grass</th><th>AgriLife's Range</th><th>AgriLife's Optimal Height</th></tr></thead><tbody>
+      <tr><td>St. Augustine</td><td>2.5 to 4 inches</td><td>2.5 inches</td></tr>
+      <tr><td>Common Bermuda</td><td>1 to 3 inches</td><td>1.5 inches</td></tr>
+      <tr><td>Zoysia, coarse bladed</td><td>1 to 2.5 inches</td><td>1.5 inches</td></tr>
+      <tr><td>Buffalo grass</td><td>2 to 4 inches</td><td>2.5 inches</td></tr>
       </tbody></table>
-    <p>One rule covers every grass: never remove more than one third of the blade in a single mowing. If St. Augustine has reached 6 inches and the target is 4, it is cut to 4.5 first and mowed again three or four days later. Scalping exposes the soil to direct sun.</p>
-    <p>Our guide to <a href="../blog/summer-landscaping-austin-tx">keeping a yard alive in an Austin summer</a> covers heat stress and what not to do in the hot months.</p>""", alt=True)
+    <p>One rule covers every grass: never remove more than one third of the blade in a single mowing. AgriLife says bermudagrass home lawns must often be mowed weekly in the growing season. Grass in shade is kept at the top of its range.</p>
+    <p>Our <a href="../blog/lawn-care-austin-tx">lawn care guide</a> has the full table, the one-third rule, and what to do with the clippings. Our guide to <a href="../blog/summer-landscaping-austin-tx">keeping a yard alive in an Austin summer</a> covers heat stress and what not to do in the hot months.</p>""", alt=True)
 
 S += sec("Grass Types", "Which Grass Is in Your Lawn?", f"""    <p>Sun decides first, and water decides second. Most Austin lawns are Bermuda, Zoysia, or St. Augustine, and each is cared for differently.</p>
     <table class="cost-table">

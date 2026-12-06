@@ -26,7 +26,7 @@ Five jobs on one quote.
 
 | Job | What is done |
 |---|---|
-| Mowing | The lawn is mowed |
+| Mowing | The lawn is mowed. See our [lawn care guide](lawn-care-austin-tx) |
 | Bush trimming | The bushes are trimmed |
 | Leaf and debris cleanup | Cleared with high-powered backpack blowers |
 | Junk removal | Junk on the property is loaded and hauled away |

@@ -69,7 +69,10 @@ def build(ROOT, sp):
     areas = sp.get("areas", ["Austin", "Westlake Hills", "Lakeway", "Barton Creek", "Bee Cave", "Circle C", "Tarrytown", "Cedar Park", "Round Rock", "Pflugerville"])
     service = {"@context": "https://schema.org", "@type": "Service", "name": sp["service_name"], "serviceType": sp["service_type"], "url": url, "image": sp["og_img"],
                "provider": {"@type": "HomeAndConstructionBusiness", "@id": "https://www.redagaveatx.com/#business", "name": "Red Agave Landscape", "url": "https://www.redagaveatx.com",
-                            "telephone": "+15126957566", "areaServed": [{"@type": "City", "name": a} for a in areas]},
+                            "telephone": "+15126957566",
+                            # Google requires an address on every business entry; without it audits mark the entry invalid (Semrush, 2026-12-06)
+                            "address": {"@type": "PostalAddress", "streetAddress": "820 Indian Tree Trail", "addressLocality": "Austin", "addressRegion": "TX", "postalCode": "78748", "addressCountry": "US"},
+                            "areaServed": [{"@type": "City", "name": a} for a in areas]},
                "description": sp["service_desc"]}
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

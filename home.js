@@ -1,3 +1,6 @@
+// SOURCE FILE. The home page loads home.min.js, not this file.
+// After any edit here, rebuild the small copy (esbuild is already on this Mac with the Remotion project):
+//   ~/.cache/redagave-remotion/node_modules/.bin/esbuild home.js --minify --charset=utf8 --legal-comments=none --outfile=home.min.js
 // ═══════════════════════════════════════════
 // MAIN SITE JS — Red Agave Landscape
 // All in one IIFE, validated clean

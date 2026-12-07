@@ -468,15 +468,14 @@ a{text-decoration:none;color:inherit}
 .hslide{
   position:absolute;inset:0;
   background-size:cover;background-position:center 38%;
-  opacity:0;transition:opacity 2.2s ease;
+  opacity:0;transition:opacity .8s ease-in;
   will-change:transform;
 }
-/* First slide: fully visible before JS runs, no fade-in delay */
-.hslide:first-child{opacity:0.55;transition:none}
-.hslide.active{opacity:0.55}
+/* One picture at a time: the old one fades out while the new one fades in, 0.8 s.
+   The first slide carries "active" in the markup, so it shows before the script runs. */
+.hslide.active{opacity:0.55;transition:opacity .8s ease-out}
 #hero-slide-1{background-image:url('images/hero/IMG_8586-1440.webp')}
 @media (max-width:768px){#hero-slide-1{background-image:url('images/hero/IMG_8586-800.webp')}}
-.hslide.prev{opacity:0.55;transition:opacity 2.2s ease 0.6s}
 .hslide-dots{
   position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
   z-index:4;display:flex;gap:10px;

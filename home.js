@@ -549,26 +549,41 @@ function onGsap(fn) { gsapQueue.push(fn); }
     requestAnimationFrame(frame);
   })();
 
-  // ── HERO SLIDESHOW — crossfade with prev class to prevent blank gap ──
+  // ── HERO SLIDESHOW — one picture at a time: the old one fades out while the new one
+  // fades in (0.8 s, set in the page CSS). Jensen, 2026-12-07: less overlap between the pictures. ──
   (function(){
     const slides = document.querySelectorAll('.hslide');
     const dots   = document.querySelectorAll('.hsdot');
     let cur = 0, timer;
+    // A slide's picture is requested after page load. Never fade to a slide whose picture has not arrived.
+    function ready(el){
+      if (el.id === 'hero-slide-1' || el._ok) return true;
+      var m = /url\(["']?([^"')]+)/.exec(el.style.backgroundImage || '');
+      if (!m) return false;
+      if (!el._img){ el._img = new Image(); el._img.onload = function(){ el._ok = true; }; el._img.src = m[1]; }
+      if (el._img.complete && el._img.naturalWidth) el._ok = true;
+      return !!el._ok;
+    }
     function goTo(n){
-      // Mark old slide as 'prev' — fades out slowly with delay, no blank gap
+      n = (n + slides.length) % slides.length;
+      if (n === cur) return;
       slides[cur].classList.remove('active');
-      slides[cur].classList.add('prev');
       dots[cur].classList.remove('active');
-      var oldIdx = cur;
-      // Remove prev after transition completes
-      setTimeout(function(){ slides[oldIdx].classList.remove('prev'); }, 3000);
-      cur = (n + slides.length) % slides.length;
-      slides[cur].classList.remove('prev');
+      cur = n;
       slides[cur].classList.add('active');
       dots[cur].classList.add('active');
     }
-    function next(){ goTo(cur + 1); }
+    function next(){
+      var n = (cur + 1) % slides.length;
+      if (ready(slides[n])) goTo(n);
+    }
     function startTimer(){ timer = setInterval(next, 6000); }
+    // Check the later pictures as they arrive, so the first change is not held up.
+    var prime = setInterval(function(){
+      var all = true;
+      slides.forEach(function(s){ if (!ready(s)) all = false; });
+      if (all) clearInterval(prime);
+    }, 700);
     dots.forEach(d => d.addEventListener('click', function(){
       clearInterval(timer);
       goTo(+this.dataset.idx);

@@ -550,7 +550,8 @@ function onGsap(fn) { gsapQueue.push(fn); }
   })();
 
   // ── HERO SLIDESHOW — one picture at a time: the old one fades out while the new one
-  // fades in (0.8 s, set in the page CSS). Jensen, 2026-12-07: less overlap between the pictures. ──
+  // fades in (1.8 s, set in the page CSS), and each picture stays 9 s. Jensen, 2026-12-07: no long
+  // overlap of two pictures; then "have the pictures on longer and have more fade between them". ──
   (function(){
     const slides = document.querySelectorAll('.hslide');
     const dots   = document.querySelectorAll('.hsdot');
@@ -577,7 +578,7 @@ function onGsap(fn) { gsapQueue.push(fn); }
       var n = (cur + 1) % slides.length;
       if (ready(slides[n])) goTo(n);
     }
-    function startTimer(){ timer = setInterval(next, 6000); }
+    function startTimer(){ timer = setInterval(next, 9000); }
     // Check the later pictures as they arrive, so the first change is not held up.
     var prime = setInterval(function(){
       var all = true;

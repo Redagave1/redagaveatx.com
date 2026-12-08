@@ -40,6 +40,7 @@
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/riverview/hero.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/axehandle/hero.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/blazyk/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/triangle-pavers-water-wall-lit.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/flycatcher/hero.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/featured/DSC04039.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/ulit/029.webp</image:loc></image:image>
@@ -331,7 +332,7 @@
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/IMG_8949.webp</image:loc></image:image>
   </url>
   <url><loc>https://www.redagaveatx.com/projects/hopeland</loc>
-    <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/banner-tall-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/IMG_9628.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/IMG_9678.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/IMG_9566.webp</image:loc></image:image>
@@ -449,7 +450,7 @@
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/signal-point/01-concrete-fire-pit-steel-court-jasmine-trellis-800.webp</image:loc></image:image>
   </url>
   <url><loc>https://www.redagaveatx.com/projects/southeast-austin-water-feature</loc>
-    <image:image><image:loc>https://www.redagaveatx.com/images/projects/se-austin-fire-water/24-water-feature-fire-pits-overview-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/se-austin-fire-water/24-water-feature-fire-pits-overview-tall-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/se-austin-fire-water/19-finished-water-feature-fire-pit-dusk-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/se-austin-fire-water/22-water-feature-channel-fire-top-view-800.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/se-austin-fire-water/23-boulder-fire-pit-lit-edging-800.webp</image:loc></image:image>
@@ -544,8 +545,19 @@
     <image:image><image:loc>https://www.redagaveatx.com/images/designs/floating-triangle-planter-sketch.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/dormarion/IMG_6363.webp</image:loc></image:image>
   </url>
+  <url><loc>https://www.redagaveatx.com/projects/padua</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/triangle-pavers-water-wall-lit.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/triangle-pavers-fountain-day.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/triangle-pavers-lit-steel-edge.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/triangle-paver-walkway-front-entry-dusk.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/elephant-ears-artichoke-agaves-fountain.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/zoom-triangle-pavers-obsidian-gravel-1125.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/zoom-cob-light-steel-edge-1125.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/zoom-floating-planter-water-wall-1125.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/southeast-austin-triangle-planter/13-floating-triangle-planter-dusk-1125.webp</image:loc></image:image>
+  </url>
   <url><loc>https://www.redagaveatx.com/projects/dormarion</loc>
-    <image:image><image:loc>https://www.redagaveatx.com/images/projects/dormarion/IMG_6319.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/dormarion/IMG_6319-tall-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/dormarion/IMG_6350.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/dormarion/IMG_6295.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/dormarion/IMG_6356.webp</image:loc></image:image>
@@ -1431,5 +1443,76 @@
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/IMG_8976.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/IMG_9007.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/signal-point/01-concrete-fire-pit-steel-court-jasmine-trellis-800.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/floating-boulder-fire-pit-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/IMG_9007.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/IMG_9051.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/zoom-boulder-fire-pit-obsidian-look-fire-glass-1125.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/IMG_9085.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/IMG_8976.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/property-management-landscaping-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/svc-lawn-service-austin-tx/lawn-steel-edged-beds-gravel-fire-court-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/front-lawn-full-sun-steel-edge-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/how-to-prepare-yard-for-sod-austin-tx/new-sod-steel-edge-gravel-step-pads-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/dormant-winter-lawn-flagstone-patio-800.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/when-to-trim-oak-trees-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/blazyk/IMG_8667.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/bee-cave-deck/deck-terraces.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/how-to-light-a-stone-wall-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/riverview/zoom-black-cantera-wall-cob-light-1125.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/riverview/before.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/riverview/IMG_9899.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/riverview/IMG_0011.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/winter-rye-grass-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/dormant-winter-lawn-flagstone-patio-800.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/fall-yard-cleanup-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/lawn-under-trees-fire-pit-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/small-lawn-concrete-pads-fire-pit-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/svc-lawn-service-austin-tx/lawn-beside-concrete-pavers-800.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/make-ready-yard-cleanup-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/front-lawn-full-sun-steel-edge-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/east-austin-steel-boulders/03-finished-steel-edging-boulders-mulch-fern-1200.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/front-walkway-ideas-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/triangle-pavers-water-wall-lit.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/triangle-pavers-fountain-day.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/triangle-paver-walkway-front-entry-dusk.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/triangle-pavers-lit-steel-edge.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/cob-light-channel-edge-fountain.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/elephant-ears-artichoke-agaves-fountain.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/lawn-care-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/front-lawn-full-sun-steel-edge-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/small-lawn-concrete-pads-fire-pit-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/lawn-under-trees-fire-pit-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/dormant-winter-lawn-flagstone-patio-800.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/patio-contractor-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/zoom-marbled-concrete-formed-in-steel-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/padua/triangle-pavers-fountain-day.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/flycatcher/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/riverview/IMG_9899.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/banner-tall-1200.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/spring-yard-cleanup-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/svc-lawn-service-austin-tx/lawn-steel-edged-beds-gravel-fire-court-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/riverview/IMG_0011.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/blog/best-sod-austin-tx/lawn-under-trees-fire-pit-1200.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/pergola-cost-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/IMG_9566.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_5344.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/steel-pergolas/welding-steel-pergola-frame-on-site-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/IMG_9652.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/south-austin-screened-room/07-cedar-skylight-well-ceiling-fan-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/steel-pergolas/weathered-steel-pergola-flagstone-patio-768.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/south-austin-screened-room/01-steel-pergola-frame-on-slab-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/south-austin-screened-room/05-finished-screened-room-exterior-1200.webp</image:loc></image:image>
   </url>
 </urlset>

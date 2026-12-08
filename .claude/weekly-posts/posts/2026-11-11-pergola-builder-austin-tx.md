@@ -106,7 +106,7 @@ Cedar Park and the other cities around Austin have their own rules. Many neighbo
 - **Top:** custom-cut steel triangles
 - **Under it:** pendant lights, a dining table, and composite decking over the old flagstone
 
-Every Red Agave project starts with a free consultation, and the CAD plan is included. We build pergolas across the Austin area, including [Cedar Park](../locations/cedar-park-tx) and [Circle C](../locations/circle-c-tx). For materials and cost ranges, see our [Austin pergola guide](pergola-guide-austin-tx).
+Every Red Agave project starts with a free consultation, and the CAD plan is included. We build pergolas across the Austin area, including [Cedar Park](../locations/cedar-park-tx) and [Circle C](../locations/circle-c-tx). For materials, see our [Austin pergola guide](pergola-guide-austin-tx). For prices, see our [pergola cost guide](pergola-cost-austin-tx).
 
 ## FAQ: Questions We Hear
 

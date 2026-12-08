@@ -32,6 +32,7 @@ The table gives the range each of our cost guides publishes for the Austin area,
 | Synthetic turf | $7 to $12 per square foot | [Synthetic turf cost](synthetic-turf-cost-austin-tx) |
 | Fence | $15 to $65 per linear foot | [Fence cost](fence-cost-austin-tx) |
 | Deck | Cedar $30 to $50 per square foot, IPE hardwood $55 to $80 per square foot | [Deck cost](deck-cost-austin-tx) |
+| Pergola | $50 to $90 per square foot | [Pergola cost](pergola-cost-austin-tx) |
 | Yard drainage | $2,000 to $10,000 for most residential projects | [Drainage cost](drainage-cost-austin-tx) |
 | Landscape lighting | $2,000 to $6,000 for a standard residential project | [Landscape lighting cost](landscape-lighting-cost-austin-tx) |
 | Water feature | $1,500 to $35,000 or more, by type | [Water feature cost](water-feature-cost-austin-tx) |

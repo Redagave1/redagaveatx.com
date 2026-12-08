@@ -85,7 +85,7 @@ The photos below show the same parts as our crew built them. More of our drawing
 - **Lawn:** artificial turf
 - **Built:** 2024, by our own crew
 
-See [the full Circle C project](../projects/hopeland). For materials and cost ranges, see our [Austin pergola guide](pergola-guide-austin-tx). Every Red Agave project starts with a free consultation, and the CAD plan is included.
+See [the full Circle C project](../projects/hopeland). For materials, see our [Austin pergola guide](pergola-guide-austin-tx). For prices, see our [pergola cost guide](pergola-cost-austin-tx). Every Red Agave project starts with a free consultation, and the CAD plan is included.
 
 ## FAQ: Questions We Hear
 

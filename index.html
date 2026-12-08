@@ -474,6 +474,8 @@ a{text-decoration:none;color:inherit}
 /* One picture at a time: the old one fades out while the new one fades in, 1.8 s.
    The first slide carries "active" in the markup, so it shows before the script runs. */
 .hslide.active{opacity:0.55;transition:opacity 1.8s ease-out}
+/* A night picture is already dark, so it is shown less dimmed than the daylight ones. */
+.hslide.lift.active{opacity:0.9}
 #hero-slide-1{background-image:url('images/hero/IMG_8586-1440.webp')}
 @media (max-width:768px){#hero-slide-1{background-image:url('images/hero/IMG_8586-800.webp')}}
 .hslide-dots{
@@ -2140,7 +2142,7 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
   <!-- HERO SLIDESHOW -->
   <div class="hero-slides" id="hero-slides">
     <div class="hslide active" id="hero-slide-1"></div>
-    <div class="hslide" data-bg="images/hero/flycatcher-pool-night-1440.webp" data-bg-m="images/hero/flycatcher-pool-night-800.webp"></div>
+    <div class="hslide lift" data-bg="images/hero/flycatcher-pool-night-1440.webp" data-bg-m="images/hero/flycatcher-pool-night-800.webp"></div>
     <div class="hslide" data-bg="images/hero/IMG_9712-1440.webp" data-bg-m="images/hero/IMG_9712-800.webp"></div>
   </div>
   <!-- Slide dots -->

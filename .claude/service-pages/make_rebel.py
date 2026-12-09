@@ -5,8 +5,9 @@ call the area Travis Heights or South River City (looked up), and the page says 
 Facts: the approved name and description (Houzz gallery project 13) and what the five photos plainly show.
 The description says "Built by Red Agave Landscape" (not "designed and built"), and it does not say who built the pool,
 so the page only says we built the ipe deck around it.
-"We did 2 ipe decks" is not on the page: the photos show one deck along two sides of the pool, and he has not said where
-a second deck is. DSC04001 (a small deck with white chairs) and DSC04110 (steel planters at a gray house) come from the
+Two ipe decks: he wrote "We did 2 ipe decks", and when asked said "there is another deck at rebel but pics are not great"
+(2026-12-08). So the page says Red Agave built two ipe decks here and shows the one around the pool. No photo of the second
+deck is on the site. DSC04001 (a small deck with white chairs) and DSC04110 (steel planters at a gray house) come from the
 same camera roll but are other yards: do not add them here.
 Until 2026-12-08 this was a regular page at /projects/pool-ipe-deck-bamboo-screen (301 redirect in netlify.toml), and
 featured.html carried an old unlinked card for it called "The Desert Glass Garden". The image folder kept its name.
@@ -36,7 +37,7 @@ def zoom(alt, name):
 
 FAQS = [
  ("What wood is this pool deck?",
-  "Ipe. Red Agave Landscape built this ipe deck around a dark pool on Rebel in Travis Heights, Austin."),
+  "Ipe. Red Agave Landscape built two ipe decks at this house on Rebel in Travis Heights, Austin. The one in these photos wraps a dark pool."),
  ("What screens the pool?",
   "Bamboo. A bamboo screen runs along the fence, behind the row of loungers."),
  ("How does the deck meet the pool?",
@@ -53,10 +54,10 @@ SPEC = {
  "date": "2026-11-20",
  "modified": "2026-12-08",
  "title": "Rebel: Ipe Pool Deck, Travis Heights, Austin | Red Agave",
- "desc": "Travis Heights, Austin backyard by Red Agave: an ipe deck built around a dark pool, with a row of loungers and a bamboo screen along the fence.",
+ "desc": "Travis Heights, Austin backyard by Red Agave: two ipe decks, one built around a dark pool, with a row of loungers and a bamboo screen.",
  "og_title": "Rebel: Ipe Deck Around a Dark Pool With a Bamboo Screen, Travis Heights | Red Agave",
  "headline": "Rebel: Ipe Deck Around a Dark Pool With a Bamboo Screen in Travis Heights, Austin, TX",
- "schema_desc": "An ipe deck built by Red Agave Landscape around a dark pool on Rebel in Travis Heights, Austin, with a row of loungers and a bamboo screen along the fence. The deck runs along two sides of the pool, meets a band of pale coping, and turns the corner on a diagonal. Bamboo and broad-leaved plants grow along the pool behind a steel edge.",
+ "schema_desc": "Two ipe decks built by Red Agave Landscape at a house on Rebel in Travis Heights, Austin. The one shown wraps a dark pool, with a row of loungers and a bamboo screen along the fence. That deck runs along two sides of the pool, meets a band of pale coping, and turns the corner on a diagonal. Bamboo and broad-leaved plants grow along the pool behind a steel edge.",
  "schema_images": [D + "pool-ipe-deck-share.webp", G + "DSC04039.webp", G + "DSC04040.webp"],
  "share": D + "pool-ipe-deck-share.webp",
  "area": "Travis Heights, Austin, TX",
@@ -64,7 +65,7 @@ SPEC = {
  "crumb": "Rebel",
  "h1": "Rebel",
  "meta_a": "Residence &middot; Travis Heights, Austin, TX",
- "kicker": "Ipe deck &middot; Dark pool &middot; Bamboo screen",
+ "kicker": "Two ipe decks &middot; Dark pool &middot; Bamboo screen",
  "hero": IM("Ipe deck around a dark pool with pale coping in Travis Heights, Austin, with a row of loungers on the deck, a wood rocking chair, and a bamboo screen along the fence",
             (D + "ipe-deck-dark-pool-loungers-bamboo-800.webp", 800), (D + "ipe-deck-dark-pool-loungers-bamboo-1200.webp", 1200), (G + "DSC04039.webp", 1600)),
  "hero_pos": "50% 60%",
@@ -72,7 +73,7 @@ SPEC = {
  "h2": "Ipe around dark water. Bamboo along the fence.",
  "pulse": "Ipe &middot; Dark Pool &middot; Bamboo",
  "paras": [
-  'Red Agave Landscape built this ipe <a href="../services/custom-decks-austin-tx">deck</a> around a dark pool on Rebel in Travis Heights, Austin. A row of loungers sits on the deck, and a bamboo screen runs along the fence behind them.',
+  'Red Agave Landscape built two ipe <a href="../services/custom-decks-austin-tx">decks</a> at this house on Rebel in Travis Heights, Austin. This one wraps a dark pool. A row of loungers sits on the deck, and a bamboo screen runs along the fence behind them.',
   'The deck runs along two sides of the pool and meets a band of pale coping at the water. At the corner of the pool the boards turn, and the two runs meet on a diagonal.',
   'The bamboo grows above the fence line. Along the far side of the pool a steel edge holds the planting bed, with broad-leaved plants in front of the bamboo and the coping below them. See our guide to <a href="../blog/pool-landscaping-ideas-austin-tx">pool landscaping</a>.',
   'Our guide to <a href="../blog/ipe-vs-composite-decking-austin-tx">ipe and composite decking</a> compares the two for Austin yards.',
@@ -109,11 +110,11 @@ SPEC = {
  "bp": {
   "title": "The <em>blueprint</em>.",
   "chapters": [
-   ("01 / Deck", "Ipe", ["Ipe deck boards", "Deck on two sides of the pool", "Boards meet on a diagonal at the corner", "Deck meets the pale pool coping"]),
+   ("01 / Decks", "Ipe", ["Two ipe decks on the property", "Pool deck on two sides of the pool", "Boards meet on a diagonal at the corner", "Deck meets the pale pool coping"]),
    ("02 / Screen", "Bamboo", ["Bamboo screen along the fence", "Bamboo above the fence line", "Panel of bamboo poles on the fence"]),
    ("03 / Planting", "Along the Pool", ["Steel edge along the planting bed", "Broad-leaved plants", "Bamboo behind them"]),
   ],
-  "meta": [("Area", "Travis Heights"), ("Deck", "Ipe"), ("Water", "Dark Pool"), ("Screen", "Bamboo")],
+  "meta": [("Area", "Travis Heights"), ("Decks", "Two, in Ipe"), ("Water", "Dark Pool"), ("Screen", "Bamboo")],
  },
  "faqs": FAQS,
  "links": [

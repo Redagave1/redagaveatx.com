@@ -92,7 +92,7 @@ SPEC = {
  "links": [
   ("../services/water-features-austin-tx", "Water features"),
   ("../services/landscape-design-austin-tx", "Landscape design"),
-  ("boulder-stream-steel-fire-trough", "A boulder stream with fire"),
+  ("south-3rd", "A boulder stream with fire"),
   ("./", "All projects"),
   ("../contact", "Free consultation"),
  ],

@@ -1,6 +1,8 @@
-"""Builds projects/south-austin-screened-room.html (Signature Project 11).
+"""Builds projects/sunridge.html (regular project, listed on /projects/).
+Jensen, 2026-12-08: "South austin screened room regular project name sunridge". Until then the page was a signature page at
+/projects/south-austin-screened-room (301 redirect in netlify.toml); its card and list entry are off featured.html.
 Facts: the Houzz description and the post custom-pergola-build-south-austin-tx.
-Run: python3 -I .claude/service-pages/make_south_austin_screened_room.py .
+Run: python3 -I .claude/service-pages/make_sunridge.py .
 """
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -8,7 +10,8 @@ from proj_lib import build, IM
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
 D = "images/projects/south-austin-screened-room/"
-SE = "images/projects/se-austin-fire-water/"
+CS = "images/projects/courtyard-stream-japanese-maple/"
+G = "images/gallery/"
 
 def im(alt, name, big=1200):
     files = [(f"{D}{name}-800.webp", 800)] + ([(f"{D}{name}-{big}.webp", big)] if big else [])
@@ -28,22 +31,22 @@ FAQS = [
 ]
 
 SPEC = {
- "slug": "south-austin-screened-room",
- "num": "11",
+ "slug": "sunridge",
  "date": "2026-11-20",
- "title": "Steel-Framed Screened Room, South Austin | Red Agave",
- "desc": "South Austin screened room by Red Agave: a welded steel frame on a concrete slab, a metal roof, a cedar plank ceiling, and two cedar-lined skylights.",
- "og_title": "Steel-Framed Screened Room With Cedar Skylights, South Austin | Red Agave",
- "headline": "Steel-Framed Screened Room With Cedar Skylights in South Austin, TX",
- "schema_desc": "A welded steel frame on a concrete slab at the back doors, finished as a screened room. Square steel tube finished black, a ribbed metal roof, a cedar plank ceiling, two skylights with cedar-lined wells, a ceiling fan, and black-framed screens on three sides. Designed and built by Red Agave Landscape.",
+ "modified": "2026-12-08",
+ "title": "Sunridge: Steel Screened Room, South Austin | Red Agave",
+ "desc": "Sunridge, South Austin screened room by Red Agave: a welded steel frame on a concrete slab, a metal roof, a cedar ceiling, and two cedar-lined skylights.",
+ "og_title": "Sunridge: Steel-Framed Screened Room With Cedar Skylights, South Austin | Red Agave",
+ "headline": "Sunridge: Steel-Framed Screened Room With Cedar Skylights in South Austin, TX",
+ "schema_desc": "A welded steel frame on a concrete slab at the back doors of a house on Sunridge in South Austin, finished as a screened room. Square steel tube finished black, a ribbed metal roof, a cedar plank ceiling, two skylights with cedar-lined wells, a ceiling fan, and black-framed screens on three sides. Designed and built by Red Agave Landscape.",
  "schema_images": [D + "screened-room-interior-share.webp", D + "09-screened-room-interior-1200.webp", D + "05-finished-screened-room-exterior-1200.webp"],
  "share": D + "screened-room-interior-share.webp",
  "area": "South Austin, TX",
  "place": "South Austin, Texas",
- "crumb": "Steel-Framed Screened Room With Cedar Skylights",
- "h1": "Steel-Framed Screened Room With Cedar Skylights",
+ "crumb": "Sunridge",
+ "h1": "Sunridge",
  "meta_a": "Residence &middot; South Austin, TX",
- "kicker": "Welded steel &middot; Metal roof &middot; Cedar ceiling &middot; Two skylights",
+ "kicker": "Steel-framed screened room &middot; Cedar ceiling &middot; Two skylights",
  "hero": im("Inside a screened room in South Austin with a cedar plank ceiling, a skylight, a black ceiling fan, black-framed screens, and an outdoor sofa on the concrete slab",
             "09-screened-room-interior"),
  "hero_pos": "50% 14%",
@@ -51,7 +54,7 @@ SPEC = {
  "h2": "A steel frame first. Then a roof, cedar, and screens.",
  "pulse": "Steel &middot; Cedar &middot; Metal Roof &middot; Screens",
  "paras": [
-  'Red Agave Landscape designed and built this screened room in South Austin. It is a welded steel frame on a concrete slab at the back doors of the house, finished with a ribbed metal roof, a cedar plank ceiling, two skylights, a ceiling fan, and black-framed screens on three sides.',
+  'Red Agave Landscape designed and built this screened room on Sunridge in South Austin. It is a welded steel frame on a concrete slab at the back doors of the house, finished with a ribbed metal roof, a cedar plank ceiling, two skylights, a ceiling fan, and black-framed screens on three sides.',
   'The frame is square steel tube, welded and finished black. The posts are slim, so the walls are almost all screen. From the sofa you see the yard, and the frame reads as thin black lines. A low rail ties the posts together, and a screen door with a pet door built into it opens to the yard.',
   'The skylights were planned in the steel. The roof framing has a rectangular opening for each one, welded in before the roof went on. The cedar ceiling was carried up into each opening, so each skylight sits at the top of a cedar well. The solid roof shades the back doors, and the skylights bring the daylight back in. The room began as a <a href="../services/pergolas-austin-tx">pergola frame</a>.',
  ],
@@ -119,11 +122,12 @@ SPEC = {
   ("../services/outdoor-living-austin-tx", "Outdoor living"),
   ("../blog/steel-vs-aluminum-pergola-austin-tx", "Steel vs aluminum pergolas"),
   ("../blog/patio-cover-permit-austin-tx", "Patio cover permits"),
+  ("./", "All projects"),
   ("../contact", "Free consultation"),
  ],
- "next": {"href": "southeast-austin-water-feature", "eb": "Next / 10", "title": "<em>Silhouette.</em>",
-          "im": IM("Round raised water feature with a curved steel fire pit burning in front and a steel planter behind, at dusk in Southeast Austin",
-                   (SE + "24-water-feature-fire-pits-overview-800.webp", 800), (SE + "24-water-feature-fire-pits-overview-1200.webp", 1200))},
+ "next": {"href": "courtyard-stream-japanese-maple", "eb": "Next Project", "title": "Courtyard <em>Stream.</em>",
+          "im": IM("Japanese maple with red leaves over a small stream running between boulders beside a glass wall in an Austin courtyard",
+                   (CS + "japanese-maple-over-courtyard-stream-800.webp", 800), (G + "IMG_8283.webp", 1200))},
 }
 
 build(ROOT, SPEC)

@@ -13,6 +13,7 @@ P = "images/projects/"
 G = "images/gallery/"
 MAD = P + "madison/"
 SE, SR, EA = P + "se-austin-fire-water/", P + "south-austin-screened-room/", P + "east-austin-steel-boulders/"
+# POOL is the Rebel project and STREAM is the South 3rd project (named by Jensen 2026-12-08); the image folders kept their names.
 POOL, STREAM, COURT, TRI = (P + "pool-ipe-deck-bamboo-screen/", P + "boulder-stream-steel-fire-trough/",
                             P + "courtyard-stream-japanese-maple/", P + "triangle-fire-pit-stock-tank-pool/")
 
@@ -33,6 +34,7 @@ BANDS = [
  (G + "IMG_5451.webp", (0, 270, 1600, 1180), STREAM + "zoom-lit-steel-edging-stream-dusk"),
  (G + "IMG_8186.webp", (0, 170, 1600, 1080), STREAM + "zoom-water-pouring-from-boulder-fire-trough"),
  (G + "IMG_8182.webp", (0, 250, 1600, 1160), STREAM + "zoom-boulder-stream-ferns-steel-bed"),
+ (G + "IMG_5466.webp", (0, 250, 1600, 1160), STREAM + "zoom-steel-fire-pit-between-two-boulders-lit-water"),
  (G + "IMG_8283.webp", (0, 860, 1200, 1543), COURT + "zoom-stream-water-between-boulders"),
  (G + "IMG_6284.webp", (0, 560, 1200, 1243), COURT + "zoom-boulders-purple-foliage-fern"),
  (G + "IMG_8275.webp", (0, 380, 1200, 1063), COURT + "zoom-japanese-maple-over-stream"),
@@ -66,6 +68,10 @@ RESIZE = [
  (G + "DSC04040.webp", POOL + "ipe-deck-corner-bamboo-screen-800.webp", 800),
  (G + "DSC04041.webp", POOL + "ipe-deck-pool-loungers-under-trees-800.webp", 800),
  (G + "DSC04042.webp", POOL + "ipe-deck-rocking-chair-pool-coping-800.webp", 800),
+ (G + "DSC04049.webp", POOL + "bamboo-steel-edge-plants-pool-coping-800.webp", 800),
+ (G + "IMG_5466.webp", STREAM + "steel-fire-pit-suspended-between-two-boulders-800.webp", 800),
+ (G + "IMG_5466.webp", STREAM + "steel-fire-pit-suspended-between-two-boulders-1200.webp", 1200),
+ (G + "IMG_8177.webp", STREAM + "welded-steel-beds-boulder-stream-from-above-800.webp", 800),
  (G + "IMG_5474.webp", STREAM + "steel-fire-trough-boulder-stream-dusk-800.webp", 800),
  (G + "IMG_5474.webp", STREAM + "steel-fire-trough-boulder-stream-dusk-1200.webp", 1200),
  (G + "IMG_5491.webp", STREAM + "boulder-stream-fire-trough-grasses-800.webp", 800),

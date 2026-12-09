@@ -1287,26 +1287,74 @@
   force = true
 
 [[redirects]]
+  from = "/projects/sunridge.html"
+  to = "/projects/sunridge"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/projects/south-austin-screened-room.html"
-  to = "/projects/south-austin-screened-room"
+  to = "/projects/sunridge"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects/south-austin-screened-room"
+  to = "/projects/sunridge"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects/franklin-avenue.html"
+  to = "/projects/franklin-avenue"
   status = 301
   force = true
 
 [[redirects]]
   from = "/projects/east-austin-steel-edging-boulders.html"
-  to = "/projects/east-austin-steel-edging-boulders"
+  to = "/projects/franklin-avenue"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects/east-austin-steel-edging-boulders"
+  to = "/projects/franklin-avenue"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects/rebel.html"
+  to = "/projects/rebel"
   status = 301
   force = true
 
 [[redirects]]
   from = "/projects/pool-ipe-deck-bamboo-screen.html"
-  to = "/projects/pool-ipe-deck-bamboo-screen"
+  to = "/projects/rebel"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects/pool-ipe-deck-bamboo-screen"
+  to = "/projects/rebel"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects/south-3rd.html"
+  to = "/projects/south-3rd"
   status = 301
   force = true
 
 [[redirects]]
   from = "/projects/boulder-stream-steel-fire-trough.html"
-  to = "/projects/boulder-stream-steel-fire-trough"
+  to = "/projects/south-3rd"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects/boulder-stream-steel-fire-trough"
+  to = "/projects/south-3rd"
   status = 301
   force = true
 

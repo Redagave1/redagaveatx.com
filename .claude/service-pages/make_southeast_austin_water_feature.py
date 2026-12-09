@@ -134,9 +134,10 @@ SPEC = {
   ("../designs", "Design plans"),
   ("../contact", "Free consultation"),
  ],
- "next": {"href": "chrysler-bend", "eb": "Next / 09", "title": "Chrysler <em>Bend.</em>",
-          "im": IM("Floating triangle steel planter with a variegated century agave at dusk, lit from its rim above basalt gravel, in Southeast Austin",
-                   (TP + "13-floating-triangle-planter-dusk-800.webp", 800), (TP + "13-floating-triangle-planter-dusk-1125.webp", 1125))},
+ "next": {"href": "south-3rd", "eb": "Next / 13", "title": "South <em>3rd.</em>",
+          "im": IM("Steel fire pit suspended between two boulders and burning over lava rock, with lit water running under it, in South Austin",
+                   ("images/projects/boulder-stream-steel-fire-trough/steel-fire-pit-suspended-between-two-boulders-800.webp", 800),
+                   ("images/projects/boulder-stream-steel-fire-trough/steel-fire-pit-suspended-between-two-boulders-1200.webp", 1200))},
 }
 
 build(ROOT, SPEC)

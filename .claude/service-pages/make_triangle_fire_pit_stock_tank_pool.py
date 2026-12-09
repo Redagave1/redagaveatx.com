@@ -10,7 +10,7 @@ from proj_lib import build, IM
 ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
 D = "images/projects/triangle-fire-pit-stock-tank-pool/"
 G = "images/gallery/"
-NX = "images/projects/pool-ipe-deck-bamboo-screen/"
+NX = "images/projects/east-austin-steel-boulders/"
 
 def zoom(alt, name):
     return IM(alt, (f"{D}{name}-800.webp", 800), (f"{D}{name}-1125.webp", 1125))
@@ -94,11 +94,12 @@ SPEC = {
   ("../services/pools-austin-tx", "Pools"),
   ("../blog/custom-fire-pits-austin-tx", "How we design fire pits"),
   ("./", "All projects"),
+  ("../services/landscape-design-austin-tx", "Austin landscape design"),
   ("../contact", "Free consultation"),
  ],
- "next": {"href": "pool-ipe-deck-bamboo-screen", "eb": "Next Project", "title": "Ipe <em>Deck.</em>",
-          "im": IM("Ipe deck around a dark pool with a row of loungers and a bamboo screen along the fence in Austin",
-                   (NX + "ipe-deck-dark-pool-loungers-bamboo-800.webp", 800), (NX + "ipe-deck-dark-pool-loungers-bamboo-1200.webp", 1200))},
+ "next": {"href": "franklin-avenue", "eb": "Next Project", "title": "Franklin <em>Avenue.</em>",
+          "im": IM("Finished steel edging running into boulders in an East Austin front yard, holding black mulch with a fern on one side and river rock on the other",
+                   (NX + "03-finished-steel-edging-boulders-mulch-fern-800.webp", 800), (NX + "03-finished-steel-edging-boulders-mulch-fern-1200.webp", 1200))},
 }
 
 build(ROOT, SPEC)

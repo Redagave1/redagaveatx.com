@@ -85,7 +85,9 @@ Lawn stays only where it gets used. That matters in Austin, where watering is li
 
 With a free visit to your yard. We walk it with you, take measurements, and study sun, shade, drainage, soil, and existing trees. Design development takes 2 to 4 weeks, depending on scope, and the CAD plan is included. Then our own crew builds what we draw.
 
-See our [landscape design](../services/landscape-design-austin-tx) service, more drawings on our [design plans](../designs) page, and a plan next to its finished yard in our post on [landscape design services](landscape-design-services-austin-tx).
+See our [landscape design](../services/landscape-design-austin-tx) service, more drawings on our [design plans](../designs) page, and a plan next to its finished yard in our post on [landscape design services](landscape-design-services-austin-tx). For a fifth layout, with a kitchen, a fire pit and a stream, see [backyard layout ideas](backyard-layout-ideas-austin-tx).
+
+For the full scope of what we design and build, see our [high-end landscaping in Austin](../services/luxury-landscaping-austin-tx).
 
 ## FAQ: Questions We Hear
 

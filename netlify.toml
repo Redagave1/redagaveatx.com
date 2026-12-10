@@ -123,6 +123,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/backyard-layout-ideas-austin-tx.html"
+  to = "/blog/backyard-layout-ideas-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/pergola-cost-austin-tx.html"
   to = "/blog/pergola-cost-austin-tx"
   status = 301

@@ -1,7 +1,7 @@
 order	url	status	date	note
-0.3	https://www.redagaveatx.com/blog/backyard-layout-ideas-austin-tx	todo		new post 2026-12-10; request first
-0.5	https://www.redagaveatx.com/projects/south-3rd	todo		new address 2026-12-08 (was boulder-stream-steel-fire-trough)
-0.6	https://www.redagaveatx.com/projects/rebel	todo		new address 2026-12-08 (was pool-ipe-deck-bamboo-screen)
+0.3	https://www.redagaveatx.com/blog/backyard-layout-ideas-austin-tx	requested	2026-12-10	new post 2026-12-10; request first
+0.5	https://www.redagaveatx.com/projects/south-3rd	requested	2026-12-10	new address 2026-12-08 (was boulder-stream-steel-fire-trough)
+0.6	https://www.redagaveatx.com/projects/rebel	requested	2026-12-10	new address 2026-12-08 (was pool-ipe-deck-bamboo-screen)
 1	https://www.redagaveatx.com/services/landscape-design-austin-tx	requested	2026-11-26	
 2	https://www.redagaveatx.com/services/patios-austin-tx	requested	2026-11-26	
 3	https://www.redagaveatx.com/services/luxury-landscaping-austin-tx	requested	2026-11-26	
@@ -39,7 +39,7 @@ order	url	status	date	note
 35	https://www.redagaveatx.com/projects/axehandle	todo		
 36	https://www.redagaveatx.com/projects/ulit	todo		
 37	https://www.redagaveatx.com/projects/southeast-austin-water-feature	todo		
-38	https://www.redagaveatx.com/projects/sunridge	todo		new address 2026-12-08 (was south-austin-screened-room)
+38	https://www.redagaveatx.com/projects/sunridge	requested	2026-12-10	new address 2026-12-08 (was south-austin-screened-room)
 39	https://www.redagaveatx.com/reviews	todo		
 40	https://www.redagaveatx.com/blog/	todo		
 41	https://www.redagaveatx.com/services	todo		
@@ -151,18 +151,18 @@ order	url	status	date	note
 147	https://www.redagaveatx.com/blog/landscape-lighting-cost-austin-tx	todo		
 148	https://www.redagaveatx.com/blog/landscape-lighting-guide-austin-tx	todo		
 149	https://www.redagaveatx.com/blog/landscape-lighting-installation-austin-tx	todo		
-150	https://www.redagaveatx.com/blog/limestone-pavers-vs-concrete-austin-tx	todo		
-151	https://www.redagaveatx.com/blog/low-maintenance-landscaping-austin-tx	todo		
-152	https://www.redagaveatx.com/blog/modern-backyard-ideas-austin-tx	todo		
-153	https://www.redagaveatx.com/blog/native-plants-austin-landscaping	todo		
-154	https://www.redagaveatx.com/blog/natural-stone-vs-pavers-austin-tx	todo		
-155	https://www.redagaveatx.com/blog/natural-turf-vs-artificial-turf-austin-tx	todo		
-156	https://www.redagaveatx.com/blog/outdoor-kitchen-cost-austin-tx	todo		
-157	https://www.redagaveatx.com/blog/outdoor-living-space-guide-austin-tx	todo		
-158	https://www.redagaveatx.com/blog/patio-cost-austin-tx	todo		
-159	https://www.redagaveatx.com/blog/patio-cover-permit-austin-tx	todo		
-160	https://www.redagaveatx.com/blog/patio-design-ideas-austin-tx	todo		
-161	https://www.redagaveatx.com/blog/pavers-with-artificial-turf-austin-tx	todo		
+150	https://www.redagaveatx.com/blog/limestone-pavers-vs-concrete-austin-tx	requested	2026-12-10	quota exceeded 2026-12-08; requested 2026-12-10 after quota exceeded 2026-12-08
+151	https://www.redagaveatx.com/blog/low-maintenance-landscaping-austin-tx	indexed	2026-12-10	already on Google
+152	https://www.redagaveatx.com/blog/modern-backyard-ideas-austin-tx	indexed	2026-12-10	already on Google
+153	https://www.redagaveatx.com/blog/native-plants-austin-landscaping	indexed	2026-12-10	already on Google
+154	https://www.redagaveatx.com/blog/natural-stone-vs-pavers-austin-tx	indexed	2026-12-10	already on Google
+155	https://www.redagaveatx.com/blog/natural-turf-vs-artificial-turf-austin-tx	indexed	2026-12-10	already on Google
+156	https://www.redagaveatx.com/blog/outdoor-kitchen-cost-austin-tx	indexed	2026-12-10	already on Google
+157	https://www.redagaveatx.com/blog/outdoor-living-space-guide-austin-tx	indexed	2026-12-10	already on Google
+158	https://www.redagaveatx.com/blog/patio-cost-austin-tx	requested	2026-12-10	requested 2026-12-10
+159	https://www.redagaveatx.com/blog/patio-cover-permit-austin-tx	indexed	2026-12-10	already on Google
+160	https://www.redagaveatx.com/blog/patio-design-ideas-austin-tx	requested	2026-12-10	requested 2026-12-10
+161	https://www.redagaveatx.com/blog/pavers-with-artificial-turf-austin-tx	requested	2026-12-10	requested 2026-12-10
 162	https://www.redagaveatx.com/blog/pergola-guide-austin-tx	todo		
 163	https://www.redagaveatx.com/blog/pink-fairy-duster-austin-tx	todo		
 164	https://www.redagaveatx.com/blog/plants-that-survive-austin-summer	todo		
@@ -198,7 +198,7 @@ order	url	status	date	note
 194	https://www.redagaveatx.com/blog/yucca-rostrata-austin-tx	todo		
 195	https://www.redagaveatx.com/projects/	todo		
 197	https://www.redagaveatx.com/projects/courtyard-stream-japanese-maple	todo		
-198	https://www.redagaveatx.com/projects/franklin-avenue	todo		new address 2026-12-08 (was east-austin-steel-edging-boulders)
+198	https://www.redagaveatx.com/projects/franklin-avenue	requested	2026-12-10	new address 2026-12-08 (was east-austin-steel-edging-boulders)
 200	https://www.redagaveatx.com/projects/signal-point	todo		
 201	https://www.redagaveatx.com/projects/strass-drive	todo		
 202	https://www.redagaveatx.com/projects/triangle-fire-pit-stock-tank-pool	todo		

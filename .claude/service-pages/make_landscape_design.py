@@ -57,7 +57,7 @@ FAQS = [
     ("How long does landscape design take?",
      "Design development takes 2 to 4 weeks, depending on the scope of the project. Construction runs from about 4 weeks for a focused backyard to 8 to 16 weeks for a full property."),
     ("Can I see real plans you have drawn?",
-     "Yes. Six of our plans are on this page beside the finished yards, and thirteen of our drawings are on our design plans page. Every drawing is our own work."),
+     "Yes. Six of our plans are on this page beside the finished yards, and fourteen of our drawings are on our design plans page. Every drawing is our own work."),
     ("Does the finished yard match the plan?",
      "Each plan on this page is shown beside the yard our crew built from it. Some details were refined in the build. In Southeast Austin the front fire pit became a curve of steel that follows the pool wall, and in Circle C the fire was set in a boulder on a low deck platform."),
     ("Can I see the design on my own house before it is built?",
@@ -112,7 +112,7 @@ S += sec("Plan to Built", "What Does a Red Agave Design Look Like Once It Is Bui
           frame(P + "southeast-austin-triangle-planter/03-floating-triangle-planter-agave-lit-800.webp", "Finished black triangle steel planter with a variegated century agave floating above a raised steel bed of basalt gravel, lit from its rim, in a front yard in Southeast Austin", "Built", photo=True),
           '''<p><strong>On the sketch:</strong> a black triangle planter with an agave in it, set on raised steel beds that step toward the front door, drawn over the front of the house.</p>
     <p><strong>Built:</strong> welded steel shaped like an upside-down pyramid, carried on one post above terraced steel beds of basalt gravel. The planter and the beds each have a light rim. See <a href="../projects/chrysler-bend">the project page</a> and <a href="../blog/floating-triangle-steel-planter-austin-tx">the sketch, the build, and the finished planter</a>.</p>''')}
-    <p style="margin-top:40px">Thirteen of our drawings are on the <a href="../designs">design plans</a> page, and more finished work is on our <a href="../featured">Signature Projects</a> page.</p>
+    <p style="margin-top:40px">Fourteen of our drawings are on the <a href="../designs">design plans</a> page, and more finished work is on our <a href="../featured">Signature Projects</a> page.</p>
 <p>More finished projects, by area: <a href="../projects/dormarion">cantilevered steel planters in Tarrytown</a>, <a href="../projects/madison">a floating boulder fire pit in Crestview</a>, <a href="../projects/riverview">a cantera wall and fire pit in Holly</a>, and <a href="../projects/axehandle">a courtyard and fire pit in Pearson Ranch</a>.</p>""")
 
 S += sec("Owner-Designed", "How Does Red Agave Design a Landscape?", """    <p>At your property, with the build in mind. A landscape design is only as good as what gets built from it. We draw every plan knowing how our crew will build it: how the steel gets cut and welded, how deep the base goes, and where the water will run.</p>

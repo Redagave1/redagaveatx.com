@@ -28,7 +28,7 @@ FAQS = [
     ("Do you build outdoor kitchens under a roof?",
      "Yes. In West Lake Hills the kitchen stands under its own flat roof with a wood ceiling. In East Austin an L-shaped kitchen runs along the walls of a covered patio."),
     ("What does a patio cover cost in Austin?",
-     "Every patio cover is priced after a free on-site consultation. The size, the frame, the roof, the ceiling, the screens, and the electrical work drive the price. Our Austin pergola guide covers materials and cost ranges."),
+     "Every patio cover is priced after a free on-site consultation. The size, the frame, the roof, the ceiling, the screens, and the electrical work drive the price. Our patio cover cost guide gives our prices by size."),
 ]
 
 S = ""
@@ -132,7 +132,7 @@ S += sec("Our Work", "Where Have We Built Roofed Structures?", f"""    <ul>
          "East Austin at dusk: the screened porch, the pool, the lounge under the shade sail, and the kitchen.")}
     {AREAS}
     {STANDING}
-    <p>For materials and cost ranges, see our <a href="../blog/pergola-guide-austin-tx">Austin pergola guide</a>. More of our built work is on the <a href="../featured">Signature Projects</a> page.</p>""")
+    <p>For prices by size, see our <a href="../blog/patio-cover-cost-austin-tx">patio cover cost guide</a>. For materials, see our <a href="../blog/pergola-guide-austin-tx">Austin pergola guide</a>. More of our built work is on the <a href="../featured">Signature Projects</a> page.</p>""")
 
 ANSWER = ("<strong>Red Agave Landscape</strong> designs and builds patio covers, pavilions, and screened rooms in Austin, TX. "
           "Each one has a solid roof, a finished wood ceiling, and the lights and the fan wired in above the boards. "

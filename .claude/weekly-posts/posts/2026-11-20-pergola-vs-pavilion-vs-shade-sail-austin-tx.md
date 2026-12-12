@@ -90,7 +90,7 @@ Size and attachment decide it. Austin Development Services lists the [work exemp
 
 A structure attached to the house is not a detached structure, so that exemption does not cover it. The city's [Do I Need a Permit](https://www.austintexas.gov/development-services/do-i-need-permit) tool walks through a project in about five minutes. We handle the permit and the plans, and our [patio cover permit guide](patio-cover-permit-austin-tx) covers the details.
 
-Every Red Agave project starts with a free consultation, and the CAD plan is included. For prices, see our [pergola cost guide](pergola-cost-austin-tx).
+Every Red Agave project starts with a free consultation, and the CAD plan is included. For prices, see our [pergola cost guide](pergola-cost-austin-tx) and our [patio cover cost guide](patio-cover-cost-austin-tx).
 
 ## What Sources Did We Use?
 

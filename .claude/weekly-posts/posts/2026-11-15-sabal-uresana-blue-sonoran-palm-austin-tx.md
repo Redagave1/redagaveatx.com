@@ -65,7 +65,7 @@ Three of them form their own branch in western Mexico. Sabal uresana is the nort
 
 Richard Felger and Elaine Joyal described every palm of Sonora in 1999. They call Sabal uresana the most widespread palm in the state, one of six native species there, and they note that its plants and fruits are among the largest of any Sabal.
 
-It is not the Mexican blue palm. That name belongs to Brahea armata, a palm from a different genus. The section on identification shows how to tell them apart.
+It is not the Mexican blue palm. That name belongs to Brahea armata, a palm from a different genus. Its thornless relative, [Brahea nitida](brahea-nitida-austin-tx), has a post of its own. The section on identification shows how to tell them apart.
 
 ## Where Does the Name Come From?
 

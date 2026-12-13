@@ -19,8 +19,9 @@ Rules that apply to every plant page: only Jensen's own photos go on the site, s
 | Red fairy duster | *Calliandra californica* | 4 | A black steel planter on a Circle C project (originals taken 2026-10-06) | [/blog/red-fairy-duster-austin-tx](https://www.redagaveatx.com/blog/red-fairy-duster-austin-tx) |
 | Arroyo sweetwood | *Myrospermum sousanum* | 5 | A tree in far South Austin | [/blog/arroyo-sweetwood-austin-tx](https://www.redagaveatx.com/blog/arroyo-sweetwood-austin-tx) |
 | Dioon (with sago palm for comparison) | *Dioon edule* | 6 | A shaded gravel courtyard in East Austin | [/blog/dioon-vs-sago-palm-austin-tx](https://www.redagaveatx.com/blog/dioon-vs-sago-palm-austin-tx) |
+| Brahea nitida (Sinaloa hesper palm) | *Brahea calcarea (sold as Brahea nitida)* | 6 | South Austin, 2026-12-12 (from the photos' camera data): young palms in nursery pots. Jensen has not said whose yard or nursery | [/blog/brahea-nitida-austin-tx](https://www.redagaveatx.com/blog/brahea-nitida-austin-tx) |
 
-11 plants, 55 photos.
+12 plants, 61 photos.
 
 ### Gulf muhly (*Muhlenbergia capillaris*)
 
@@ -184,6 +185,23 @@ Rules that apply to every plant page: only Jensen's own photos go on the site, s
 | `dioon-group-wall` | 1200x1600, 800x1067 | Group of Dioon cycads in gravel in front of a sage-green wall in East Austin | blog/dioon-vs-sago-palm-austin-tx.html |
 | `dioon-leaf` | 1200x1600, 800x1067 | Single Dioon leaf with rows of narrow, flat leaflets in East Austin | blog/dioon-vs-sago-palm-austin-tx.html |
 | `dioon-leaflets` | 1200x1120, 800x747 | Close view of flat, sharp-tipped Dioon leaflets in a courtyard in East Austin | blog/dioon-vs-sago-palm-austin-tx.html |
+
+### Brahea nitida (Sinaloa hesper palm) (*Brahea calcarea (sold as Brahea nitida)*)
+
+- **Folder:** `images/plants/brahea-nitida/`
+- **Photographed:** South Austin, 2026-12-12 (from the photos' camera data): young palms in nursery pots. Jensen has not said whose yard or nursery
+- **Post:** /blog/brahea-nitida-austin-tx
+- **Instagram carousel:** `~/Desktop/Caroulsel/Brahea_Nitida/` (video cover with music + 6 slides, facts and sources file)
+- **Notes:** Plant note, 1,400 words, sources named. Originals: ~/Downloads/IMG_9931 to 9937.JPG and IMG_9929.MOV.
+
+| Photo | Sizes | What it shows | Used on |
+|---|---|---|---|
+| `01-brahea-nitida-backlit-fan-leaves` | 1200x1600, 800x1067 | Fan leaves of a young Brahea nitida palm with the low sun behind them, the folded segments glowing yellow-green — South Austin TX | blog/brahea-nitida-austin-tx.html |
+| `02-brahea-nitida-fan-leaf-center` | 1200x1600, 800x1067 | Center of a Brahea nitida fan leaf where every folded segment meets the top of the leaf stalk, in dappled sun — South Austin TX | blog/brahea-nitida-austin-tx.html |
+| `03-brahea-nitida-young-palms-in-sun` | 1200x1600, 800x1067 | Young Brahea nitida palms with the afternoon sun coming through the fan leaves, oak trees behind — South Austin TX | blog/brahea-nitida-austin-tx.html |
+| `04-brahea-nitida-silver-and-green-fans` | 1200x1600, 800x1067 | Young Brahea nitida palms in full sun, with one fan turned to show its silver underside beside bright green fans — South Austin TX | blog/brahea-nitida-austin-tx.html |
+| `05-brahea-nitida-silver-leaf-underside` | 1200x1600, 800x1067 | Close view of the underside of a Brahea nitida fan leaf, silver-white, with the folded segments running out from the leaf stalk — South Austin TX | blog/brahea-nitida-austin-tx.html |
+| `06-brahea-nitida-leaf-stalks-and-fans` | 1200x1600, 800x1067 | Young Brahea nitida palm in a nursery pot showing the smooth, thornless leaf stalks rising to green and silver fan leaves — South Austin TX | blog/brahea-nitida-austin-tx.html |
 
 ## 2. Carousel slide sets on the Mac
 

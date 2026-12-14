@@ -80,7 +80,7 @@ Behind every steel retaining wall, a 4-inch perforated drain pipe wrapped in fil
 
 Drainage is our first phase of construction. Water gets designed before the patio, the planting, or the lighting, because everything built on top relies on it.
 
-Our [drainage service](../services/drainage-austin-tx) page covers each system, our [drainage engineering guide](drainage-engineering-austin-tx) shows how they go together, and our [drainage cost guide](drainage-cost-austin-tx) covers pricing.
+Our [drainage service](../services/drainage-austin-tx) page covers each system, our [drainage engineering guide](drainage-engineering-austin-tx) shows how they go together, our [drainage cost guide](drainage-cost-austin-tx) covers pricing, and our [French drain cost guide](french-drain-cost-austin-tx) gives our price by the foot.
 
 ## Who Answers for a Drain You Cannot See?
 

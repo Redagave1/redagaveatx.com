@@ -123,6 +123,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/french-drain-cost-austin-tx.html"
+  to = "/blog/french-drain-cost-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/brahea-nitida-austin-tx.html"
   to = "/blog/brahea-nitida-austin-tx"
   status = 301

@@ -35,6 +35,7 @@ The table gives the range each of our cost guides publishes for the Austin area,
 | Pergola | $50 to $90 per square foot | [Pergola cost](pergola-cost-austin-tx) |
 | Patio cover or screened room | $120 to $140 per square foot with a metal roof, a cedar ceiling, and screens | [Patio cover cost](patio-cover-cost-austin-tx) |
 | Yard drainage | $2,000 to $10,000 for most residential projects | [Drainage cost](drainage-cost-austin-tx) |
+| French drain | $25 per linear foot, so a 100-foot run is $2,500 | [French drain cost](french-drain-cost-austin-tx) |
 | Landscape lighting | $2,000 to $6,000 for a standard residential project | [Landscape lighting cost](landscape-lighting-cost-austin-tx) |
 | Water feature | $1,500 to $35,000 or more, by type | [Water feature cost](water-feature-cost-austin-tx) |
 | Patio | Poured concrete starts at $14 per square foot; stone and pavers are priced in the guide | [Patio cost](patio-cost-austin-tx) |
@@ -62,7 +63,7 @@ A deck is priced by the square foot, and the wood sets the rate. Our [deck cost 
 
 ## How Much Do Drainage, Lighting, and Water Features Cost in Austin?
 
-- **Drainage:** $2,000 to $10,000 for most residential projects, and $5,000 to $15,000 for a comprehensive system with French drains, catch basins, and regrading. See the [drainage cost guide](drainage-cost-austin-tx)
+- **Drainage:** $2,000 to $10,000 for most residential projects, and $5,000 to $15,000 for a comprehensive system with French drains, catch basins, and regrading. A French drain alone is $25 per linear foot. See the [drainage cost guide](drainage-cost-austin-tx) and the [French drain cost guide](french-drain-cost-austin-tx)
 - **Landscape lighting:** $2,000 to $6,000 for a standard residential project. A front-yard-only package starts around $1,500, and a full-property design with premium fixtures and smart controls runs $8,000 to $12,000 or more. See the [landscape lighting cost guide](landscape-lighting-cost-austin-tx)
 - **Water features:** $1,500 to $8,000 for a standalone fountain, $5,000 to $15,000 for a pondless waterfall, and $15,000 to $35,000 or more for a pond with a waterfall. See the [water feature cost guide](water-feature-cost-austin-tx)
 

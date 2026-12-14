@@ -1,6 +1,9 @@
 order	url	status	date	note
-0.1	https://www.redagaveatx.com/blog/patio-cover-cost-austin-tx	todo		Quota Exceeded 2026-12-12 on first request; left todo
-0.2	https://www.redagaveatx.com/designs	todo		Plan 14 added 2026-12-12; request again
+0.02	https://www.redagaveatx.com/blog/french-drain-cost-austin-tx	todo		new cost guide 2026-12-14; request first
+0.05	https://www.redagaveatx.com/blog/brahea-nitida-austin-tx	requested	2026-12-14	requested 2026-12-14
+0.1	https://www.redagaveatx.com/blog/patio-cover-cost-austin-tx	requested	2026-12-14	requested 2026-12-14
+0.15	https://www.redagaveatx.com/blog/linear-fire-pit-build-cedar-creek-tx	requested	2026-12-14	requested 2026-12-14
+0.2	https://www.redagaveatx.com/designs	indexed	2026-12-14	already on Google 2026-12-14; Plan 14 not yet reported
 0.3	https://www.redagaveatx.com/blog/backyard-layout-ideas-austin-tx	requested	2026-12-10	new post 2026-12-10; request first
 0.4	https://www.redagaveatx.com/blog/pergola-cost-austin-tx	requested	2026-12-10	new post 2026-12-08; request first; quota exceeded 2026-12-08 evening
 0.5	https://www.redagaveatx.com/blog/lawn-care-austin-tx	requested	2026-12-08	new post 2026-12-06; request first
@@ -17,17 +20,17 @@ order	url	status	date	note
 0.74	https://www.redagaveatx.com/blog/winter-rye-grass-austin-tx	requested	2026-12-04	new post 2026-12-03; request first
 0.8	https://www.redagaveatx.com/blog/property-management-landscaping-austin-tx	requested	2026-12-03	new post, requested by hand the day it went live
 0.9	https://www.redagaveatx.com/blog/floating-boulder-fire-pit-austin-tx	requested	2026-12-02	new post, requested by hand the day it went live
-1	https://www.redagaveatx.com/services/landscape-design-austin-tx	requested	2026-11-26	
-2	https://www.redagaveatx.com/services/patios-austin-tx	requested	2026-11-26	
-3	https://www.redagaveatx.com/services/luxury-landscaping-austin-tx	requested	2026-11-26	
-4	https://www.redagaveatx.com/blog/outdoor-kitchen-builders-austin-tx	requested	2026-11-26	
-5	https://www.redagaveatx.com/blog/do-outdoor-kitchens-add-value-austin-tx	requested	2026-11-26	
-6	https://www.redagaveatx.com/blog/pergola-vs-pavilion-vs-shade-sail-austin-tx	requested	2026-11-26	
-7	https://www.redagaveatx.com/blog/ipe-vs-composite-decking-austin-tx	requested	2026-11-26	
+1	https://www.redagaveatx.com/services/landscape-design-austin-tx	requested	2026-12-14	first requested 2026-11-26; still not on Google 2026-12-14, requested again 2026-12-14
+2	https://www.redagaveatx.com/services/patios-austin-tx	requested	2026-12-14	first requested 2026-11-26; still not on Google 2026-12-14, requested again 2026-12-14
+3	https://www.redagaveatx.com/services/luxury-landscaping-austin-tx	requested	2026-12-14	first requested 2026-11-26; still unknown to Google 2026-12-14, requested again 2026-12-14
+4	https://www.redagaveatx.com/blog/outdoor-kitchen-builders-austin-tx	indexed	2026-12-14	requested 2026-11-26; on Google 2026-12-14
+5	https://www.redagaveatx.com/blog/do-outdoor-kitchens-add-value-austin-tx	indexed	2026-12-14	requested 2026-11-26; on Google 2026-12-14
+6	https://www.redagaveatx.com/blog/pergola-vs-pavilion-vs-shade-sail-austin-tx	indexed	2026-12-14	requested 2026-11-26; on Google 2026-12-14
+7	https://www.redagaveatx.com/blog/ipe-vs-composite-decking-austin-tx	indexed	2026-12-14	requested 2026-11-26; on Google 2026-12-14
 8	https://www.redagaveatx.com/blog/best-deck-materials-austin-tx	requested	2026-11-26	
 9	https://www.redagaveatx.com/blog/xeriscaping-benefits-austin-tx	requested	2026-11-26	
 10	https://www.redagaveatx.com/blog/hardscape-vs-xeriscape-austin-tx	requested	2026-11-26	
-11	https://www.redagaveatx.com/locations/westlake-hills-tx	requested	2026-11-26	
+11	https://www.redagaveatx.com/locations/westlake-hills-tx	indexed	2026-12-14	requested 2026-11-26; on Google 2026-12-14
 12	https://www.redagaveatx.com/locations/cedar-park-tx	indexed	2026-11-26	already on Google
 12.1	https://www.redagaveatx.com/blog/landscaping-cost-austin-tx	requested	2026-11-27	
 12.2	https://www.redagaveatx.com/blog/impervious-cover-austin-tx	requested	2026-11-27	
@@ -79,16 +82,16 @@ order	url	status	date	note
 51	https://www.redagaveatx.com/service-area	indexed	2026-12-02	
 52	https://www.redagaveatx.com/services/container-plunge-pools-austin-tx	indexed	2026-12-02	
 53	https://www.redagaveatx.com/services/custom-decks-austin-tx	indexed	2026-12-02	
-54	https://www.redagaveatx.com/services/custom-planters-austin-tx	requested	2026-12-02	
+54	https://www.redagaveatx.com/services/custom-planters-austin-tx	requested	2026-12-14	first requested 2026-12-02; still not on Google 2026-12-14, requested again 2026-12-14
 55	https://www.redagaveatx.com/services/design-build-austin-tx	indexed	2026-12-02	
-56	https://www.redagaveatx.com/services/drainage-austin-tx	requested	2026-12-02	
+56	https://www.redagaveatx.com/services/drainage-austin-tx	requested	2026-12-14	first requested 2026-12-02; still not on Google 2026-12-14, requested again 2026-12-14
 57	https://www.redagaveatx.com/services/fences-gates-austin-tx	requested	2026-12-02	
 58	https://www.redagaveatx.com/services/fire-pits-austin-tx	indexed	2026-12-02	
-59	https://www.redagaveatx.com/services/hardscaping-austin-tx	requested	2026-12-02	
+59	https://www.redagaveatx.com/services/hardscaping-austin-tx	requested	2026-12-14	first requested 2026-12-02; still not on Google 2026-12-14, requested again 2026-12-14
 60	https://www.redagaveatx.com/services/landscape-lighting-austin-tx	indexed	2026-12-02	
-61	https://www.redagaveatx.com/services/lawn-service-austin-tx	requested	2026-12-02	
+61	https://www.redagaveatx.com/services/lawn-service-austin-tx	requested	2026-12-14	first requested 2026-12-02; still unknown to Google 2026-12-14, requested again 2026-12-14
 62	https://www.redagaveatx.com/services/marbled-concrete-patios-austin-tx	indexed	2026-12-02	
-63	https://www.redagaveatx.com/services/masonry-concrete-austin-tx	requested	2026-12-02	
+63	https://www.redagaveatx.com/services/masonry-concrete-austin-tx	requested	2026-12-14	first requested 2026-12-02; still unknown to Google 2026-12-14, requested again 2026-12-14
 64	https://www.redagaveatx.com/services/outdoor-kitchens-austin-tx	indexed	2026-12-02	
 65	https://www.redagaveatx.com/services/outdoor-living-austin-tx	indexed	2026-12-02	
 66	https://www.redagaveatx.com/services/patio-covers-pavilions-austin-tx	indexed	2026-12-02	
@@ -96,9 +99,9 @@ order	url	status	date	note
 68	https://www.redagaveatx.com/services/pergolas-austin-tx	indexed	2026-12-02	
 69	https://www.redagaveatx.com/services/pools-austin-tx	indexed	2026-12-02	
 70	https://www.redagaveatx.com/services/retaining-walls-austin-tx	indexed	2026-12-02	
-71	https://www.redagaveatx.com/services/steel-edging-austin-tx	requested	2026-12-02	
+71	https://www.redagaveatx.com/services/steel-edging-austin-tx	requested	2026-12-14	first requested 2026-12-02; still not on Google 2026-12-14; re-request hit Quota Exceeded, send again next
 72	https://www.redagaveatx.com/services/steel-retaining-walls-austin-tx	indexed	2026-12-02	
-73	https://www.redagaveatx.com/services/turf-installation-austin-tx	requested	2026-12-02	
+73	https://www.redagaveatx.com/services/turf-installation-austin-tx	requested	2026-12-14	first requested 2026-12-02; not on Google per Pages report 2026-12-10; send again next
 74	https://www.redagaveatx.com/services/water-features-austin-tx	indexed	2026-12-02	
 75	https://www.redagaveatx.com/services/xeriscape-austin-tx	indexed	2026-12-02	
 76	https://www.redagaveatx.com/blog/circle-c-hoa-landscape-approval-austin-tx	requested	2026-11-30	

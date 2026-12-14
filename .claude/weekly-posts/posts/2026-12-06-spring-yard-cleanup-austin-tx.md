@@ -44,9 +44,9 @@ Four more jobs are added when the yard needs them.
 
 Clearing can start any time. Cutting back waits for the last freeze.
 
-Texas A&M AgriLife Extension in Travis County gives the date in its [January checklist](https://travis-tx.tamu.edu/about-2/horticulture/monthly-gardening-calendar-for-austin-area/january-gardening-checklist-for-austin/): "The average last frost day for the Austin area is February 25th according to the climate summary published by NOAA."
+Texas A&M AgriLife Extension in Travis County gives the date in its [January checklist](https://web.archive.org/web/20260519050952/https://travis-tx.tamu.edu/about-2/horticulture/monthly-gardening-calendar-for-austin-area/january-gardening-checklist-for-austin/): "The average last frost day for the Austin area is February 25th according to the climate summary published by NOAA."
 
-An average is not a promise. The same office's page on [weather strategies for Austin gardens](https://travis-tx.tamu.edu/about-2/horticulture/plant-problems-and-maintenance/weather-strategies-for-austin-gardens/) reads: "Last spring freeze average is February 25, latest on record: April 9."
+An average is not a promise. The same office's page on [weather strategies for Austin gardens](https://web.archive.org/web/20260519050934/https://travis-tx.tamu.edu/about-2/horticulture/plant-problems-and-maintenance/weather-strategies-for-austin-gardens/) reads: "Last spring freeze average is February 25, latest on record: April 9."
 
 | Work | When | Why |
 |---|---|---|
@@ -60,7 +60,7 @@ An average is not a promise. The same office's page on [weather strategies for A
 
 ## What Gets Cut Back in February?
 
-Perennials and ornamental grasses. AgriLife's [February checklist for Austin and Central Texas](https://travis-tx.tamu.edu/about-2/horticulture/monthly-gardening-calendar-for-austin-area/february-gardening-checklist-for-austin-and-central-texas/) says: "Cut back all perennial flowers and ornamental grasses. Cut perennials two to four inches above the ground." For grasses it gives six to 10 inches.
+Perennials and ornamental grasses. AgriLife's [February checklist for Austin and Central Texas](https://web.archive.org/web/20260519050957/https://travis-tx.tamu.edu/about-2/horticulture/monthly-gardening-calendar-for-austin-area/february-gardening-checklist-for-austin-and-central-texas/) says: "Cut back all perennial flowers and ornamental grasses. Cut perennials two to four inches above the ground." For grasses it gives six to 10 inches.
 
 The same checklist covers two more plants.
 
@@ -174,8 +174,8 @@ Each quote on this page was read on its source on December 6, 2026.
 
 | Topic | Source |
 |---|---|
-| Average last freeze | Texas A&M AgriLife Extension, Travis County: [January checklist](https://travis-tx.tamu.edu/about-2/horticulture/monthly-gardening-calendar-for-austin-area/january-gardening-checklist-for-austin/) and [weather strategies for Austin gardens](https://travis-tx.tamu.edu/about-2/horticulture/plant-problems-and-maintenance/weather-strategies-for-austin-gardens/) |
-| Perennials, grasses, roses, shrubs | Texas A&M AgriLife Extension, Travis County: [February checklist](https://travis-tx.tamu.edu/about-2/horticulture/monthly-gardening-calendar-for-austin-area/february-gardening-checklist-for-austin-and-central-texas/) |
+| Average last freeze | Texas A&M AgriLife Extension, Travis County: [January checklist](https://web.archive.org/web/20260519050952/https://travis-tx.tamu.edu/about-2/horticulture/monthly-gardening-calendar-for-austin-area/january-gardening-checklist-for-austin/) and [weather strategies for Austin gardens](https://web.archive.org/web/20260519050934/https://travis-tx.tamu.edu/about-2/horticulture/plant-problems-and-maintenance/weather-strategies-for-austin-gardens/) (archived copies) |
+| Perennials, grasses, roses, shrubs | Texas A&M AgriLife Extension, Travis County: [February checklist](https://web.archive.org/web/20260519050957/https://travis-tx.tamu.edu/about-2/horticulture/monthly-gardening-calendar-for-austin-area/february-gardening-checklist-for-austin-and-central-texas/) (archived copy) |
 | Pruning rules, topping | Texas A&M AgriLife: [proper pruning techniques](https://aggie-horticulture.tamu.edu/earthkind/landscape/proper-pruning-techniques/) |
 | Freeze damage | Texas A&M AgriLife: [Protecting Landscapes and Horticultural Crops from Frosts and Freezes](https://agrilifeextension.tamu.edu/wp-content/uploads/2025/03/Protecting-Plants-from-Frosts-Freezes-EHT-048.pdf), EHT-048, and Texas A&M Today: ["Learn To Live With Ugly" After Freeze Damage](https://today.tamu.edu/2023/01/09/learn-to-live-with-ugly-after-freeze-damage/) |
 | Crape myrtles | Texas A&M AgriLife Extension, Williamson County: [Crape Murder](https://williamson.agrilife.org/2019/02/21/crape-murder/) |

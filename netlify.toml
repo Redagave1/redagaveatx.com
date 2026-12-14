@@ -663,6 +663,18 @@
   force = true
 
 [[redirects]]
+  from = "/suppliers.html"
+  to = "/suppliers"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/work-with-us.html"
+  to = "/work-with-us"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/designs.html"
   to = "/designs"
   status = 301

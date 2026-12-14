@@ -1,0 +1,20 @@
+{
+  "note": "One entry per supplier. Jensen names the suppliers; descriptions come only from the supplier's own site or from Jensen. No prices. After editing, run make_site_pages.py.",
+  "groups": [
+    {
+      "title": "Stone and Pebbles",
+      "suppliers": [
+        {
+          "name": "Oasis Stoneworks",
+          "url": "https://oasis-stoneworks.com/",
+          "site_label": "oasis-stoneworks.com",
+          "tag": "Decorative stone &middot; Anaheim, California",
+          "added": "2026-12-14",
+          "source_read": "2026-12-14, oasis-stoneworks.com home, About, Contact and Nationwide Delivery pages",
+          "about": "Oasis Stoneworks is a veteran-owned direct importer of Mexican beach pebbles, founded by a Marine Corps veteran. The company says its pebbles are gathered by hand on the Pacific coast of Baja California, mainly around San Quint&iacute;n and El Rosario, and brought to its warehouse in Anaheim, California. From there it ships across the country, Texas included.",
+          "supplies": ["Mexican beach pebbles", "Polished black pebbles", "White marble pebbles", "Tumbled lava pebbles"]
+        }
+      ]
+    }
+  ]
+}

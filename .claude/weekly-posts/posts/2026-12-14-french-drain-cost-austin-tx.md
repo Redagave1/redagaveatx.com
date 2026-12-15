@@ -171,7 +171,7 @@ Start with the grade, not the drain. The International Residential Code, in sect
 
 So the order is:
 
-- **Grade first.** If the ground slopes toward the slab, fix the slope. A drain does not make up for ground that sends every storm to the foundation.
+- **Grade first.** If the ground slopes toward the slab, fix the slope. A drain does not make up for ground that sends every storm to the foundation. Our [yard grading cost guide](yard-grading-cost-austin-tx) gives our price by the cubic yard.
 - **Roof water second.** Downspouts go into solid pipe and out to an outlet.
 - **The French drain third,** for the water that is still in the soil after the first two are right.
 

@@ -36,6 +36,7 @@ The table gives the range each of our cost guides publishes for the Austin area,
 | Patio cover or screened room | $120 to $140 per square foot with a metal roof, a cedar ceiling, and screens | [Patio cover cost](patio-cover-cost-austin-tx) |
 | Yard drainage | $2,000 to $10,000 for most residential projects | [Drainage cost](drainage-cost-austin-tx) |
 | French drain | $25 per linear foot, so a 100-foot run is $2,500 | [French drain cost](french-drain-cost-austin-tx) |
+| Grading | About $60 per cubic yard to move dirt on site; $90 to $150 for dirt we bring in | [Yard grading cost](yard-grading-cost-austin-tx) |
 | Landscape lighting | $2,000 to $6,000 for a standard residential project | [Landscape lighting cost](landscape-lighting-cost-austin-tx) |
 | Water feature | $1,500 to $35,000 or more, by type | [Water feature cost](water-feature-cost-austin-tx) |
 | Patio | Poured concrete starts at $14 per square foot; stone and pavers are priced in the guide | [Patio cost](patio-cost-austin-tx) |

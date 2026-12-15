@@ -572,11 +572,15 @@
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/blazyk/hero.webp</image:loc></image:image>
   </url>
   <url><loc>https://www.redagaveatx.com/services/pergolas-austin-tx</loc>
-    <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_5344.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/services/pergolas/parts-of-a-pergola-diagram.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/steel-pergolas/welding-steel-pergola-frame-on-site-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/south-austin-screened-room/01-steel-pergola-frame-on-slab-800.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/south-austin-screened-room/09-screened-room-interior-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/IMG_9566.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/IMG_9652.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/gallery/IMG_5344.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/steel-pergolas/weathered-steel-pergola-flagstone-patio-768.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/IMG_9628.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.redagaveatx.com/images/projects/hopeland/IMG_9652.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/ulit/029.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/ulit/030.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/gallery/img-7335.webp</image:loc></image:image>
@@ -1566,5 +1570,11 @@
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/madison/after.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/blazyk/before.webp</image:loc></image:image>
     <image:image><image:loc>https://www.redagaveatx.com/images/projects/blazyk/IMG_3193.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.redagaveatx.com/blog/agave-snout-weevil-austin-tx</loc>
+    <image:image><image:loc>https://www.redagaveatx.com/images/plants/agave-snout-weevil/01-agave-snout-weevil-damage-rotted-heart-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/plants/whales-tongue-agave/whales-tongue-agave-rosette-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/plants/agave-snout-weevil/02-agave-snout-weevil-yellow-leaf-base-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.redagaveatx.com/images/plants/agave-snout-weevil/03-agave-snout-weevil-collapsed-core-detail-1200.webp</image:loc></image:image>
   </url>
 </urlset>

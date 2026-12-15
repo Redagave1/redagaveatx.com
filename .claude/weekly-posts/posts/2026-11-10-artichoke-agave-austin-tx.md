@@ -62,6 +62,8 @@ Keep the spines in mind. Every leaf ends in one, so set the plants back from the
 
 Artichoke agave belongs in a [xeriscape](../services/xeriscape-austin-tx) in full sun. We design and build plantings like these across Austin, including [Tarrytown](../locations/tarrytown-tx).
 
+**A smaller agave is also a safer one.** The agave snout weevil goes for the large agaves first. Our [agave snout weevil guide](agave-snout-weevil-austin-tx) covers the signs and what to do.
+
 ## FAQ: Questions We Hear
 
 ### How big does artichoke agave get?

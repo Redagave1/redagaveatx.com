@@ -56,6 +56,8 @@ Use one. A single rosette in a clear field of gravel does more than three crowde
 
 For a smaller rosette that fits a planter trough, see [artichoke agave](artichoke-agave-austin-tx). For a far larger one, see [Agave salmiana ‘Green Giant’](agave-salmiana-green-giant-austin-tx). We design and build plantings like these across Austin, including [Circle C](../locations/circle-c-tx).
 
+**Watch for the agave snout weevil.** Large agaves are the ones it goes for, and we see it on whale's tongue in Austin. Our [agave snout weevil guide](agave-snout-weevil-austin-tx) covers the signs and what to do.
+
 ## FAQ: Questions We Hear
 
 ### Does whale's tongue agave make pups?

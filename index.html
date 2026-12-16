@@ -2014,6 +2014,7 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
 }
 
 /* ══ MOBILE CTA BUTTON — Persistent on mobile ══ */
+#bk-form{scroll-margin-top:96px}
 #mobile-cta {
   display: none;
   position: fixed;
@@ -2968,8 +2969,12 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
 
 <!-- MOBILE CTA BUTTON — Persistent call-to-action on mobile -->
 <div id="mobile-cta">
-  <a href="/contact#bk-form">Get a Free Quote →</a>
+  <a href="#bk-form">Get a Free Quote →</a>
 </div>
-
+<script>
+/* hide the sticky quote button while the booking form is on screen, so it is never mistaken for the send button */
+(function(){var f=document.getElementById('bk-form'),c=document.getElementById('mobile-cta');if(!f||!c||!('IntersectionObserver' in window))return;
+new IntersectionObserver(function(e){c.style.visibility=e[0].isIntersecting?'hidden':''}).observe(f)})();
+</script>
 </body>
 </html>

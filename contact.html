@@ -1066,5 +1066,10 @@ function doPost(e) {
 <div id="mobile-cta">
   <a href="#bk-form">Get a Free Quote →</a>
 </div>
+<script>
+/* hide the sticky quote button while the booking form is on screen, so it is never mistaken for the send button */
+(function(){var f=document.getElementById('bk-form'),c=document.getElementById('mobile-cta');if(!f||!c||!('IntersectionObserver' in window))return;
+new IntersectionObserver(function(e){c.style.visibility=e[0].isIntersecting?'hidden':''}).observe(f)})();
+</script>
 </body>
 </html>

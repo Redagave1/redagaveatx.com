@@ -15,8 +15,8 @@ ROOT = sys.argv[1]
 HERE = os.path.dirname(os.path.abspath(__file__))
 PAGE = f"{ROOT}/services/pergolas-austin-tx.html"
 URL = "https://www.redagaveatx.com/services/pergolas-austin-tx"
-DATE = "2026-12-15"
-DATE_TXT = "December 15, 2026"
+DATE = "2026-12-16"
+DATE_TXT = "December 16, 2026"
 
 TITLE = "Pergola Builder Austin TX | Custom Steel & Cedar Pergolas"
 DESC = ("Custom pergolas in Austin, TX: welded steel, steel with cedar, cedar, IPE, and louvered aluminum. "
@@ -35,6 +35,7 @@ SUN = "https://www.timeanddate.com/sun/usa/austin"
 NWS = "https://www.weather.gov/media/ewx/climate/ATTtemprankings.pdf"
 EPA = "https://www.epa.gov/sunsafety/sun-safety-tips"
 T811 = "https://texas811.org/homeowner/"
+MSC = "https://montopolissupply.com/"
 AG = "https://www.texasattorneygeneral.gov/consumer-protection/home-real-estate-and-travel/how-avoid-home-improvement-scams"
 WF = "https://www.wildflower.org/plants/result.php?id_plant="
 USDA = "https://soilseries.sc.egov.usda.gov/OSD_Docs/"
@@ -95,7 +96,8 @@ SEC += S("pergola-builder", "Pergola Builder", "Who Builds Custom Pergolas in Au
     "Red Agave Landscape has built in Austin since 2009, with more than 750 projects. We hold 4.8 stars across 87 Google reviews, "
     "and we won the Best of Houzz Service award in 2019 and 2020. Every pergola starts with a free consultation, and the CAD plan is included.") + "\n" +
     UL([B("Frames:") + " mild steel in square tube, rectangular tube, or I-beam. Also cedar and IPE",
-        B("Tops:") + " cedar rafters, steel rafters, cut steel plate, or a louvered roof",
+        B("Tops:") + " cedar rafters, steel rafters, or cut steel plate",
+        B("Roofs:") + " V-crimp metal, smoked grey polycarbonate, or a louvered top",
         B("Louvered roofs:") + " aluminum systems from Umbra Solace and 4K",
         B("Finish on steel:") + " a penetrating clear coat or paint, put on after the last weld",
         B("Build time:") + " 3 to 5 weeks from design to finish for a custom pergola. 1 to 2 weeks for an Umbra Solace or 4K pergola",
@@ -104,9 +106,9 @@ SEC += S("pergola-builder", "Pergola Builder", "Who Builds Custom Pergolas in Au
     P('See finished yards in our <a href="../featured">Signature Projects</a>, or <a href="../contact">request a free consultation</a>. '
       'Text <a href="sms:5126957566">(512) 695-7566</a>.'))
 
-TOC = [("what-is-a-pergola", "What a pergola is"), ("types", "Types we build"), ("materials", "Materials"), ("spans", "Spans"),
+TOC = [("what-is-a-pergola", "What a pergola is"), ("types", "Types we build"), ("materials", "Materials"), ("spans", "Spans"), ("sizes", "Posts and rafters"),
        ("shade", "Shade"), ("rafters", "Rafter direction"), ("size", "Size and height"), ("footings", "Footings"),
-       ("attached", "Attached to the house"), ("finish", "Finish and upkeep"), ("louvered", "Louvered roofs"),
+       ("attached", "Attached to the house"), ("finish", "Finish and upkeep"), ("roof", "Roof options"), ("louvered", "Louvered roofs"),
        ("room", "Pergola to room"), ("lights", "Lights and fans"), ("vines", "Vines"), ("code", "Austin's code"),
        ("permit", "Permits"), ("process", "How we build"), ("cost", "Cost"), ("rebuild", "Rebuild or new"),
        ("questions-to-ask", "Questions to ask"), ("our-work", "Our work"), ("areas", "Where we build"), ("faq", "FAQ")]
@@ -116,15 +118,15 @@ _n[0] += 1
 
 # 2. what is a pergola
 SEC += S("what-is-a-pergola", "The Basics", "What Is a Pergola?", P(
-    "A pergola is an open frame of posts and beams with rafters or slats on top. It has no solid roof. "
+    "A pergola is an open frame of posts and beams with rafters or slats on top. In its plain form it has no solid roof, and it can be given one. "
     "It filters the sun, marks out a room in the yard, and gives lights, a fan, and vines something to hang from.") + "\n" +
     FIG([("images/services/pergolas/parts-of-a-pergola-diagram-800.webp", 800, 800,
           "Drawing of the parts of a pergola: concrete footings under two posts, a beam running from post to post, rafters crossing the beams, slats laid across the rafters, and a patio floor under the frame")],
         "The parts of a pergola. Drawing by Red Agave Landscape.", "pg-fig-sq") + "\n" +
     UL([B("Footing:") + " concrete in the ground under each post",
-        B("Post:") + " holds the frame up. Ours are square steel tube or cedar",
+        B("Post:") + " holds the frame up. Ours run from 4x4 steel tube to 6x6 cedar",
         B("Beam:") + " runs from post to post and carries the rafters",
-        B("Rafters:") + " cross the beams. Their depth and spacing set the shade",
+        B("Rafters:") + " cross the beams. Ours are 2x6 or 2x8. Their depth and spacing set the shade",
         B("Slats:") + " lie across the rafters for more shade. They are also called purlins",
         B("Ledger:") + " on an attached pergola, the member fastened to the house in place of one row of posts"]) + "\n" +
     P("People use several names for shade structures. The roof and the size tell them apart.") + "\n" +
@@ -145,7 +147,7 @@ SEC += S("what-is-a-pergola", "The Basics", "What Is a Pergola?", P(
 # 3. types
 SEC += ('<section class="sec pg-sec" id="types" style="background:var(--' + ("dark2" if (_n[0] + 1) % 2 else "dark") + ')">\n'
         '  <div class="s-eye rev">Types</div>\n  <h2 class="s-title rev">What Kinds of Pergolas Do We Build?</h2>\n'
-        '  <div class="content-body rev">\n' + P("Nine kinds. Most yards combine two or three of them.") + "\n  </div>\n" +
+        '  <div class="content-body rev">\n' + P("Twelve kinds. Most yards combine two or three of them.") + "\n  </div>\n" +
         GRID([
             ("Welded Steel Pergolas", "Mild steel frames in square tube, rectangular tube, or I-beam. Our own crew cuts and stick welds the steel where the pergola stands. Slim posts, set far apart."),
             ("Steel With a Cedar Top", "A steel frame that carries cedar rafters. The steel does the structural work, and the cedar brings warmth overhead."),
@@ -154,8 +156,11 @@ SEC += ('<section class="sec pg-sec" id="types" style="background:var(--' + ("da
             ("Freestanding Pergolas", "Standing on their own posts anywhere in the yard. In Cedar Park ours follows the line of a privacy fence."),
             ("Louvered Pergolas", "Aluminum systems from Umbra Solace and 4K, with a roof that opens for light and closes for shade."),
             ("Shadow Pergolas", "A top designed for the shadows it throws. At Hopeland, steel triangles set at angles above the rafters block high sun and cast a pattern that moves across the deck."),
+            ("Pergolas With a Roof", "V-crimp metal panels for full shade, or smoked grey polycarbonate for a roof that lets daylight through. Hopeland has the polycarbonate, above its steel triangles."),
+            ("Hot Tub Covers", "A pergola or a roofed frame over the hot tub, with slatted walls on the sides where you want privacy."),
             ("Pergolas With Privacy Walls", "Slatted walls between the posts turn a pergola into an outdoor room, as on the second Hopeland pergola."),
             ("Pergolas That Become Rooms", "A steel frame can take a metal roof, a cedar ceiling, skylights, a fan, and screens. In South Austin one frame went from open pergola to screened room."),
+            ("Rebuilt Pergolas", "A tired pergola kept where it stands, reframed, and given a new top, as in Circle C."),
         ]) + "\n</section>\n\n")
 _n[0] += 1
 
@@ -192,6 +197,20 @@ SEC += S("spans", "Structure", "How Far Can a Pergola Span Between Posts?", P(
     UL([f"{B('Umbra Solace:')} &ldquo;Beams can reach up to 24 ft between supports on Freestanding and Host Attached structures.&rdquo; Its lattice and insulated panel roofs span up to 16 feet with no support in between, and its motorized louver roof up to 14 feet. Source: {ext(UMBRA, 'Umbra Solace products')}",
         f"{B('4K Aluminum:')} &ldquo;2&Prime; &times; 10&Prime; beams span up to 33 ft between two 8&Prime; posts without support, and lattice spans up to 20 ft without rafters.&rdquo; Source: {ext(FOURK, '4K Aluminum')}"]) + "\n" +
     P(f"One number comes from the City. Past 24 feet between supports, the {ext(BCM, 'Building Criteria Manual')} requires drawings sealed by a Texas engineer."))
+
+# 5b. post and rafter sizes
+SEC += S("sizes", "Lumber and Steel", "What Size Posts and Rafters Does a Pergola Need?", P(
+    "We build with posts from 4x4 to 6x6 and rafters of 2x6 or 2x8. Steel does the job at the small end. Cedar is most often a 6x6.") + "\n" +
+    T(["Part", "Size we use", "Measured size"], [
+        ["Steel post", "4x4 square tube", "4 by 4 inches"],
+        ["Cedar post", "6x6, the more common size for cedar", "5.5 by 5.5 inches"],
+        ["Lighter rafter", "2x6", "1.5 by 5.5 inches"],
+        ["Deeper rafter", "2x8", "1.5 by 7.25 inches"]]) + "\n" +
+    P("Lumber is sold by its nominal size, which is larger than the board you get. Steel tube measures what its name says.",
+      "The depth of the rafter changes the shade as well as the strength. With rafters 16 inches apart on June 21, by the same geometry as the shade table below:") + "\n" +
+    T(["Time", "2x6 rafters", "2x8 rafters"], [
+        ["Solar noon", "About 13% shade", "About 15%"], ["4:30 pm", "About 39%", "About 48%"], ["6:00 pm", "About 67%", "About 86%"]]) + "\n" +
+    P("So for a table you use in the late afternoon, the 2x8 earns its place. The span, the spacing, and the weight of any roof settle the final sizes, and they are written on your drawing."))
 
 # 6. shade
 SEC += S("shade", "Sun", "How Much Shade Does a Pergola Give in Austin?", P(
@@ -270,6 +289,36 @@ SEC += S("finish", "Finish", "How Is the Steel Finished, and What Upkeep Does It
         B("Rust marks:") + " in its first months, rain can carry rust off weathering steel and mark light concrete or stone below it. If the pergola stands over a pale patio, tell us at the design stage. A clear coat or paint avoids it",
         B("Aluminum:") + f" the louvered systems arrive powder coated from the maker. {ext('https://umbrasolace.com/faq', 'Umbra Solace')}'s care note: &ldquo;Avoid abrasive pads, solvent-based cleaners, and pressure washing close to the surface, which can damage the powder coat.&rdquo;"]))
 
+# 11b. roof
+SEC += S("roof", "Roof Options", "What Kind of Roof Can You Put on a Pergola?", P(
+    "Metal or polycarbonate. For metal we most often use V-crimp panels. When you want daylight through the roof, we use smoked grey polycarbonate.",
+    "One of the two pergolas at our Hopeland project in Circle C has the polycarbonate. It sits above the steel triangles, so daylight comes through the roof and the triangles still cut it into a pattern.") + "\n" +
+    FIG([("images/projects/hopeland/banner-tall-800.webp", 800, 1067,
+          "Looking up at smoked grey polycarbonate roof sheets above dark steel triangles and gray cedar rafters, with black dome pendant lights over a dining table in Circle C, Austin")],
+        "Hopeland, Circle C: smoked grey polycarbonate above the steel triangles.") + "\n" +
+    T(["Top", "Light under it", "Rain"], [
+        ["Open rafters and slats", "Filtered sun that changes through the day", "Comes through"],
+        ["Cut steel plate, as in the Hopeland triangles", "A pattern of sun and shadow", "Comes through, unless a roof sits above it"],
+        ["Smoked grey polycarbonate", "Daylight, dimmed by the tint", "Runs off"],
+        ["V-crimp or another metal panel", "Full shade", "Runs off"],
+        ["Metal panel with a cedar ceiling and skylights", "Full shade, with daylight where the skylights are", "Runs off"],
+        ["Aluminum louvers", "Open or closed, as you set them", "See the louvered section below"]]) + "\n" +
+    P("Metal panels come in several shapes. These are the ones stocked or rolled in Austin by "
+      f"{ext(MSC, 'Montopolis Supply Company')}, one of <a href=\"../suppliers\">our suppliers</a>. The sizes are from its catalog of November 23, 2026.") + "\n" +
+    T(["Panel", "Thickness", "Width it covers"], [
+        ["V-crimp", "26 gauge", "24 inches"],
+        ["Corrugated", "29 gauge", "24 inches"],
+        ["Classic Rib", "29 gauge", "36 inches"],
+        ["R-Panel", "26 gauge", "36 inches"],
+        ["Rain Guard", "26 gauge", "36 inches"],
+        ["Standing seam, snap lock or double lock", "24 gauge", "16 or 17 5/8 inches"]]) + "\n" +
+    UL([B("Gauge runs backward:") + " the smaller the number, the thicker the steel. A 24-gauge panel is thicker than a 29-gauge one",
+        B("Slope:") + " a solid roof needs a fall so the water runs off. It is drawn into the frame from the start, with the low edge where the water should go",
+        B("Weight:") + " a roof adds load that open rafters do not carry. The posts, the beams, and the footings are sized for it",
+        B("Adding one later:") + " tell us at the design stage if you think you will want a roof, and the frame is made ready for it",
+        B("The lot:") + " a solid roof counts toward the impervious cover limit. See the permit section below"]) + "\n" +
+    P('For a full roof with a finished ceiling, see our <a href="patio-covers-pavilions-austin-tx">patio covers and pavilions</a>.'))
+
 # 12. louvered
 SEC += S("louvered", "Louvered Roofs", "What If You Want a Roof That Opens and Closes?", P(
     "Then you want a louvered pergola. The blades turn to let the sun in, and close when you want shade or cover.",
@@ -310,10 +359,11 @@ SEC += S("lights", "Fitting Out", "What Goes On and Under a Pergola?", P(
         B("A ceiling fan:") + " the South Austin room has a ceiling fan with a light",
         B("Outlets:") + " weatherproof outlets, with the wiring run through the posts and beams so no conduit shows. We coordinate with a licensed electrician for the panel connection",
         B("Privacy walls:") + " slatted walls between the posts, as on the second Hopeland pergola",
+        B("A hot tub:") + " a cover overhead, slatted walls for privacy, and lights wired in with the frame",
         B("An outdoor kitchen:") + ' a grill and a counter under shade. See our <a href="outdoor-kitchens-austin-tx">outdoor kitchens</a>',
         B("A deck or a patio:") + ' the floor under the frame. See our <a href="custom-decks-austin-tx">custom decks</a> and <a href="patios-austin-tx">patios</a>']) + "\n" +
     FIG([("images/projects/hopeland/IMG_9566-800.webp", 800, 1067,
-          "Dark steel triangles set at alternating angles above gray cedar pergola rafters, with black dome pendant lights over a dining table on a composite deck beside a steel planter in Circle C, Austin"),
+          "Dark steel triangles set at alternating angles above gray cedar pergola rafters, under a smoked grey polycarbonate roof, with black dome pendant lights over a dining table on a composite deck beside a steel planter in Circle C, Austin"),
          ("images/projects/hopeland/IMG_9652-800.webp", 800, 1067,
           "Pergola with slatted privacy walls and woven pendant lights over an outdoor living room, behind a composite deck platform with a boulder fire pit in Circle C, Austin")],
         "Hopeland, Circle C: pendant lights under steel triangles, and the second pergola with slatted privacy walls.") + "\n" +
@@ -394,7 +444,7 @@ SEC += S("cost", "Price", "What Does a Pergola Cost in Austin?", P(
     "sets the three kinds side by side, and explains why national averages run lower. Five things move the price.") + "\n" +
     UL([B("The steel:") + " square tube, rectangular tube, or I-beam, and how much of it",
         B("The size and the spans:") + " how far the beams run between posts",
-        B("The top:") + " cedar rafters, steel rafters, cut steel plate, or a louvered system",
+        B("The top:") + " cedar rafters, steel rafters, cut steel plate, a metal or polycarbonate roof, or a louvered system",
         B("What it carries:") + " lights, a fan, privacy walls, a roof",
         B("The ground:") + " a new slab or footings, or an existing patio or deck, and whether rock has to be drilled"]) + "\n" +
     P('Send your rough dimensions and we will give you a range: <a href="../contact">send dimensions</a>.'))
@@ -403,11 +453,11 @@ SEC += S("cost", "Price", "What Does a Pergola Cost in Austin?", P(
 SEC += S("rebuild", "Old Pergolas", "Should You Rebuild an Old Pergola or Build New?", P(
     "Start with what is in the yard now.") + "\n" +
     UL([B("Build new") + " when there is no shade where you sit. In Cedar Park we built the pergola from scratch",
-        B("Rebuild") + " when a pergola already stands where you want the shade. In Circle C the old pergola was sun-bleached and failing. We kept the structure, reframed it, and capped it with custom-cut steel triangles"]) + "\n" +
+        B("Rebuild") + " when a pergola already stands where you want the shade. In Circle C the old pergola was sun-bleached and failing. We kept the structure, reframed it, and capped it with custom-cut steel triangles under a smoked grey polycarbonate roof"]) + "\n" +
     P("A rebuild keeps the footprint that is already there, so the design work goes into the frame and the top. It is quoted the same way as a new pergola: itemized, in writing, after we see the frame. "
       'Our post on the <a href="../blog/steel-pergola-rebuild-circle-c-austin-tx">steel pergola rebuild in Circle C</a> shows that job.',
-      B("When is a pergola the wrong structure?") + " When you need to stay dry. An open pergola filters the sun and lets the rain through. For full cover there are three routes: "
-      'an insulated panel roof on an aluminum system, a pergola frame finished with a metal roof like the South Austin room, or a <a href="patio-covers-pavilions-austin-tx">patio cover</a>.'))
+      B("When is a pergola the wrong structure?") + " When you need to stay dry. An open pergola filters the sun and lets the rain through. For full cover there are four routes: "
+      '<a href="#roof">V-crimp metal or smoked grey polycarbonate</a> on the pergola frame, an insulated panel roof on an aluminum system, a full room like the one in South Austin, or a <a href="patio-covers-pavilions-austin-tx">patio cover</a>.'))
 
 # 21. questions to ask
 SEC += S("questions-to-ask", "Hiring", "What Should You Ask a Pergola Builder?", P(
@@ -479,6 +529,12 @@ FAQS = [
      "A custom pergola takes 3 to 5 weeks from design to finish. Our crew cuts and welds the steel frame where it stands. An Umbra Solace or 4K aluminum pergola can take 1 to 2 weeks."),
     ("Can you attach a pergola to my house?",
      "Yes. We attach pergolas to stucco, limestone, and brick houses, where the attachment point has the structural support. We engineer every attached pergola with a ledger connection, flashing, and load transfer to the home's framing. Posts can also stand on bases of limestone chop block or brick."),
+    ("What kind of roof can you put on a pergola?",
+     "Metal or polycarbonate. For metal we most often use V-crimp panels, which give full shade. Smoked grey polycarbonate lets daylight through. One of our two Hopeland pergolas in Circle C has smoked grey polycarbonate above its steel triangles. We also install aluminum louvered pergolas that open and close."),
+    ("What size posts and rafters do you use?",
+     "Posts run from 4x4 steel tube to 6x6, and 6x6 is the more common size for cedar. Rafters are 2x6 or 2x8. The span, the spacing, and any roof on top settle the final sizes."),
+    ("Do you build hot tub covers?",
+     "Yes. We build pergolas and roofed frames over hot tubs. The top can be open rafters, V-crimp metal, or smoked grey polycarbonate, and slatted walls add privacy."),
     ("Do you install louvered pergolas?",
      "Yes. We install aluminum louvered pergolas from Umbra Solace and 4K. The blades open for light and close for shade. Both makers build in 6061-T6 aluminum with an AAMA 2604 powder coat."),
     ("Can a pergola become a screened room later?",

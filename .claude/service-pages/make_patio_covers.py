@@ -64,7 +64,7 @@ S += sec("South Austin", "How Does a Steel Frame Become a Covered Room?", f"""  
 
 S += sec("Overhead", "What Roof and Ceiling Do We Build?", f"""    <p>A solid roof on top and a finished ceiling under it. The roof keeps the weather out, and the ceiling is the part you look at.</p>
     <ul>
-      <li><strong>Roof:</strong> ribbed metal panels, standing seam metal, or cedar shingle</li>
+      <li><strong>Roof:</strong> V-crimp metal panels most often, standing seam metal, or smoked grey polycarbonate that lets daylight through. The <a href="pergolas-austin-tx#roof">panel sizes</a> are on our pergola page</li>
       <li><strong>Ceiling:</strong> cedar planks or tongue-and-groove wood boards</li>
       <li><strong>Skylights:</strong> an opening for each one is welded into the roof framing before the roof goes on</li>
       <li><strong>Lights:</strong> recessed lights set into the ceiling boards</li>

@@ -12,7 +12,34 @@
           "added": "2026-12-14",
           "source_read": "2026-12-14, oasis-stoneworks.com home, About, Contact and Nationwide Delivery pages",
           "about": "Oasis Stoneworks is a veteran-owned direct importer of Mexican beach pebbles, founded by a Marine Corps veteran. The company says its pebbles are gathered by hand on the Pacific coast of Baja California, mainly around San Quint&iacute;n and El Rosario, and brought to its warehouse in Anaheim, California. From there it ships across the country, Texas included.",
-          "supplies": ["Mexican beach pebbles", "Polished black pebbles", "White marble pebbles", "Tumbled lava pebbles"]
+          "supplies": [
+            "Mexican beach pebbles",
+            "Polished black pebbles",
+            "White marble pebbles",
+            "Tumbled lava pebbles"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Metal Roofing and Steel",
+      "suppliers": [
+        {
+          "name": "Montopolis Supply Company",
+          "url": "https://montopolissupply.com/",
+          "site_label": "montopolissupply.com",
+          "tag": "Metal roofing and steel &middot; Austin, Texas",
+          "added": "2026-12-16",
+          "source_read": "2026-12-16, montopolissupply.com home and About pages and its roofing catalog effective November 23, 2026 (prices in the catalog stay off the site)",
+          "about": "Montopolis Supply Company is a metal roofing and steel yard on Bastrop Highway in Austin, family owned and operated since 1955. It was founded by Ross Willhoite and his father Paul, and the third and fourth generations of the family run it today. It stocks five metal roofing profiles, including the V-crimp panels we use most on pergolas and patio covers, and rolls standing seam to order.",
+          "supplies": [
+            "V-crimp and corrugated metal roofing",
+            "R-Panel, Classic Rib, and Rain Guard panels",
+            "Standing seam rolled to order",
+            "Angle iron, channel, flat plate, and square tubing",
+            "Rebar and remesh",
+            "Fencing and culvert pipe"
+          ]
         }
       ]
     }

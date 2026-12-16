@@ -41,7 +41,7 @@ So the question in Circle C is how to add a room without adding ground cover. Th
 
 ## What Does the Steel Cap Do?
 
-It makes the shade. The triangles are cut from steel and set above the rafters, pointing in alternating directions. Through the afternoon they throw geometric shadows across the deck, and from below they read as a pattern against the sky.
+It makes the shade. The triangles are cut from steel and set above the rafters, pointing in alternating directions. Through the afternoon they throw geometric shadows across the deck, and from below they read as a pattern against the sky. A smoked grey polycarbonate roof sits above them and lets the daylight through.
 
 The wood frame stays in view under them: gray beams and posts below, and dark steel above.
 
@@ -96,7 +96,7 @@ Yes. In Circle C we kept a sun-bleached wood pergola, reframed it, and capped it
 A rebuild keeps the footprint that is already there. In Circle C that matters, because every lot there has a cap on impervious cover.
 
 ### What do the steel triangles on the pergola do?
-They make the shade. Through the afternoon they throw geometric shadows across the deck, and from below they read as a pattern against the sky.
+They make the shade. Through the afternoon they throw geometric shadows across the deck, and from below they read as a pattern against the sky. A smoked grey polycarbonate roof sits above them and lets the daylight through.
 
 ### Can a deck be laid over an old flagstone patio?
 Yes. In Circle C we laid Dekorators Sea Salt composite decking over the old flagstone patio in one continuous plane.

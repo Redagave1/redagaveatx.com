@@ -156,7 +156,7 @@ Nine questions. A good installer answers each one in writing.
 
 Our answers on base and edges: drainage fabric, compacted decomposed granite, infill, and steel edging. See our [turf installation service](../services/turf-installation-austin-tx), our post on [pavers with artificial turf](pavers-with-artificial-turf-austin-tx), and [artificial turf vs real grass](artificial-turf-vs-real-grass-austin-tx).
 
-Red Agave Landscape has built in Austin since 2009, with more than 750 projects and 4.8 stars across 87 Google reviews. Every project starts with a free consultation, and the CAD plan is included. Call 512-695-7566.
+Red Agave Landscape has built in Austin since 2009, with more than 750 projects and 4.8 stars across 87 Google reviews. Every project starts with a free consultation, and the CAD plan is included. Text 512-695-7566.
 
 ## What Sources Did We Use?
 

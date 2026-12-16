@@ -143,7 +143,7 @@ ANSWER = ("<strong>Red Agave Landscape</strong> designs and builds paver patios 
           "Every patio sits on 6 to 8 inches of compacted crushed limestone, graded so water moves away from the house, with steel edging at the perimeter. "
           "The joints are polymeric sand, gravel, river rock, or artificial turf. "
           "We have built in Austin since 2009, and every patio is built by our own crew. "
-          "Each project starts with a free consultation, and the CAD plan is included. Call or text 512-695-7566.")
+          "Each project starts with a free consultation, and the CAD plan is included. Text 512-695-7566.")
 check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 
 build(ROOT, dict(

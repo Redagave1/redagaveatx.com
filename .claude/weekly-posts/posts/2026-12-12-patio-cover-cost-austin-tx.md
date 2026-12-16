@@ -294,7 +294,7 @@ With a free consultation at your house. The steps run in this order.
 - **Permit.** We prepare the plans and handle the permit where the cover needs one.
 - **Build.** Our own crew sets the frame, then the roof, the ceiling and wiring, and the screens.
 
-Red Agave Landscape has built in Austin since 2009, with more than 750 projects. See our [patio covers and pavilions](../services/patio-covers-pavilions-austin-tx) page for the roofed structures we have built, and our [custom pergolas](../services/pergolas-austin-tx) page for the open ones. Call or text 512-695-7566.
+Red Agave Landscape has built in Austin since 2009, with more than 750 projects. See our [patio covers and pavilions](../services/patio-covers-pavilions-austin-tx) page for the roofed structures we have built, and our [custom pergolas](../services/pergolas-austin-tx) page for the open ones. Text 512-695-7566.
 
 ## What Sources Did We Use?
 
@@ -350,4 +350,4 @@ Yes. We weld an opening for each skylight into the roof framing before the roof 
 One of our December 2026 estimates prices a grill station with its own roof at $17,000: CMU block, Silver Mist stone veneer, a dark Lueders limestone countertop, and a metal-framed roof with a cedar tongue-and-groove underside.
 
 ### Who builds patio covers in Austin, TX?
-Red Agave Landscape. The owner draws the cover on a CAD plan, and our own crew builds it: open pergolas, aluminum roofs, and welded steel rooms with a metal roof, a cedar ceiling, and screens. Call or text 512-695-7566.
+Red Agave Landscape. The owner draws the cover on a CAD plan, and our own crew builds it: open pergolas, aluminum roofs, and welded steel rooms with a metal roof, a cedar ceiling, and screens. Text 512-695-7566.

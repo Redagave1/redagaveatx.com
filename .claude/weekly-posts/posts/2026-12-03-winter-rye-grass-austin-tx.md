@@ -150,4 +150,4 @@ It can slow it down. Texas A&M AgriLife says that in a cool spring the ryegrass 
 No. Texas A&M AgriLife says overseeding should be done only on fully established turf.
 
 ### Who seeds winter rye in Austin, TX?
-Red Agave Landscape. We seed winter rye, mow it through the winter, and do the fall cleanup that comes before it. Call or text 512-695-7566.
+Red Agave Landscape. We seed winter rye, mow it through the winter, and do the fall cleanup that comes before it. Text 512-695-7566.

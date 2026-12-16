@@ -303,4 +303,4 @@ No. A patio, a deck, or an outdoor kitchen under the pergola is a separate part 
 A steel pergola finished with a penetrating sealer can be sealed again at any time, and the old coat does not have to be sanded off first. Painted steel gets a paint made for high temperatures.
 
 ### Who builds pergolas in Austin, TX?
-Red Agave Landscape. The owner draws the pergola on a CAD plan, and our own crew builds it in welded steel or installs it in Umbra Solace or 4K aluminum. Call or text 512-695-7566.
+Red Agave Landscape. The owner draws the pergola on a CAD plan, and our own crew builds it in welded steel or installs it in Umbra Solace or 4K aluminum. Text 512-695-7566.

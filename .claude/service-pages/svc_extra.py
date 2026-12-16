@@ -23,4 +23,4 @@ AREAS = ("<p>We build across the Austin area, including <a href=\"../locations/w
 
 STANDING = ("<p>Red Agave Landscape has built in Austin since 2009, with more than 750 projects. We hold 4.8 stars across 87 Google "
             "reviews, and we won the Best of Houzz Service award in 2019 and 2020. Every project starts with a free consultation, "
-            "and the CAD plan is included. Call or text (512) 695-7566.</p>")
+            "and the CAD plan is included. Text (512) 695-7566.</p>")

@@ -102,7 +102,7 @@ SEC += S("pergola-builder", "Pergola Builder", "Who Builds Custom Pergolas in Au
         B("Size:") + " no minimum. A small pergola is a job we take",
         B("Who builds it:") + " our own crew cuts and stick welds the steel where the pergola stands"]) + "\n" +
     P('See finished yards in our <a href="../featured">Signature Projects</a>, or <a href="../contact">request a free consultation</a>. '
-      'Call or text <a href="sms:5126957566">(512) 695-7566</a>.'))
+      'Text <a href="sms:5126957566">(512) 695-7566</a>.'))
 
 TOC = [("what-is-a-pergola", "What a pergola is"), ("types", "Types we build"), ("materials", "Materials"), ("spans", "Spans"),
        ("shade", "Shade"), ("rafters", "Rafter direction"), ("size", "Size and height"), ("footings", "Footings"),

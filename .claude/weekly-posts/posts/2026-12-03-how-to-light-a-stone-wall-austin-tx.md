@@ -125,4 +125,4 @@ The CMU blocks of the old wall were filled with concrete. We bolted 2-inch angle
 Every wall is priced from its own plan, in an itemized written quote. Our [landscape lighting cost guide](landscape-lighting-cost-austin-tx) has the published ranges. The consultation is free, and the CAD plan is included.
 
 ### Who lights stone walls in Austin, TX?
-Red Agave Landscape. The owner draws the wall and its lighting on one plan, and our own crew builds both. Call or text 512-695-7566.
+Red Agave Landscape. The owner draws the wall and its lighting on one plan, and our own crew builds both. Text 512-695-7566.

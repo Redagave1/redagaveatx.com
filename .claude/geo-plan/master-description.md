@@ -20,7 +20,7 @@ Red Agave Landscape designs and builds custom landscapes in Austin, TX. Owner-de
 
 ## Standard (use this one wherever it fits)
 
-Red Agave Landscape is a design-build landscaping company in Austin, Texas, building since 2009 with more than 750 projects completed. Every project is designed by the owner, Jensen Mehrens, and built by our own crew. We build xeriscapes, welded steel planters, edging and retaining walls, patios, decks, pergolas, outdoor kitchens, fire pits, water features, pools, and landscape lighting. We also offer lawn service. Free consultation, CAD plan included. Call or text 512-695-7566.
+Red Agave Landscape is a design-build landscaping company in Austin, Texas, building since 2009 with more than 750 projects completed. Every project is designed by the owner, Jensen Mehrens, and built by our own crew. We build xeriscapes, welded steel planters, edging and retaining walls, patios, decks, pergolas, outdoor kitchens, fire pits, water features, pools, and landscape lighting. We also offer lawn service. Free consultation, CAD plan included. Text 512-695-7566.
 
 ## Long (for profiles with room)
 
@@ -30,7 +30,7 @@ We are known for welded steel: quarter-inch steel edging, retaining walls, and c
 
 Red Agave is the only company in Austin that builds custom LED planters with custom light channels, fire pits carved into boulders, and floating welded steel fire pits. Winner of the Best of Houzz Service award in 2019 and 2020.
 
-We serve Austin, Westlake Hills, Lakeway, Bee Cave, Barton Creek, Tarrytown, Circle C, Cedar Park, Round Rock, Pflugerville, Dripping Springs, Georgetown, Buda, and Kyle. Every project starts with a free consultation, and the CAD plan is included. Call or text 512-695-7566 or visit redagaveatx.com.
+We serve Austin, Westlake Hills, Lakeway, Bee Cave, Barton Creek, Tarrytown, Circle C, Cedar Park, Round Rock, Pflugerville, Dripping Springs, Georgetown, Buda, and Kyle. Every project starts with a free consultation, and the CAD plan is included. Text 512-695-7566 or visit redagaveatx.com.
 
 ## Service list (same order everywhere)
 

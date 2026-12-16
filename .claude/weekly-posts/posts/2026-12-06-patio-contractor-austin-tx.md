@@ -134,7 +134,7 @@ Each quote on this page was read on its source on December 6, 2026.
 ## FAQ: Questions We Hear
 
 ### Who builds patios in Austin, TX?
-Red Agave Landscape. The owner draws the patio on a CAD plan, and our own crew builds it: marbled concrete formed in steel, cut limestone, large pavers, and flagstone. Call or text 512-695-7566.
+Red Agave Landscape. The owner draws the patio on a CAD plan, and our own crew builds it: marbled concrete formed in steel, cut limestone, large pavers, and flagstone. Text 512-695-7566.
 
 ### What should a patio contractor's bid include?
 The surface with its finish and thickness, what goes under it, the steel, how stone is set, the edges, where the water goes, the permit, and the dates and payments. Each one belongs on its own line.

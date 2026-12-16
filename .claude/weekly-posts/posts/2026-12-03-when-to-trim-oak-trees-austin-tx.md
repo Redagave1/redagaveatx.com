@@ -167,4 +167,4 @@ You need one to prune 25% or more of the canopy of a regulated tree. On a house 
 Cut it and paint the cut the same day. The oak wilt guidelines allow repair of damaged limbs from February through June, and they call for paint on every wound in every season.
 
 ### Who trims trees in Austin, TX?
-Red Agave Landscape trims trees as part of our lawn and property work, along with mowing, bush trimming, leaf cleanup, and haul-away. We carry workers' compensation and general liability insurance. Call or text 512-695-7566.
+Red Agave Landscape trims trees as part of our lawn and property work, along with mowing, bush trimming, leaf cleanup, and haul-away. We carry workers' compensation and general liability insurance. Text 512-695-7566.

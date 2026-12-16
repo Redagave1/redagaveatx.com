@@ -139,7 +139,7 @@ S += sec("Fire Pit or Fireplace", "Fire Pit or Outdoor Fireplace?", f"""    <p>A
 ANSWER = ("Red Agave Landscape designs and builds custom fire pits in Austin, TX: welded 1/4 inch steel fire pits, boulder fire pits in granite, limestone, and basalt, "
           "concrete fire pits, and fire pits that look like they float, for gas or for wood. We weld the steel and make the burners ourselves, so the designs are not ones you can buy online. "
           "The fire pit, the seating area, the lighting, and the planting are drawn on one plan by the owner and built by our own crew. "
-          "We have built more than 750 projects in the Austin area since 2009. Call or text 512-695-7566.")
+          "We have built more than 750 projects in the Austin area since 2009. Text 512-695-7566.")
 
 check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 

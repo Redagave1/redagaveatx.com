@@ -139,7 +139,7 @@ ANSWER = ("<strong>Red Agave Landscape</strong> designs and builds patio covers,
           "In South Austin we built a welded steel frame with a ribbed metal roof, a cedar plank ceiling, two skylights, and screens on three sides. "
           "In West Lake Hills we built an outdoor kitchen under its own flat roof. "
           "We have built in Austin since 2009, and every project is built by our own crew. "
-          "Each one starts with a free consultation, and the CAD plan is included. Call or text 512-695-7566.")
+          "Each one starts with a free consultation, and the CAD plan is included. Text 512-695-7566.")
 check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 
 build(ROOT, dict(

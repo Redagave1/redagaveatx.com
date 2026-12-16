@@ -179,7 +179,7 @@ Each quote on this page was read on its source on December 6, 2026.
 ## FAQ: Questions We Hear
 
 ### Does Red Agave mow lawns in Austin, TX?
-Yes. We are designers and builders first, and we also mow. A regular visit covers mowing, bush trimming, leaf and debris cleanup with backpack blowers, and haul-away. Call or text 512-695-7566.
+Yes. We are designers and builders first, and we also mow. A regular visit covers mowing, bush trimming, leaf and debris cleanup with backpack blowers, and haul-away. Text 512-695-7566.
 
 ### How high should St. Augustine grass be cut in Texas?
 Texas A&M AgriLife's mowing guide gives St. Augustinegrass a range of 2.5 to 4 inches. Its St. Augustinegrass guide says these lawns are generally best maintained between 2 and 4 inches.

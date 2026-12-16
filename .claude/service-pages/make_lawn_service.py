@@ -16,7 +16,7 @@ L = P + "svc-lawn-service-austin-tx/"
 
 FAQS = [
     ("Does Red Agave mow lawns?",
-     "Yes. Red Agave Landscape is a design-build landscaper first, and we also mow. Lawn service is still part of what we do in Austin, TX. Call or text (512) 695-7566."),
+     "Yes. Red Agave Landscape is a design-build landscaper first, and we also mow. Lawn service is still part of what we do in Austin, TX. Text (512) 695-7566."),
     ("What lawn services do you offer in Austin?",
      "Lawn service, bush trimming, tree trimming, leaf cleanup, property cleanup, junk removal, mulching, aerating, sod cutting, sod installation, and winter rye. We also build the steel edging that keeps a lawn out of the beds."),
     ("What does a lawn and cleanup visit include?",
@@ -38,7 +38,7 @@ FAQS = [
     ("What keeps grass out of the planting beds?",
      "Steel edging. We weld quarter-inch steel plate into one continuous edge between the lawn and the bed, and it is thick enough to be driven over by a mower without showing it."),
     ("What does lawn service cost in Austin?",
-     "Call or text (512) 695-7566 for a lawn service quote. For new sod, our sod installation cost guide explains what drives the price."),
+     "Text (512) 695-7566 for a lawn service quote. For new sod, our sod installation cost guide explains what drives the price."),
 ]
 
 S = ""
@@ -151,7 +151,7 @@ ANSWER = ("<strong>Red Agave Landscape</strong> mows and cares for lawns in Aust
           "Our lawn and yard services are lawn service, mulching, aerating, sod cutting, sod installation, and tree trimming, "
           "and we build the quarter-inch steel edging that keeps a lawn out of the beds. "
           "We have worked in Austin since 2009, with 4.8 stars across 87 Google reviews. "
-          "Call or text 512-695-7566.")
+          "Text 512-695-7566.")
 check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 
 build(ROOT, dict(
@@ -177,8 +177,8 @@ if "--register" in sys.argv:
 # STANDING (svc_extra) is shared by every service page, so the sentence is added here, not there.
 _out = os.path.join(ROOT, "services", SLUG + ".html")
 _h = open(_out, encoding="utf-8").read()
-_old = "and the CAD plan is included. Call or text (512) 695-7566.</p>"
+_old = "and the CAD plan is included. Text (512) 695-7566.</p>"
 _new = ('and the CAD plan is included. See <a href="landscape-design-austin-tx">how our landscape designer works</a>. '
-        "Call or text (512) 695-7566.</p>")
+        "Text (512) 695-7566.</p>")
 if _old in _h and _new not in _h:
     open(_out, "w", encoding="utf-8").write(_h.replace(_old, _new, 1))

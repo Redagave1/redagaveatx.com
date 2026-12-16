@@ -131,7 +131,7 @@ Each figure and rule on this page was read on its source on December 3, 2026.
 The outside work that gets a property ready for a new tenant or a listing: mowing, bush trimming, leaf and debris cleanup, junk removal, and haul-away, with sod where the lawn is gone.
 
 ### Does Red Agave do make-ready work for realtors and property managers?
-Yes. We do a lot of make-ready cleanups in Austin for property management companies and for realtors. Call or text 512-695-7566.
+Yes. We do a lot of make-ready cleanups in Austin for property management companies and for realtors. Text 512-695-7566.
 
 ### Is Red Agave insured for work on managed properties?
 Yes. We carry workers' compensation and general liability insurance. Ask us for the certificate of insurance.

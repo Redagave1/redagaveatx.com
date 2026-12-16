@@ -144,7 +144,7 @@ ANSWER = ("<strong>Red Agave Landscape</strong> builds driveways in Austin, TX i
           "Each one is reinforced for vehicles, jointed for expansion, and graded to drain. "
           "Our concrete is a 4,000 PSI mix with fiber mesh and rebar, poured over a compacted crushed limestone base, and our own crew forms, pours, and finishes it. "
           "We have built in Austin since 2009. "
-          "Each project starts with a free consultation, and the CAD plan is included. Call or text 512-695-7566.")
+          "Each project starts with a free consultation, and the CAD plan is included. Text 512-695-7566.")
 check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 
 build(ROOT, dict(

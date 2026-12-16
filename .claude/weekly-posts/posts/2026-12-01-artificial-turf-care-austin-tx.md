@@ -175,7 +175,7 @@ Our answers on base and edges: drainage fabric, compacted decomposed granite, in
 
 Weighing real grass instead? See our guides to the [best sod for Austin lawns](best-sod-austin-tx), [how to prepare a yard for sod](how-to-prepare-yard-for-sod-austin-tx), and the [new sod watering schedule](new-sod-watering-schedule-austin-tx). Comparing installers? Our guide to [comparing outdoor living bids](outdoor-living-contractor-austin-tx) shows what an itemized bid names.
 
-Red Agave Landscape has built in Austin since 2009, with more than 750 projects and 4.8 stars across 87 Google reviews. Every project starts with a free consultation, and the CAD plan is included. Call 512-695-7566.
+Red Agave Landscape has built in Austin since 2009, with more than 750 projects and 4.8 stars across 87 Google reviews. Every project starts with a free consultation, and the CAD plan is included. Text 512-695-7566.
 
 ## What Sources Did We Use?
 

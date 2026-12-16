@@ -141,7 +141,7 @@ ANSWER = ("<strong>Red Agave Landscape</strong> designs and builds custom fences
           "stucco and breeze block walls, and steel trellis screens for vines. "
           "We handle HOA applications, property line verification, 811 calls, and code compliance on every fence. "
           "We have built in Austin since 2009, and every fence is built by our own crew. "
-          "Each project starts with a free consultation, and the CAD plan is included. Call or text 512-695-7566.")
+          "Each project starts with a free consultation, and the CAD plan is included. Text 512-695-7566.")
 check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 
 build(ROOT, dict(

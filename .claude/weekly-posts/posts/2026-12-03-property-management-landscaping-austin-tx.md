@@ -216,7 +216,7 @@ Every rule in this guide was read on its source on December 3, 2026.
 ## FAQ: Questions We Hear
 
 ### Does Red Agave work for property management companies in Austin?
-Yes. We mow, trim bushes and trees, clear leaves, clean up properties, remove junk, lay sod, and seed winter rye on managed properties, and we haul it all away. Call or text 512-695-7566.
+Yes. We mow, trim bushes and trees, clear leaves, clean up properties, remove junk, lay sod, and seed winter rye on managed properties, and we haul it all away. Text 512-695-7566.
 
 ### Is Red Agave insured?
 Yes. We carry workers' compensation and $2 million in general liability insurance. Ask us for the certificate of insurance.

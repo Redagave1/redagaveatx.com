@@ -184,4 +184,4 @@ They can be shaped. Hard pruning follows the bloom: Texas A&M AgriLife says shru
 Yes, for single-family homes up to four-plexes, every week with the composting. Leaves go in the green cart, and extra leaves go in paper lawn and leaf bags or a reusable container of no more than 34 gallons and 50 pounds.
 
 ### How much does a fall yard cleanup cost?
-Every yard is priced from its own scope, in an itemized written quote. The consultation is free. Call or text 512-695-7566.
+Every yard is priced from its own scope, in an itemized written quote. The consultation is free. Text 512-695-7566.

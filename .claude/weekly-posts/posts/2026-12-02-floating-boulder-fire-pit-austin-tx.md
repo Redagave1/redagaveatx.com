@@ -143,4 +143,4 @@ Most of our fire pits take 2 to 5 days to build. The gas connection is made by a
 Every fire pit is priced from its own plan, in an itemized written quote. The price follows the material, the size, the burner, the length of the gas line, and the ground and seating built around it. The consultation is free, and the CAD plan is included.
 
 ### Who builds floating boulder fire pits in Austin, TX?
-Red Agave Landscape. We are the only company in Austin building fire pits carved into boulders and floating welded steel fire pits. Each one is drawn by the owner and built by our own crew. Call or text 512-695-7566.
+Red Agave Landscape. We are the only company in Austin building fire pits carved into boulders and floating welded steel fire pits. Each one is drawn by the owner and built by our own crew. Text 512-695-7566.

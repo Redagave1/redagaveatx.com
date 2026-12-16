@@ -205,7 +205,7 @@ S += sec("Phases + Approvals", "Can a Design Be Built in Phases?", """    <p>Yes
     <p>For what drives the price of a design and a build, see our <a href="../blog/landscape-design-cost-austin-tx">landscape design cost guide</a>.</p>""")
 
 S += sec("Service Area", "Where Does Red Agave Design Landscapes?", f"""    {AREAS}
-    <p>Red Agave Landscape has built in Austin since 2009, with more than 750 projects, a 4.8 star rating on Google, and the Best of Houzz Service award in 2019 and 2020. Every project starts with a free consultation, and the CAD plan is included. Call or text (512) 695-7566.</p>
+    <p>Red Agave Landscape has built in Austin since 2009, with more than 750 projects, a 4.8 star rating on Google, and the Best of Houzz Service award in 2019 and 2020. Every project starts with a free consultation, and the CAD plan is included. Text (512) 695-7566.</p>
     <p>More on design:</p>
     <ul>
       <li><a href="../blog/landscape-design-services-austin-tx">Landscape design services</a>: one plan next to its finished yard</li>
@@ -216,7 +216,7 @@ S += sec("Service Area", "Where Does Red Agave Design Landscapes?", f"""    {ARE
 
 ANSWER = ("<strong>Red Agave Landscape</strong> is a landscape design and build firm in Austin, TX, founded in 2009. The owner, Jensen Mehrens, draws every plan after a free on-site consultation, and our own crew builds it. "
           "Six of our plans are shown on this page beside the finished yards. A design includes a fully dimensioned 2D CAD plan, a plant palette, material selections, a lighting layout, and a grading and drainage plan. "
-          "The consultation is free, and the CAD plan is included with your project. Call or text 512-695-7566."
+          "The consultation is free, and the CAD plan is included with your project. Text 512-695-7566."
           '</p><p class="upd">Plans drawn by Jensen Mehrens, owner. Page updated November 25, 2026.')
 
 check(S, ANSWER, " ".join(q + " " + a for q, a in FAQS))

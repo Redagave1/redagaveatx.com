@@ -135,7 +135,7 @@ ANSWER = (f"<strong>Red Agave Landscape</strong> designs and builds outdoor fire
           "An outdoor fireplace is a masonry wall piece with directional heat, and it works best at the end of a covered outdoor room. "
           "We also build fire pits, which suit most Austin backyards. "
           "We have built in Austin since 2009, and every project is built by our own crew. "
-          "Each one starts with a free consultation, and the CAD plan is included. Call or text 512-695-7566.")
+          "Each one starts with a free consultation, and the CAD plan is included. Text 512-695-7566.")
 check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 
 build(ROOT, dict(

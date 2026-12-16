@@ -122,7 +122,7 @@ sup_faqs = [
     ('Who installs the materials?',
      'Our own crew. Every Red Agave Landscape project is designed by the owner and built by our own crew in the Austin area.'),
     ('How does a supplier get in touch with Red Agave?',
-     'Call or text <a href="sms:5126957566">(512) 695-7566</a> and tell us what you make or sell.'),
+     'Text <a href="sms:5126957566">(512) 695-7566</a> and tell us what you make or sell.'),
 ]
 sup_desc = ('The suppliers Red Agave Landscape builds with in Austin, TX, starting with Oasis Stoneworks for Mexican beach pebbles, '
             'each with a link to its own site.')
@@ -139,7 +139,7 @@ sup_body = f'''
 
 <div class="pg-sec rev">
 <h2>For Suppliers</h2>
-<p>If you make or sell a material we should know about, call or text <strong><a href="sms:5126957566">(512) 695-7566</a></strong> and tell us what it is.</p>
+<p>If you make or sell a material we should know about, text <strong><a href="sms:5126957566">(512) 695-7566</a></strong> and tell us what it is.</p>
 <p>Looking for work instead? See <a href="work-with-us">Work With Us</a>.</p>
 </div>
 

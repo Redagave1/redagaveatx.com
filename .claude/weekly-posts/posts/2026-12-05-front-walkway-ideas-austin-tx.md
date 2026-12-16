@@ -177,4 +177,4 @@ The City of Austin's list of work exempt from building permits includes a sidewa
 Every walkway is priced from its own plan, in an itemized written quote. Our [landscaping cost guide](landscaping-cost-austin-tx) has the published ranges. The consultation is free, and the CAD plan is included.
 
 ### Who builds custom stone walkways in Austin, TX?
-Red Agave Landscape. The owner draws the walkway, its edge, and its lighting on one plan, and our own crew builds it. See the [Padua project](../projects/padua), then call or text 512-695-7566.
+Red Agave Landscape. The owner draws the walkway, its edge, and its lighting on one plan, and our own crew builds it. See the [Padua project](../projects/padua), then text 512-695-7566.

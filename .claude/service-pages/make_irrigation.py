@@ -151,7 +151,7 @@ ANSWER = ("<strong>Red Agave Landscape</strong> installs drip irrigation, sprink
           "as part of the landscapes we design and build. Planting beds go on drip, which Austin Water allows two days a week. "
           "Lawns go on sprinkler zones, which Austin Water allows one day a week. "
           "We have built in Austin since 2009, and our own crew does the work. "
-          "Each project starts with a free consultation, and the CAD plan is included. Call or text 512-695-7566."
+          "Each project starts with a free consultation, and the CAD plan is included. Text 512-695-7566."
           f"</p><p style=\"font-size:12px;letter-spacing:.3px;color:var(--cream60);margin-top:14px\"><strong>{CRED}</strong>")
 check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 assert S.count(LIC) >= 2 and LIC in ANSWER and NAME in ANSWER, "the irrigator's name and license number must show in the credentials line and at the foot of the page"

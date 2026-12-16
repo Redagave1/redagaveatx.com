@@ -210,4 +210,4 @@ It is normal. The Texas A&M Plant Clinic says live oaks are not true evergreens,
 No. Austin Resource Recovery says not to rake or blow leaves, grass, or other trash into the streets, and that it is prohibited by City ordinance.
 
 ### Who does spring yard cleanups in Austin, TX?
-Red Agave Landscape. We do spring and fall cleanups, make-ready cleanups, and lawn care, with our own crew. Call or text 512-695-7566.
+Red Agave Landscape. We do spring and fall cleanups, make-ready cleanups, and lawn care, with our own crew. Text 512-695-7566.

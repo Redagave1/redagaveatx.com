@@ -221,4 +221,4 @@ The City of Austin exempts a retaining wall that is not over 4 feet in height, m
 Every wall is priced from its own plan, in an itemized written quote. Our [retaining wall cost guide](retaining-wall-cost-austin-tx) has the published ranges. The consultation is free, and the CAD plan is included.
 
 ### Who builds custom retaining walls in Austin, TX?
-Red Agave Landscape. The owner draws the wall, and our own crew builds it. Call or text 512-695-7566.
+Red Agave Landscape. The owner draws the wall, and our own crew builds it. Text 512-695-7566.

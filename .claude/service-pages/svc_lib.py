@@ -104,6 +104,7 @@ def build(ROOT, sp):
     s = "\n".join(lines)
     a, b = s.index("<main>"), s.index("</main>") + len("</main>")
     s = s[:a] + main + s[b:]
+    s = re.sub(r'\n*<div class="abg-note".*?</div>', "", s, flags=re.S)  # belongs to the retaining wall page only
     s = s.replace("</head>", CSS + "\n</head>", 1)
     m = re.search(r'<div class="ft-col"><span class="ft-ct">Services</span>', s)
     assert m

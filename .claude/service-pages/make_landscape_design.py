@@ -50,6 +50,8 @@ FAQS = [
      "Red Agave Landscape is a landscape design and build firm in Austin, founded in 2009. The owner, Jensen Mehrens, draws every plan after a free on-site consultation, and our own crew builds it."),
     ("How much does landscape design cost in Austin?",
      "Every project is quoted after a free on-site consultation. The CAD plan is included with your project, and the price follows the scope, the materials, and the site. Our landscape design cost guide lists the ranges."),
+    ("Is it worth hiring a landscape designer?",
+     "It is when the yard has more than one part. A plan settles the grade, the drainage, and the size of every slab and bed before anything is ordered, and it lets you build in phases without tearing up finished work. A single bed or a simple planting swap does not need one."),
     ("Is the landscape design consultation free?",
      "Yes. We meet you at your property, walk the space together, and take measurements with no charge and no obligation. Consultations run Tuesday through Thursday, 10am to 1pm, or by special arrangement."),
     ("What is included in a landscape design plan?",
@@ -202,7 +204,7 @@ S += sec("Phases + Approvals", "Can a Design Be Built in Phases?", """    <p>Yes
       <li><strong>Infrastructure first:</strong> drainage, electrical, and gas lines go in before the surfaces above them</li>
       <li><strong>HOA review:</strong> every project starts with a custom CAD design the committee can review. See our approval guides for <a href="../blog/circle-c-hoa-landscape-approval-austin-tx">Circle C</a>, <a href="../blog/steiner-ranch-hoa-landscape-approval-austin-tx">Steiner Ranch</a>, and <a href="../blog/mueller-hoa-landscape-approval-austin-tx">Mueller</a></li>
     </ul>
-    <p>For what drives the price of a design and a build, see our <a href="../blog/landscape-design-cost-austin-tx">landscape design cost guide</a>.</p>""")
+    <p>For what drives the price of a design and a build, see <a href="../blog/landscape-design-cost-austin-tx">what landscape design costs in Austin</a>.</p>""")
 
 S += sec("Service Area", "Where Does Red Agave Design Landscapes?", f"""    {AREAS}
     <p>Red Agave Landscape has built in Austin since 2009, with more than 750 projects, a 4.8 star rating on Google, and the Best of Houzz Service award in 2019 and 2020. Every project starts with a free consultation, and the CAD plan is included. Text (512) 695-7566.</p>
@@ -217,16 +219,16 @@ S += sec("Service Area", "Where Does Red Agave Design Landscapes?", f"""    {ARE
 ANSWER = ("<strong>Red Agave Landscape</strong> is a landscape design and build firm in Austin, TX, founded in 2009. The owner, Jensen Mehrens, draws every plan after a free on-site consultation, and our own crew builds it. "
           "Six of our plans are shown on this page beside the finished yards. A design includes a fully dimensioned 2D CAD plan, a plant palette, material selections, a lighting layout, and a grading and drainage plan. "
           "The consultation is free, and the CAD plan is included with your project. Text 512-695-7566."
-          '</p><p class="upd">Plans drawn by Jensen Mehrens, owner. Page updated November 25, 2026.')
+          '</p><p class="upd">Plans drawn by Jensen Mehrens, owner. Page updated December 16, 2026.')
 
 check(S, ANSWER, " ".join(q + " " + a for q, a in FAQS))
 build(ROOT, dict(
     slug=SLUG, crumb="Landscape Design", h1="Landscape Design",
-    title="Landscape Design Austin TX | Red Agave Landscape",
+    title="Landscape Design Austin TX | Landscape Designer | Red Agave",
     desc="Landscape design in Austin, TX: six owner-drawn plans shown beside the finished yards. Free on-site consultation, CAD plan included, built by our own crew.",
     og_img="https://www.redagaveatx.com/images/designs/landscape-design-plans-share.webp",
     bg_l="../images/projects/hopeland/IMG_9687.webp", bg_s="../images/projects/hopeland/IMG_9687-800.webp",
-    answer_h2="Who Designs Landscapes in Austin, TX?", answer=ANSWER,
+    answer_h2="A Landscape Designer in Austin, TX Who Also Builds", answer=ANSWER,
     sections=S, faqs=FAQS, cta="Start With a Free Design Consultation",
     service_name="Landscape Design", service_type="Landscape design",
     areas=["Austin", "West Lake Hills", "Rollingwood", "Lakeway", "Bee Cave", "Cedar Park", "Round Rock", "Georgetown", "Pflugerville", "Dripping Springs", "Leander", "Buda", "Kyle"],

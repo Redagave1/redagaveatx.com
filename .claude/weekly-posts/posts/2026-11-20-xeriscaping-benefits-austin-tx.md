@@ -16,7 +16,7 @@ related:
   - front-yard-xeriscape-ideas-austin-tx | Front Yard Xeriscape Ideas for Austin, TX | Layouts, materials, and plants for the front of the house.
   - xeriscaping-cost-austin-tx | How Much Does Xeriscaping Cost in Austin, TX? | What drives the price of a xeriscape.
 ---
-**Xeriscaping an Austin yard cuts the water it needs, cuts the mowing and upkeep, and fits the city's one-day-a-week sprinkler schedule. Austin Water pays rebates toward it, and Texas law stops a property owners' association from banning it.** Those benefits come from the City of Austin, Texas A&M AgriLife Extension, the Lady Bird Johnson Wildflower Center, and the Texas Property Code. Red Agave Landscape designs and builds xeriscapes across Austin, TX, and the Tarrytown front yard below shows what one looks like on a high-end home.
+**Xeriscaping an Austin yard cuts the water it needs, cuts the mowing and upkeep, and fits the city's one-day-a-week sprinkler schedule. Austin Water pays rebates toward it, and Texas law stops a property owners' association from banning it.** Those benefits come from the City of Austin, Texas A&M AgriLife Extension, the Lady Bird Johnson Wildflower Center, and the Texas Property Code. Red Agave Landscape [designs and builds xeriscapes](../services/xeriscape-austin-tx) across Austin, TX, and the Tarrytown front yard below shows what one looks like on a high-end home.
 
 [[fig images/projects/dormarion/IMG_6345-800.webp | Agave weberi in a black steel planter filled with rounded stone, beside a row of artichoke agaves, a boulder, and gravel in a front yard in Tarrytown, Austin || Tarrytown: agaves in steel planters, with rounded stone, gravel, and boulders between them.]]
 

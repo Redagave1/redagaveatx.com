@@ -16,7 +16,7 @@ related:
   - gas-vs-wood-fire-pit-austin-tx | Gas vs Wood Fire Pit in Austin, TX | Burn bans, installation, and upkeep compared.
   - steel-planter-ideas | Steel Planter Ideas for Modern Landscapes | Shapes, finishes, and plantings for custom steel planters.
 ---
-**Red Agave Landscape designed and built a round water feature in a Southeast Austin backyard that is constructed like a small swimming pool: a concrete shell, a plaster interior, and a sand pool filter.** Water comes out of a hole drilled in a boulder, runs down a steel channel, and falls into the pool. A floating steel fire pit curves along the front, a second fire pit is suspended between two boulders behind it, and a steel planter welded on site holds a tree. Our own crew built it in spring 2025.
+**Red Agave Landscape designed and built a round water feature in a Southeast Austin backyard that is constructed like a small swimming pool: a concrete shell, a plaster interior, and a sand pool filter.** Water comes out of a hole drilled in a boulder, runs down a steel channel, and falls into the pool. A floating steel fire pit curves along the front, a second fire pit is suspended between two boulders behind it, and a steel planter welded on site holds a tree. Our own crew built it in spring 2025. See more of our [custom fire pits in Austin](../services/fire-pits-austin-tx).
 
 [[fig images/projects/se-austin-fire-water/19-finished-water-feature-fire-pit-dusk-1200.webp | Round raised water feature with a dark cap, a curved steel fire pit burning in front, and a steel planter behind, at dusk in a Southeast Austin backyard || The finished water feature at dusk in Southeast Austin. Water falls from the steel channel, and the floating fire pit follows the curve of the pool.]]
 

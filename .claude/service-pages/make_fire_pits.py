@@ -145,7 +145,7 @@ check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 
 build(ROOT, dict(
     slug=SLUG, crumb="Fire Pits", h1="Custom Fire Pits",
-    title="Custom Fire Pits & Installation in Austin, TX | Red Agave",
+    title="Custom Fire Pits Austin TX | Fire Pit Builder & Installation",
     desc="Custom fire pits in Austin, TX, gas or wood-burning: welded steel, boulder, concrete, and floating fire pits built by our own crew. Free consultation.",
     og_img="https://www.redagaveatx.com/images/projects/madison/floating-boulder-fire-pit-tapered-planter-share.webp",
     bg_l="../images/gallery/IMG_5491.webp",

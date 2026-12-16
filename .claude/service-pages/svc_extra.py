@@ -19,7 +19,8 @@ AREAS = ("<p>We build across the Austin area, including <a href=\"../locations/w
          "<a href=\"../locations/lakeway-tx\">Lakeway</a>, <a href=\"../locations/barton-creek-tx\">Barton Creek</a>, "
          "<a href=\"../locations/bee-cave-tx\">Bee Cave</a>, <a href=\"../locations/circle-c-tx\">Circle C</a>, "
          "<a href=\"../locations/tarrytown-tx\">Tarrytown</a>, <a href=\"../locations/cedar-park-tx\">Cedar Park</a>, "
-         "<a href=\"../locations/round-rock-tx\">Round Rock</a>, and <a href=\"../locations/pflugerville-tx\">Pflugerville</a>.</p>")
+         "<a href=\"../locations/round-rock-tx\">Round Rock</a>, <a href=\"../locations/pflugerville-tx\">Pflugerville</a>, "
+         "<a href=\"../locations/georgetown-tx\">Georgetown</a>, and <a href=\"../locations/leander-tx\">Leander</a>.</p>")
 
 STANDING = ("<p>Red Agave Landscape has built in Austin since 2009, with more than 750 projects. We hold 4.8 stars across 87 Google "
             "reviews, and we won the Best of Houzz Service award in 2019 and 2020. Every project starts with a free consultation, "

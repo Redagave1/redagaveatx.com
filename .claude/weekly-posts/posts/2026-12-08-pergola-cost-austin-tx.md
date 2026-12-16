@@ -179,7 +179,7 @@ That is why 200 square feet is the line to watch in the size table. A freestandi
 
 **The fee.** Lawn Love gives a national figure: "A typical pergola permit costs $30 to $150." We handle the permit and the plans, and the permit is its own line on the quote.
 
-**Other rules.** These are the City of Austin's rules. Lakeway, Bee Cave, Cedar Park, and Georgetown each have their own. A pergola also sits on a lot with an impervious cover limit, and our [impervious cover guide](impervious-cover-austin-tx) quotes what the City counts. Many neighborhoods ask for approval before anything is built: see our guides to [Circle C](circle-c-hoa-landscape-approval-austin-tx), [Steiner Ranch](steiner-ranch-hoa-landscape-approval-austin-tx), and [Mueller](mueller-hoa-landscape-approval-austin-tx). For a roof over a patio, see our [patio cover permit guide](patio-cover-permit-austin-tx).
+**Other rules.** These are the City of Austin's rules. Lakeway, Bee Cave, [Cedar Park](../locations/cedar-park-tx), and [Georgetown](../locations/georgetown-tx) each have their own. A pergola also sits on a lot with an impervious cover limit, and our [impervious cover guide](impervious-cover-austin-tx) quotes what the City counts. Many neighborhoods ask for approval before anything is built: see our guides to [Circle C](circle-c-hoa-landscape-approval-austin-tx), [Steiner Ranch](steiner-ranch-hoa-landscape-approval-austin-tx), and [Mueller](mueller-hoa-landscape-approval-austin-tx). For a roof over a patio, see our [patio cover permit guide](patio-cover-permit-austin-tx).
 
 ## How Long Does a Pergola Take?
 

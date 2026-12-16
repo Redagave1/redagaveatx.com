@@ -156,7 +156,7 @@ Nine things.
 
 - **Size.** The price is by the square foot.
 - **The top.** Open rafters, a louvered or insulated aluminum roof, or a solid metal roof with a ceiling under it.
-- **The roof.** We build ribbed metal panels, standing seam metal, and cedar shingle.
+- **The roof.** We most often use V-crimp metal panels. Standing seam metal and smoked grey polycarbonate, which lets daylight through, are the other choices.
 - **The ceiling.** Cedar planks or tongue-and-groove wood boards.
 - **Skylights.** An opening for each one is welded into the roof framing before the roof goes on.
 - **The sides.** Open, screened, or glass. In East Austin we built a porch with floor-to-ceiling glass walls on three sides and a tongue-and-groove cedar ceiling.

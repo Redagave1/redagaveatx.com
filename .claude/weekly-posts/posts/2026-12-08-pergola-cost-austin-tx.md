@@ -100,7 +100,7 @@ Seven things.
 
 - **Size.** The price is by the square foot, and there is no minimum.
 - **The frame.** Square tubing, rectangular tubing, or I-beams. A longer distance between posts takes a deeper beam. Our steel pergolas guide gives the [rule of thumb for spans](steel-pergolas-austin-tx#spans).
-- **The top.** Cedar or steel on a welded frame. Lattice, insulated panels, or motorized louvers on an aluminum system.
+- **The top.** Cedar or steel on a welded frame, open or under a roof of V-crimp metal or smoked grey polycarbonate. Lattice, insulated panels, or motorized louvers on an aluminum system.
 - **The ground.** Where the ground is limestone, the footings are drilled with a rock auger.
 - **The house.** A pergola can attach to stucco, limestone, or brick. Its posts can also stand on chop block or brick bases.
 - **The finish.** A penetrating clear coat or paint on steel. Steel in full sun gets hot, so paint on it has to be a paint made for high temperatures.
@@ -214,7 +214,7 @@ A rebuild keeps the footprint that is already there, so the design work goes int
 
 When you need to stay dry. An open pergola filters the sun and lets the rain through.
 
-For full cover there are three routes: an insulated panel roof on an aluminum system, a pergola frame finished with a metal roof like the South Austin room, or a patio cover. See our [patio covers and pavilions](../services/patio-covers-pavilions-austin-tx) page, and our comparison of a [pergola, a pavilion, and a shade sail](pergola-vs-pavilion-vs-shade-sail-austin-tx).
+For full cover there are four routes: [V-crimp metal or smoked grey polycarbonate](../services/pergolas-austin-tx#roof) on the pergola frame, an insulated panel roof on an aluminum system, a finished room like the one in South Austin, or a patio cover. See our [patio covers and pavilions](../services/patio-covers-pavilions-austin-tx) page, and our comparison of a [pergola, a pavilion, and a shade sail](pergola-vs-pavilion-vs-shade-sail-austin-tx).
 
 [[fig images/projects/south-austin-screened-room/01-steel-pergola-frame-on-slab-800.webp | Welded steel pergola frame standing on a concrete slab against the back wall of a house in South Austin ;; images/projects/south-austin-screened-room/05-finished-screened-room-exterior-800.webp | Finished screened room on a concrete slab at the back of a house in South Austin, with black-framed screens, a screen door with a pet door, and a low metal roof || Left: the welded steel frame in South Austin. Right: the same frame finished as a screened room with a metal roof.]]
 

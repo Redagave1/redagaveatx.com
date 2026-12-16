@@ -74,7 +74,7 @@ A sail asks for two things in return. It has to stay tight, and it has to be loo
 
 ## Can One Frame Be More Than One of These?
 
-Yes. Building in steel means the frame that makes the pergola also carries a roof and holds screens. In South Austin we welded a steel pergola frame on a concrete slab at the back doors of a house. Then we put ribbed metal roof panels over it and a cedar plank ceiling under it, with two skylights and a ceiling fan. Screens in black frames went in last.
+Yes. Building in steel means the frame that makes the pergola also carries a roof and holds screens. In South Austin we welded a steel pergola frame on a concrete slab at the back doors of a house. Then we put ribbed metal roof panels over it and a cedar plank ceiling under it, with two skylights and a ceiling fan. Screens in black frames went in last. For a solid roof we most often use V-crimp metal, or smoked grey polycarbonate when you want daylight to come through it.
 
 [[fig images/projects/south-austin-screened-room/01-steel-pergola-frame-on-slab-800.webp | Welded steel pergola frame standing on a concrete slab against the back wall of a house in South Austin ;; images/projects/south-austin-screened-room/09-screened-room-interior-800.webp | Finished screened room in South Austin with a cedar plank ceiling, a skylight, a black ceiling fan, and black-framed screens || South Austin: the open steel frame, and the same frame with a roof, a cedar ceiling, and screens.]]
 

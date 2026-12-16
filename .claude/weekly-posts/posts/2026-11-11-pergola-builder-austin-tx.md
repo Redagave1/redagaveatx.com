@@ -69,7 +69,7 @@ Low sun is a separate problem. Late in the day it comes in under any pergola, so
 
 We kept it. The yard had a wood pergola that was sun-bleached and failing. We kept the structure, reframed it, and capped it with custom-cut steel triangles.
 
-The triangles are the design. They throw geometric shadows across the deck through the afternoon, and from below they read as a pattern against the sky.
+The triangles are the design. They throw geometric shadows across the deck through the afternoon, and from below they read as a pattern against the sky. A smoked grey polycarbonate roof sits above them and lets the daylight through.
 
 [[fig images/projects/hopeland/before-pergola-800.webp | Sun-bleached wood pergola over bare ground in a Circle C backyard before the rebuild ;; images/projects/hopeland/IMG_9628-800.webp | Pergola capped with steel triangles above a dining table and black pendant lights in Circle C ;; images/projects/hopeland/IMG_9566-800.webp | Steel triangle cap on a reframed pergola over a composite deck with a steel planter in Circle C || The Circle C yard before the rebuild, and the reframed pergola with its steel triangle cap, pendant lights, and dining table.]]
 
@@ -103,7 +103,7 @@ Cedar Park and the other cities around Austin have their own rules. Many neighbo
 **Circle C, rebuilt:**
 
 - **Frame:** the existing pergola, kept and reframed
-- **Top:** custom-cut steel triangles
+- **Top:** custom-cut steel triangles under smoked grey polycarbonate
 - **Under it:** pendant lights, a dining table, and composite decking over the old flagstone
 
 Every Red Agave project starts with a free consultation, and the CAD plan is included. We build pergolas across the Austin area, including [Cedar Park](../locations/cedar-park-tx) and [Circle C](../locations/circle-c-tx). For materials, see our [Austin pergola guide](pergola-guide-austin-tx). For prices, see our [pergola cost guide](pergola-cost-austin-tx).

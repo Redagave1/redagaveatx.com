@@ -123,6 +123,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/sloped-front-yard-landscaping-austin-tx.html"
+  to = "/blog/sloped-front-yard-landscaping-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/agave-snout-weevil-austin-tx.html"
   to = "/blog/agave-snout-weevil-austin-tx"
   status = 301

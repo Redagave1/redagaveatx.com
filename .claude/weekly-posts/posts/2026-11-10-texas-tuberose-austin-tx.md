@@ -16,7 +16,7 @@ related:
   - artichoke-agave-austin-tx | Artichoke Agave in Austin, TX | The compact agave for planters and gravel.
   - native-plants-austin-landscaping | Native Plants for Austin Landscaping | How to build a planting plan around Texas natives.
 ---
-**Texas tuberose (Manfreda maculosa), also called spice lily or false aloe, is a low Texas native with long, fleshy leaves freckled with maroon spots.** The Native Plant Society of Texas lists it at 6 to 12 inches tall with a spread of 4 to 6 feet, for sun or part shade, with low to medium water needs. The plants in these photos grow in the gravel of a front-yard terrace in South Austin.
+**Texas tuberose (Manfreda maculosa), also called spice lily or false aloe, is a low Texas native with long, fleshy leaves freckled with maroon spots.** The Native Plant Society of Texas lists it at 6 to 12 inches tall with a spread of 4 to 6 feet, for sun or part shade, with low to medium water needs. The plants in these photos grow in the gravel of a front-yard terrace that Red Agave designed and built in South Austin.
 
 [[fig images/plants/texas-tuberose/texas-tuberose-rosette-800.webp | Top-down view of a Texas tuberose rosette with maroon-spotted leaves in tan gravel in South Austin ;; images/plants/texas-tuberose/texas-tuberose-nursery-800.webp | Potted Texas tuberose with long, spotted, fleshy leaves at a nursery || Texas tuberose from above in South Austin gravel, and as nursery stock.]]
 
@@ -36,7 +36,7 @@ Low and wide. The Native Plant Society of Texas lists it at 6 to 12 inches tall 
 
 Plan for the spread. A young plant looks small in a field of gravel, and the temptation is to fill the space around it. Leave the room. A plant that spreads 4 to 6 feet fills its own space, and the flower stalks rise well above the leaves in spring.
 
-[[fig images/plants/texas-tuberose/texas-tuberose-gravel-terrace-1200.webp | Texas tuberose rosettes in tan gravel on a front-yard terrace in South Austin || Texas tuberose in open gravel on a front-yard terrace in South Austin.]]
+[[fig images/plants/texas-tuberose/texas-tuberose-gravel-terrace-1200.webp | Texas tuberose rosettes in tan gravel on a front-yard terrace in South Austin || Texas tuberose in open gravel on a front-yard terrace we built in South Austin.]]
 
 ## Where Does It Grow Best in Austin?
 

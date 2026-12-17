@@ -16,9 +16,9 @@ related:
   - firecracker-fern-austin-tx | Firecracker Fern in Austin, TX | Red flowers that spill over a steel edge.
   - front-yard-xeriscape-ideas-austin-tx | Front Yard Xeriscape Ideas for Austin, TX | Layouts and plant palettes for a front yard with no lawn.
 ---
-**Yucca rostrata, the beaked yucca, is a slow-growing, trunk-forming yucca from the Big Bend country of West Texas and northern Mexico, topped by a round crown of more than 100 narrow blue-green leaves.** It wants full sun and fast drainage, and it needs little water once it is established. Yucca rostrata is in the planting on two of our projects: [a Circle C backyard with a steel pergola and cantilevered steel planters](../projects/hopeland) and [a terraced slope held by steel walls at the Overlook at Lewis Mountain in Southwest Austin](../projects/blazyk).
+**Yucca rostrata, the beaked yucca, is a slow-growing, trunk-forming yucca from the Big Bend country of West Texas and northern Mexico, topped by a round crown of more than 100 narrow blue-green leaves.** It wants full sun and fast drainage, and it needs little water once it is established. Red Agave designed and built the front-yard terrace in these photos, in South Austin. Yucca rostrata is also in the planting at [a Circle C backyard with a steel pergola and cantilevered steel planters](../projects/hopeland) and [a terraced slope held by steel walls at the Overlook at Lewis Mountain in Southwest Austin](../projects/blazyk).
 
-[[fig images/plants/yucca-rostrata/yucca-rostrata-steel-terrace-1200.webp | Three Yucca rostrata on the upper level of a black steel terrace in South Austin, with firecracker fern along the steel edge and artichoke agaves in tan gravel below || Three Yucca rostrata on the upper level of a front-yard steel terrace in South Austin, with firecracker fern along the steel edge and artichoke agaves and Texas tuberose in the gravel below.]]
+[[fig images/plants/yucca-rostrata/yucca-rostrata-steel-terrace-1200.webp | Three Yucca rostrata on the upper level of a black steel terrace in South Austin, with firecracker fern along the steel edge and artichoke agaves in tan gravel below || Three Yucca rostrata on the upper level of a front-yard steel terrace we built in South Austin, with firecracker fern along the steel edge and artichoke agaves and Texas tuberose in the gravel below.]]
 
 ## What Is Yucca Rostrata?
 
@@ -48,7 +48,7 @@ NC State also notes that old leaves stay on the trunk. They fold down and form a
 - **Cold:** NC State calls it one of the hardiest trunk-forming yuccas.
 - **Deer:** NC State rates it highly deer resistant.
 
-A raised bed solves the drainage question before it starts. On the terrace in these photos the yuccas stand on the upper level, behind a steel edge, where water drains down and away from the crowns. Our [steel retaining walls](../services/steel-retaining-walls-austin-tx) create the same kind of level planting terraces on hillside lots.
+A raised bed solves the drainage question before it starts. On the terrace we built in these photos the yuccas stand on the upper level, behind a steel edge, where water drains down and away from the crowns. Our [steel retaining walls](../services/steel-retaining-walls-austin-tx) create the same kind of level planting terraces on hillside lots.
 
 Keep it off the lawn's irrigation zone. A yucca from the Chihuahuan Desert set inside a spray pattern meant for grass gets far more water than it needs.
 

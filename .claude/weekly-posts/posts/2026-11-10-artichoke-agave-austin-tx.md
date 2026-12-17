@@ -16,7 +16,7 @@ related:
   - cold-hardy-agaves-central-texas | Cold-Hardy Agaves for Central Texas | Which agaves take a hard freeze, with sizes and spacing.
   - steel-planter-ideas | Steel Planter Ideas for Modern Landscapes | Shapes, finishes, and plantings for custom steel planters.
 ---
-**Artichoke agave (Agave parryi) is a compact agave that forms a tight rosette 1 to 3 feet tall and wide, with thick gray-green leaves that each end in a dark spine.** NC State Extension lists it as native to Arizona, New Mexico, Texas, and northern Mexico, and cold tolerant to -5°F when the soil is dry. We planted it in the cantilevered steel planters of [our Tarrytown project](../projects/dormarion), and it grows in the gravel of a front-yard terrace in South Austin.
+**Artichoke agave (Agave parryi) is a compact agave that forms a tight rosette 1 to 3 feet tall and wide, with thick gray-green leaves that each end in a dark spine.** NC State Extension lists it as native to Arizona, New Mexico, Texas, and northern Mexico, and cold tolerant to -5°F when the soil is dry. We planted it in the cantilevered steel planters of [our Tarrytown project](../projects/dormarion), and it grows in the gravel of a front-yard terrace we designed and built in South Austin.
 
 [[fig images/plants/artichoke-agave/artichoke-agave-rosette-800.webp | Artichoke agave rosette of thick gray-green leaves in tan gravel in South Austin ;; images/plants/artichoke-agave/artichoke-agave-leaf-imprints-800.webp | Bud imprints on the gray-green leaves of an artichoke agave in South Austin ;; images/plants/artichoke-agave/artichoke-agave-spines-800.webp | Dark terminal spines and teeth on artichoke agave leaves in South Austin || Artichoke agave in South Austin: the tight rosette, the imprints on each leaf, and the dark spines up close.]]
 
@@ -48,7 +48,7 @@ The two words that matter are "when dry." NC State lists well-drained sandy or r
 - **In gravel:** make sure water leaves the bed. Gravel on top of a low spot stays wet underneath.
 - **On irrigation:** keep it on a low-water zone, apart from lawn and thirstier plants
 
-[[fig images/plants/artichoke-agave/artichoke-agave-gravel-terrace-1200.webp | Artichoke agaves and Texas tuberose in tan gravel with two limestone boulders on a front-yard terrace in South Austin || Artichoke agaves and Texas tuberose in open gravel on a front-yard terrace in South Austin, with two limestone boulders.]]
+[[fig images/plants/artichoke-agave/artichoke-agave-gravel-terrace-1200.webp | Artichoke agaves and Texas tuberose in tan gravel with two limestone boulders on a front-yard terrace in South Austin || Artichoke agaves and Texas tuberose in open gravel on a front-yard terrace we built in South Austin, with two limestone boulders.]]
 
 ## Where Does Artichoke Agave Fit in a Design?
 

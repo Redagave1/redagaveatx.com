@@ -16,9 +16,9 @@ related:
   - giant-hesperaloe-austin-tx | Giant Hesperaloe in Austin, TX | A thornless, upright accent about 5 feet tall and wide.
   - steel-planter-ideas | Steel Planter Ideas for Modern Landscapes | Shapes, finishes, and plantings for custom steel planters.
 ---
-**Firecracker fern (Russelia equisetiformis) is not a fern but a flowering perennial with thread-like green stems and red tubular flowers.** The City of Austin's Grow Green plant guide lists it at 3 feet tall and wide, for sun or part shade, with low water needs, and notes that it attracts hummingbirds. In these photos it spills over the steel edge of a front-yard terrace in South Austin.
+**Firecracker fern (Russelia equisetiformis) is not a fern but a flowering perennial with thread-like green stems and red tubular flowers.** The City of Austin's Grow Green plant guide lists it at 3 feet tall and wide, for sun or part shade, with low water needs, and notes that it attracts hummingbirds. In these photos it spills over the steel edge of a front-yard terrace that Red Agave designed and built in South Austin.
 
-[[fig images/plants/firecracker-fern/firecracker-fern-steel-edge-800.webp | Firecracker fern with red tubular flowers spilling over a black steel edge in South Austin ;; images/plants/firecracker-fern/firecracker-fern-stems-800.webp | Thread-like green stems and red flowers of a firecracker fern in South Austin || Firecracker fern on a front-yard terrace in South Austin: spilling over the steel edge, and the thread-like stems up close.]]
+[[fig images/plants/firecracker-fern/firecracker-fern-steel-edge-800.webp | Firecracker fern with red tubular flowers spilling over a black steel edge in South Austin ;; images/plants/firecracker-fern/firecracker-fern-stems-800.webp | Thread-like green stems and red flowers of a firecracker fern in South Austin || Firecracker fern on a front-yard terrace we built in South Austin: spilling over the steel edge, and the thread-like stems up close.]]
 
 ## What Is Firecracker Fern?
 

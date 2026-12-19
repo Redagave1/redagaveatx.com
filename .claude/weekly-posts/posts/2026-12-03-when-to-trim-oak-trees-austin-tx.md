@@ -92,6 +92,8 @@ Texas A&M AgriLife's guide to [proper pruning techniques](https://aggie-horticul
 | Oak | Yes. Right away, in every season. |
 | Any other tree | No. The old advice to seal cuts no longer stands. |
 
+Other trees keep their own calendars. Our [Chilean mesquite guide](chilean-mesquite-austin-tx) covers when and how to prune that one.
+
 ## How Should an Oak Be Cut?
 
 Cleanly, and not too much. These points are from the same two sources.

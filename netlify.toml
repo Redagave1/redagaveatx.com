@@ -123,6 +123,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/chilean-mesquite-austin-tx.html"
+  to = "/blog/chilean-mesquite-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/driveway-contractor-austin-tx.html"
   to = "/blog/driveway-contractor-austin-tx"
   status = 301

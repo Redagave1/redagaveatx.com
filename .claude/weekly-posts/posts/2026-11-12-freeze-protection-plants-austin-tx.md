@@ -50,6 +50,8 @@ All three limits sit below the 15°F that Camp Mabry reached in December 2022. S
 
 Palms can be chosen the same way. The John Fairey Garden in Hempstead rates the [blue Sonoran palm](sabal-uresana-blue-sonoran-palm-austin-tx) for USDA zone 8, and reports no damage to its palms in the February 2021 freeze. Our own blue Sonoran palm in South Austin lost every leaf in that freeze and grew back. The University of Arizona Campus Arboretum records [Brahea nitida](brahea-nitida-austin-tx), a fan palm with no thorns, taking 18°F.
 
+Shade trees have a line too. Most sources put [Chilean mesquite](chilean-mesquite-austin-tx) at about 15°F, and the University of Arizona Cooperative Extension says the native honey mesquite survives 0°F.
+
 ## Which Plants Need a Cover?
 
 The ones whose limit is close to what Austin can reach. Dioon is a good example. The University of Arizona Campus Arboretum lists Dioon edule as hardy to 15°F, which is the temperature Camp Mabry reached in December 2022. A plant at its limit is worth covering. See our note on [dioon and sago palm](dioon-vs-sago-palm-austin-tx).

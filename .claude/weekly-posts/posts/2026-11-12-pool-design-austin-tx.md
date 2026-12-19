@@ -84,6 +84,8 @@ Four things, before the shape of the water:
 
 Every Red Agave project starts with a free consultation, and the CAD plan is included. See our [pools](../services/pools-austin-tx) service, more drawings on our [design plans](../designs) page, and our [pool cost guide](pool-cost-austin-tx).
 
+For a full plan with one price on it, see our [black pool backyard design](black-pool-backyard-design-austin-tx): a black tile pool, a pergola that rains into it, and stepped steel planters.
+
 ## FAQ: Questions We Hear
 
 ### Do you design the pool and the yard together?

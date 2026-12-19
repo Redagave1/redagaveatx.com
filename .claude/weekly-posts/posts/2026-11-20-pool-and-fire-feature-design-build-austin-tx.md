@@ -94,6 +94,8 @@ The scope, the materials, and the dates. The Texas Attorney General's guide on [
 
 At Red Agave you approve the materials, the plants, and every detail in writing, with an itemized quote, before construction starts. Every project starts with a free consultation, and the CAD plan is included. For pricing, see our [pool cost guide](pool-cost-austin-tx).
 
+To see a pool, a fire pit and a pergola drawn on one plan, with one price, see our [black pool backyard design](black-pool-backyard-design-austin-tx).
+
 ## What Sources Did We Use?
 
 We read each of these in November 2026.

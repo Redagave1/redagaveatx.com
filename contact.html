@@ -162,65 +162,67 @@ a{text-decoration:none;color:inherit}
 .s-eye{font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;display:flex;align-items:center;gap:12px}
 .s-eye::before{content:'';width:28px;height:1px;background:var(--gold)}
 .s-title{font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(48px,5vw,76px);line-height:.88;margin-bottom:10px}
-.s-sub{font-size:14px;color:rgba(240,234,214,.38);line-height:2;margin-bottom:44px;max-width:480px;border-left:1px solid rgba(201,168,76,.2);padding-left:18px}
+.s-sub{font-size:14px;color:rgba(240,234,214,.8);line-height:2;margin-bottom:44px;max-width:480px;border-left:1px solid rgba(201,168,76,.2);padding-left:18px}
 
 /* FORM */
 .bk-section{margin-bottom:48px}
-.bk-section-label{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:rgba(201,168,76,.55);margin-bottom:20px;display:flex;align-items:center;gap:10px}
-.bk-section-label::after{content:'';flex:1;height:1px;background:rgba(201,168,76,.1)}
-.bk-row{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-bottom:2px}
+.bk-section-label{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.bk-section-label::after{content:'';flex:1;height:1px;background:rgba(201,168,76,.3)}
+.bk-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
 .bk-row.single{grid-template-columns:1fr}
-.bk-field{position:relative;background:rgba(240,234,214,.015)}
-.bk-field input,.bk-field textarea,.bk-field select{width:100%;background:transparent;border:none;border-bottom:1px solid rgba(240,234,214,.12);color:var(--cream);font-family:'Montserrat',sans-serif;font-size:13px;padding:30px 0 13px;outline:none;transition:border-color .3s;-webkit-appearance:none}
-.bk-field textarea{min-height:90px;resize:vertical;line-height:1.7}
+.bk-field{position:relative;background:rgba(240,234,214,.07);border:1px solid rgba(240,234,214,.36);border-radius:3px;transition:border-color .3s,background .3s}
+.bk-field:focus-within{border-color:var(--gold);background:rgba(240,234,214,.11)}
+.bk-field input,.bk-field textarea,.bk-field select{width:100%;background:transparent;border:none;color:var(--cream);font-family:'Montserrat',sans-serif;font-size:16px;padding:30px 14px 12px;outline:none;-webkit-appearance:none}
+.bk-field textarea{min-height:110px;resize:vertical;line-height:1.6}
 .bk-field select option{background:var(--dark2)}
-.bk-field input:focus,.bk-field textarea:focus,.bk-field select:focus{border-color:var(--gold)}
-.bk-label{position:absolute;top:16px;left:0;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:rgba(240,234,214,.3);pointer-events:none;transition:all .25s}
-.bk-field input:focus~.bk-label,.bk-field input:not(:placeholder-shown)~.bk-label,.bk-field textarea:focus~.bk-label,.bk-field textarea:not(:placeholder-shown)~.bk-label,.bk-field select:focus~.bk-label{top:6px;font-size:8px;color:var(--gold)}
+.bk-label{position:absolute;top:21px;left:14px;right:14px;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:rgba(240,234,214,.85);pointer-events:none;transition:all .25s}
+.bk-field input:focus~.bk-label,.bk-field input:not(:placeholder-shown)~.bk-label,.bk-field textarea:focus~.bk-label,.bk-field textarea:not(:placeholder-shown)~.bk-label,.bk-field select~.bk-label{top:10px;font-size:10px;letter-spacing:2px;color:var(--gold)}
 .bk-field input::placeholder,.bk-field textarea::placeholder{color:transparent}
 
 /* Address callout */
-.address-callout{background:rgba(201,168,76,.04);border:1px solid rgba(201,168,76,.1);border-left:2px solid rgba(201,168,76,.45);padding:16px 20px;margin-bottom:4px}
+.address-callout{background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.32);border-left:2px solid var(--gold);padding:16px 20px;margin-bottom:10px}
 .address-callout-t{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
-.address-callout-s{font-size:13px;color:rgba(240,234,214,.40);line-height:1.8}
+.address-callout-s{font-size:14px;color:rgba(240,234,214,.85);line-height:1.7}
 
 /* ══ DATE SLOT PICKER ══ */
 .slot-grid{margin-top:6px}
 .slot-week{margin-bottom:28px}
-.slot-week-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(201,168,76,.35);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid rgba(201,168,76,.08)}
+.slot-week-label{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:rgba(201,168,76,.9);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid rgba(201,168,76,.3)}
 .slot-day-group{margin-bottom:16px}
-.slot-day-name{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:rgba(201,168,76,.55);margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.slot-day-name{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;display:flex;align-items:center;gap:10px}
 .slot-day-name::before{content:'';width:1px;height:12px;background:rgba(201,168,76,.35)}
-.slot-date-tag{font-size:10px;letter-spacing:1px;color:rgba(240,234,214,.3);font-family:'Montserrat',sans-serif;text-transform:none;margin-left:4px}
+.slot-date-tag{font-size:12px;letter-spacing:1px;color:rgba(240,234,214,.8);font-family:'Montserrat',sans-serif;text-transform:none;margin-left:4px}
 .slot-times{display:flex;gap:8px}
-.slot{padding:14px 18px;border:1px solid rgba(240,234,214,.1);border-radius:3px;text-align:center;cursor:pointer;transition:all .22s;position:relative;overflow:hidden;flex:1;min-width:80px}
-.slot-time{font-family:'Bebas Neue',Impact,sans-serif;font-size:20px;letter-spacing:1.5px;color:rgba(240,234,214,.5);line-height:1}
-.slot:hover:not(.booked):not(.selected){border-color:rgba(201,168,76,.42);background:rgba(201,168,76,.04)}
-.slot.selected{border-color:var(--gold);background:rgba(201,168,76,.09)}
-.slot.selected .slot-time{color:var(--gold)}
-.slot.booked{opacity:.22;cursor:not-allowed;background:rgba(0,0,0,.1)}
-.slot.booked::after{content:'BOOKED';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:8px;letter-spacing:3px;color:rgba(240,234,214,.28)}
+.slot{padding:14px 18px;background:rgba(240,234,214,.06);border:1px solid rgba(240,234,214,.36);border-radius:3px;text-align:center;cursor:pointer;transition:all .22s;position:relative;overflow:hidden;flex:1;min-width:80px}
+.slot-time{font-family:'Bebas Neue',Impact,sans-serif;font-size:20px;letter-spacing:1.5px;color:rgba(240,234,214,.95);line-height:1}
+.slot:hover:not(.booked):not(.selected){border-color:var(--gold);background:rgba(201,168,76,.12)}
+.slot.selected{border-color:var(--gold);background:var(--gold)}
+.slot.selected .slot-time{color:var(--dark)}
+.slot.booked{opacity:.5;cursor:not-allowed;background:rgba(0,0,0,.1);border-style:dashed}
+.slot.booked::after{content:'BOOKED';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:3px;color:rgba(240,234,214,.9)}
+.slot.booked .slot-time{visibility:hidden}
 
 /* SURVEY */
 .survey-q{margin-bottom:22px}
-.survey-q-label{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(240,234,214,.42);margin-bottom:12px;display:block}
+.survey-q-label{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(240,234,214,.88);margin-bottom:12px;display:block}
 .survey-options{display:flex;flex-wrap:wrap;gap:7px}
-.survey-opt{font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:9px 18px;border:1px solid rgba(240,234,214,.12);border-radius:9999px;cursor:pointer;transition:all .22s;color:rgba(240,234,214,.38)}
-.survey-opt:hover,.survey-opt.active{border-color:var(--gold);color:var(--gold);background:rgba(201,168,76,.06)}
+.survey-opt{font-size:11px;letter-spacing:2px;text-transform:uppercase;padding:11px 18px;background:rgba(240,234,214,.05);border:1px solid rgba(240,234,214,.38);border-radius:9999px;cursor:pointer;transition:all .22s;color:rgba(240,234,214,.9)}
+.survey-opt:hover{border-color:var(--gold);color:var(--gold)}
+.survey-opt.active{border-color:var(--gold);background:var(--gold);color:var(--dark);font-weight:700}
 
 /* FILE UPLOAD */
-.upload-zone{border:1px dashed rgba(201,168,76,.18);padding:30px;text-align:center;cursor:pointer;transition:border-color .3s,background .3s;position:relative;overflow:hidden}
+.upload-zone{background:rgba(240,234,214,.04);border:1px dashed rgba(201,168,76,.6);padding:30px;text-align:center;cursor:pointer;transition:border-color .3s,background .3s;position:relative;overflow:hidden}
 .upload-zone:hover{border-color:rgba(201,168,76,.42);background:rgba(201,168,76,.025)}
 .upload-zone input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer}
-.upload-icon{font-size:28px;margin-bottom:10px;opacity:.35}
-.upload-title{font-family:'Bebas Neue',Impact,sans-serif;font-size:19px;letter-spacing:2px;color:rgba(240,234,214,.48);margin-bottom:5px}
-.upload-sub{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(240,234,214,.24)}
+.upload-icon{font-size:28px;margin-bottom:10px;opacity:.85;color:var(--gold)}
+.upload-title{font-family:'Bebas Neue',Impact,sans-serif;font-size:19px;letter-spacing:2px;color:rgba(240,234,214,.92);margin-bottom:5px}
+.upload-sub{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(240,234,214,.75)}
 .upload-preview{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;justify-content:center}
 .upload-thumb{width:64px;height:64px;object-fit:cover;border:1px solid rgba(201,168,76,.2);border-radius:2px}
-.upload-file-name{font-size:9px;letter-spacing:1px;color:rgba(201,168,76,.55);padding:4px 8px;border:1px solid rgba(201,168,76,.18)}
+.upload-file-name{font-size:11px;letter-spacing:1px;color:var(--gold);padding:4px 8px;border:1px solid rgba(201,168,76,.18)}
 
 /* SUBMIT */
-.bk-submit{margin-top:10px;background:var(--gold);color:var(--dark);padding:0 44px;height:56px;font-size:10px;letter-spacing:4px;text-transform:uppercase;font-weight:700;font-family:'Montserrat',sans-serif;border:none;cursor:pointer;border-radius:9999px;position:relative;overflow:hidden;transition:transform .3s;width:100%}
+.bk-submit{margin-top:10px;background:var(--gold);color:var(--dark);padding:0 24px;height:58px;font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:700;font-family:'Montserrat',sans-serif;border:none;cursor:pointer;border-radius:9999px;position:relative;overflow:hidden;transition:transform .3s;width:100%}
 .bk-submit::before{content:'';position:absolute;inset:0;background:var(--gold-light);border-radius:9999px;transform:translateX(-101%);transition:transform .35s cubic-bezier(.16,1,.3,1)}
 .bk-submit:hover{transform:translateY(-2px)}.bk-submit:hover::before{transform:translateX(0)}
 .bk-submit span{position:relative;z-index:1}
@@ -312,6 +314,7 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
   .page-header{padding:120px 32px 72px;min-height:480px}
   .hero-float-imgs{display:none}
   .bk-row{grid-template-columns:1fr}
+  .bk-submit{letter-spacing:2.5px;padding:0 14px}
   .ft-grid{grid-template-columns:1fr 1fr}
   .slot-times{flex-wrap:wrap}
 }
@@ -449,12 +452,12 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
       <!-- 03 CHOOSE A DATE & TIME -->
       <div class="bk-section">
         <div class="bk-section-label rev">03 &nbsp; Choose a Date &amp; Time</div>
-        <p class="rev" style="font-size:12px;color:rgba(240,234,214,.3);margin-bottom:20px;line-height:1.9">Select your preferred date and time. Grayed slots are already booked.</p>
+        <p class="rev" style="font-size:13px;color:rgba(240,234,214,.8);margin-bottom:20px;line-height:1.8">Select your preferred date and time. Grayed slots are already booked.</p>
         <input type="hidden" id="selected-slot" name="slot">
         <input type="hidden" id="selected-slot-key" name="slotKey">
         <div class="slot-grid rev" id="slot-grid-container">
           <!-- Populated by JS with real upcoming dates -->
-          <div style="font-size:12px;color:rgba(240,234,214,.28);letter-spacing:1px">Loading available dates...</div>
+          <div style="font-size:13px;color:rgba(240,234,214,.8);letter-spacing:1px">Loading available dates...</div>
         </div>
       </div>
 
@@ -473,7 +476,7 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
           <input type="hidden" name="budget" id="budget-val">
         </div>
         <div class="survey-q rev">
-          <span class="survey-q-label">Services You're Interested In <span style="color:rgba(240,234,214,.25);font-size:9px">(select all that apply)</span></span>
+          <span class="survey-q-label">Services You're Interested In <span style="color:rgba(240,234,214,.75);font-size:10px">(select all that apply)</span></span>
           <div class="survey-options multi" role="group" aria-label="Services you're interested in">
             <div class="survey-opt" role="button" tabindex="0" aria-pressed="false" data-group="services">Xeriscape &amp; Hardscape</div>
             <div class="survey-opt" role="button" tabindex="0" aria-pressed="false" data-group="services">WLED / Custom Lighting</div>
@@ -521,8 +524,8 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
 
       <!-- 05 PHOTOS OF YOUR SPACE -->
       <div class="bk-section">
-        <div class="bk-section-label rev">05 &nbsp; Photos &amp; Survey <span style="color:rgba(240,234,214,.22);font-size:8px">&nbsp; optional</span></div>
-        <p class="rev" style="font-size:12px;color:rgba(240,234,214,.3);margin-bottom:18px;line-height:1.9">Upload photos of your yard and any survey documents — even rough snapshots help us prepare a stronger design before we arrive.</p>
+        <div class="bk-section-label rev">05 &nbsp; Photos &amp; Survey <span style="color:rgba(240,234,214,.75);font-size:10px">&nbsp; optional</span></div>
+        <p class="rev" style="font-size:13px;color:rgba(240,234,214,.8);margin-bottom:18px;line-height:1.8">Upload photos of your yard and any survey documents — even rough snapshots help us prepare a stronger design before we arrive.</p>
         <div class="upload-zone rev">
           <input type="file" id="photo-input" name="photos" multiple accept="image/*,.heic,.pdf,.doc,.docx">
           <div class="upload-icon">⬆</div>
@@ -535,7 +538,7 @@ footer{background:#040503;padding:72px 60px 28px;border-top:1px solid rgba(201,1
       <!-- SUBMIT -->
       <div class="rev">
         <button type="submit" class="bk-submit" id="bk-submit"><span id="btn-text">Request My Consultation &rarr;</span></button>
-        <p style="font-size:11px;color:rgba(240,234,214,.18);letter-spacing:2px;margin-top:16px;text-align:center">We confirm within 24 hours &nbsp;&middot;&nbsp; No obligation whatsoever</p>
+        <p style="font-size:12px;color:rgba(240,234,214,.78);letter-spacing:2px;margin-top:16px;text-align:center">We confirm within 24 hours &nbsp;&middot;&nbsp; No obligation whatsoever</p>
       <p style="font-size:11px;color:rgba(240,234,214,.35);letter-spacing:2px;margin-top:10px;text-align:center">Questions first? <a href="/faq" style="color:rgba(201,168,76,.8);text-decoration:underline">Read the FAQ</a> &nbsp;&middot;&nbsp; <a href="/process" style="color:rgba(201,168,76,.8);text-decoration:underline">How a project runs</a></p>
       </div>
 

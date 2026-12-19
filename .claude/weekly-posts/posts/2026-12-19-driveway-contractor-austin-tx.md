@@ -94,7 +94,7 @@ The same things this job shows, in writing. A bid that names each line can be co
 | Crew | Who does the work. Our driveways are built by our own crew. |
 | Permit | Who handles the City permit when the work reaches the street. |
 
-Joints are the line most bids leave out. The National Ready Mixed Concrete Association's sheet on [joints in concrete slabs](https://www.nrmca.org/wp-content/uploads/2021/01/06pr.pdf) states that cracks in concrete cannot be prevented entirely, and that joints control where they go.
+Joints are the line to ask about first. The National Ready Mixed Concrete Association's sheet on [joints in concrete slabs](https://www.nrmca.org/wp-content/uploads/2021/01/06pr.pdf) states that cracks in concrete cannot be prevented entirely, and that joints control where they go.
 
 Our [patio contractor guide](patio-contractor-austin-tx) lists what a patio bid should say, and our guide to [comparing bids](outdoor-living-contractor-austin-tx) covers the rest of the yard.
 

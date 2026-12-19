@@ -38,6 +38,8 @@ We broke the pattern instead. Large-format pavers were poured with artificial tu
 
 The joints stay green all year, and they need no mowing and no water for growth. That matters in a joint a mower cannot reach.
 
+Concrete and turf pair up at the front of a house too. See the [ribbon driveway with turf strips](driveway-contractor-austin-tx) we built in East Austin.
+
 ## How Do the Pavers Step Down a Slope?
 
 With steel. The yard is terraced with welded edges of 1/4-inch steel plate that step the grade in level planes. Each plane is defined by a steel edge, with no wall and no curb.

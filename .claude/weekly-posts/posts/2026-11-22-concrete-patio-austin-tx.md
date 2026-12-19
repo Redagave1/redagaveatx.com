@@ -87,6 +87,8 @@ Every Red Agave project starts with a free consultation, and the CAD plan is inc
 
 Comparing bids? Our [patio contractor guide](patio-contractor-austin-tx) lists what a patio bid should say, line by line.
 
+Pouring concrete for cars? See the [ribbon driveway we poured in East Austin](driveway-contractor-austin-tx), shown step by step.
+
 ## What Sources Did We Use?
 
 We read each of these in November 2026.

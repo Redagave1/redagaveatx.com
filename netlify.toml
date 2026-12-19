@@ -123,6 +123,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/driveway-contractor-austin-tx.html"
+  to = "/blog/driveway-contractor-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/sloped-front-yard-landscaping-austin-tx.html"
   to = "/blog/sloped-front-yard-landscaping-austin-tx"
   status = 301

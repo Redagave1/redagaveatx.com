@@ -47,7 +47,7 @@ More than the ground. What is under the surface decides how long the surface las
 
 On Padua we saw what happens without it. The old walk there was limestone laid on decomposed granite and nothing else, and it had cracked up. We sealed the underside of each new paver and laid it on wet concrete, so the stone does not soak up water from below. Our post on [front walkway ideas](front-walkway-ideas-austin-tx) shows that job.
 
-Our [concrete patio guide](concrete-patio-austin-tx) covers the base, the joints, and the cure for a slab.
+Our [concrete patio guide](concrete-patio-austin-tx) covers the base, the joints, and the cure for a slab. For concrete under cars, our [driveway contractor guide](driveway-contractor-austin-tx) shows a ribbon driveway from the base to the broom finish.
 
 ## What Should a Patio Bid Say?
 

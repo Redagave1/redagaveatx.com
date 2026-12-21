@@ -147,6 +147,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/fire-pits-we-built-austin-tx.html"
+  to = "/blog/fire-pits-we-built-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/agave-snout-weevil-austin-tx.html"
   to = "/blog/agave-snout-weevil-austin-tx"
   status = 301
@@ -1691,6 +1697,12 @@
 [[redirects]]
   from = "/services/lawn-service-austin-tx.html"
   to = "/services/lawn-service-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/services/umbra-solace-pergolas-austin-tx.html"
+  to = "/services/umbra-solace-pergolas-austin-tx"
   status = 301
   force = true
 

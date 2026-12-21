@@ -118,6 +118,8 @@ A roof that opens and closes comes with the aluminum systems. Both of the system
 
 Umbra Solace describes its louvers this way: "Motorized aluminum blades open for light and close for shade, so you can adjust coverage as the sun moves through the day."
 
+[[fig images/umbra-solace/black-louver-pergola-pool-spillover-spa-1600.webp | Design concept: black louvered Umbra Solace pergola over a sectional sofa beside a dark pool and a raised spa, in front of a limestone house in Austin || Design concept. A louvered roof on paired posts, beside a pool with a raised spa. Pergola by Umbra Solace, yard designed by Red Agave. [See more Umbra Solace concepts](../services/umbra-solace-pergolas-austin-tx).]]
+
 The roof also sets how far the structure can reach between posts, and fewer posts change the design. These are the makers' own published spans.
 
 | What spans | Umbra Solace's published limit |

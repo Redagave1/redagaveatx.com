@@ -340,7 +340,7 @@ SEC += S("louvered", "Louvered Roofs", "What If You Want a Roof That Opens and C
         ["Maker's warranty", "Limited lifetime on extrusions, 20 years on the finish", "20 years on material and on the powder coat, standard colors"],
         ["Our build time", "1 to 2 weeks", "1 to 2 weeks"]]) + "\n" +
     P(f"The specifications and warranties in the table are the makers' own, from {ext(UMBRA, 'Umbra Solace')} and {ext(FOURK, '4K Aluminum')}. "
-      "Umbra Solace comes in six finishes: Bronze, Classic White, Graphite Black, Beechwood, Natural Oak, and Spanish Cedar.",
+      "Umbra Solace comes in six finishes: Bronze, Classic White, Graphite Black, Beechwood, Natural Oak, and Spanish Cedar. See them beside a pool on our <a href=\"umbra-solace-pergolas-austin-tx\">Umbra Solace pergolas and pools</a> page.",
       "A welded steel pergola has a fixed top. We design that top for shade instead: the depth of the rafters, how close they sit, and which way they run. "
       "We help you choose between the two at the consultation."))
 

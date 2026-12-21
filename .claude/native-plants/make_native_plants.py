@@ -132,7 +132,7 @@ def native_range(f):
         return "Native range: " + (nd if nd.startswith(("an area", "a area")) else nd).rstrip(".") + "."
     st = usa(f)
     if st == ["TX"]:
-        return "Native range: Texas only."
+        return "Native range: Texas is the only U.S. state."
     if 1 < len(st) <= 6:
         return "Native range: " + and_list(STATES[s] for s in st) + "."
     if st:
@@ -527,6 +527,12 @@ faq_section = f'<section class="sec" id="faq"><span class="s-eye">FAQs</span><h2
 cta = '''<div class="cta-section"><h3 class="s-title">Ready to Design With Natives?</h3><p class="content-body" style="margin-bottom:32px">Tell us about your yard. We offer a free consultation, a CAD plan, and an itemized written quote, and we build everything with our own crew.</p><a class="cta-button" href="/contact#bk-form">Book a Free Consultation</a></div>'''
 
 BODY = intro + quick + "\n".join(group_sections) + adapted + hardscape + planting + more_guides + sources + faq_section + cta
+
+# companion article on Austin Backyard Guide (published the same day, in different words and structure)
+ABG = ('<div class="abg-note" style="max-width:1440px;margin:0 auto;padding:0 60px 48px;font-size:13px;line-height:1.7;color:rgba(240,234,214,0.75)">'
+       'Also covered on Austin Backyard Guide: <a href="https://austinbackyardguide.com/native-plants-by-yard-condition/" rel="noopener" '
+       'style="color:var(--gold);text-decoration:none">Choosing Native Plants for an Austin Yard: Start With the Spot, Then the Plant</a>.</div>')
+BODY += "\n" + ABG
 
 # ---------------------------------------------------------------- CSS
 CSS = '''

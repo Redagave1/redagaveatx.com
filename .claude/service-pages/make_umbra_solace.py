@@ -222,6 +222,13 @@ build(ROOT, dict(
 p = f"{ROOT}/services/{SLUG}.html"
 s = open(p, encoding="utf-8").read()
 s = s.replace("</head>", CSS + "\n</head>", 1)
+# companion article on Austin Backyard Guide (live 2026-12-21); keep this line when the page is rebuilt
+ABG = ('<div class="abg-note" style="max-width:900px;margin:0 auto;padding:0 24px 48px;font-size:13px;line-height:1.7;color:rgba(240,234,214,0.75)">'
+       'Also covered on Austin Backyard Guide: <a href="https://austinbackyardguide.com/umbra-solace-pergolas-pools/" rel="noopener" style="color:var(--gold);text-decoration:none">'
+       'Umbra Solace Pergolas Beside a Pool in Austin, TX: What to Decide, and in What Order</a>.</div>\n\n')
+assert s.count("<footer>") == 1
+if "abg-note" not in s:
+    s = s.replace("<footer>", ABG + "<footer>", 1)
 open(p, "w", encoding="utf-8").write(s)
 
 if "--register" in sys.argv:

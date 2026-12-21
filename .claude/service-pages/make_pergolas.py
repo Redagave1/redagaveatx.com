@@ -115,7 +115,7 @@ _n[0] += 1
 
 TOC = [("our-work", "Our work"), ("what-is-a-pergola", "What a pergola is"), ("types", "Types we build"), ("materials", "Materials"), ("spans", "Spans"), ("sizes", "Posts and rafters"),
        ("shade", "Shade"), ("rafters", "Rafter direction"), ("size", "Size and height"), ("footings", "Footings"),
-       ("attached", "Attached to the house"), ("finish", "Finish and upkeep"), ("roof", "Roof options"), ("louvered", "Louvered roofs"),
+       ("attached", "Attached to the house"), ("finish", "Finish and upkeep"), ("roof", "Roof options"), ("louvered", "Louvered roofs"), ("concepts", "Design concepts"),
        ("room", "Pergola to room"), ("lights", "Lights and fans"), ("vines", "Vines"), ("code", "Austin's code"),
        ("permit", "Permits"), ("process", "How we build"), ("cost", "Cost"), ("rebuild", "Rebuild or new"),
        ("questions-to-ask", "Questions to ask"), ("areas", "Where we build"), ("faq", "FAQ")]
@@ -331,7 +331,7 @@ SEC += S("louvered", "Louvered Roofs", "What If You Want a Roof That Opens and C
     "Then you want a louvered pergola. The blades turn to let the sun in, and close when you want shade or cover.",
     "We install aluminum louvered pergolas from Umbra Solace and 4K. We use them because they are better than the cheaper kits. "
     "A louvered roof answers the summer noon problem in the shade table above, because it closes.",
-    f"Umbra Solace is made in Houston and sold through contractors. It describes its louvers this way: &ldquo;Motorized aluminum blades open for light and close for shade, "
+    f"Umbra Solace is sold through contractors. It describes its louvers this way: &ldquo;Motorized aluminum blades open for light and close for shade, "
     "so you can adjust coverage as the sun moves through the day.&rdquo; The same system also takes a lattice roof or an insulated panel roof.") + "\n" +
     T(["", "Umbra Solace", "4K Aluminum"], [
         ["Structure", "6061-T6 aluminum members, 6063 end caps", "Extruded 6061-T6 posts and beams. Lattice is 6063-T6"],
@@ -343,6 +343,43 @@ SEC += S("louvered", "Louvered Roofs", "What If You Want a Roof That Opens and C
       "Umbra Solace comes in six finishes: Bronze, Classic White, Graphite Black, Beechwood, Natural Oak, and Spanish Cedar. See them beside a pool on our <a href=\"umbra-solace-pergolas-austin-tx\">Umbra Solace pergolas and pools</a> page.",
       "A welded steel pergola has a fixed top. We design that top for shade instead: the depth of the rafters, how close they sit, and which way they run. "
       "We help you choose between the two at the consultation."))
+
+# 12b. design concepts, Umbra Solace pergolas with stone, water and fire (pictures 44 to 50, added 2026-12-21 at Jensen's request).
+# These are concepts, never built work: keep the plain line saying so, and keep them out of the "our work" block.
+UC = "images/umbra-solace/"
+
+
+def CFIG(slug, alt, cap, wide=False):
+    sizes = "(max-width:820px) 100vw, 820px" if wide else "(max-width:700px) 100vw, 400px"
+    return (f'      <figure class="pg-cf{" pg-cf-wide" if wide else ""}"><img src="../{UC}{slug}-800.webp" '
+            f'srcset="../{UC}{slug}-800.webp 800w, ../{UC}{slug}-1600.webp 1600w" sizes="{sizes}" width="800" height="531" '
+            f'alt="{html.escape("Design concept: " + alt, quote=True)}" loading="lazy" decoding="async"><figcaption>{cap}</figcaption></figure>\n')
+
+
+CONCEPTS = [
+    ("stone-walled-lap-pool-louver-pergola-fire-lounge", "A black aluminum pergola with a louvered roof over a fire lounge at the end of a lap pool between two stone walls, live oaks behind",
+     "<strong>The Cut.</strong> A lap pool runs between two stone walls to a fire lounge under the pergola."),
+    ("stone-stair-slot-lit-steps-to-pool-pergola", "Lit stone steps between two tall stone walls leading down to a pool, with a black aluminum louvered pergola on the right",
+     "<strong>The Stair Slot.</strong> Lit steps go down between tall stone walls to the pool."),
+    ("three-stone-arches-spa-pool-pergola", "Three stone arches around a spa beside a pool, with a black aluminum pergola and two loungers on the deck",
+     "<strong>Three Arches.</strong> Stone arches shelter a spa, and the pergola shades the deck."),
+    ("terraced-stone-rings-fire-bowls-pool-pergola", "Terraced curved stone walls planted with agaves and two steel fire bowls above a pool, with a black aluminum pergola at the right",
+     "<strong>Stone Rings.</strong> Curved terraces hold agaves and two fire bowls above the pool."),
+    ("wide-stone-steps-into-pool-pergola-dining", "Wide lit stone steps leading into a pool, with a dining table under a black aluminum lattice pergola at dusk",
+     "<strong>Temple Steps.</strong> Wide steps step down into the pool, with dinner under the pergola."),
+    ("stone-wall-arch-gate-pool-pergola", "A tall stone wall with an arched opening and a black steel gate, a pool and a black aluminum pergola visible beyond",
+     "<strong>The Arch Gate.</strong> A stone wall opens through an arch to the pool and the pergola."),
+    ("stone-wall-three-spouts-pool-fire-trough-pergola", "Three water spouts falling from a stone wall into a pool, with a steel fire trough and a black aluminum pergola beside it",
+     "<strong>Three Spouts.</strong> Water falls from a stone wall into the pool, with fire close by."),
+]
+SEC += S("concepts", "Design Concepts", "What Does an Aluminum Pergola Look Like With Stone, Water, and Fire?", P(
+    B("A black aluminum pergola, with a lattice or louvered roof, sits well against stone walls, still water, and fire.") +
+    " Aluminum looks cleanest next to something heavy and old, so we drew a set of yards that pair an Umbra Solace pergola with cut stone, a pool, and live oaks.",
+    "These are design concepts, drawn by Red Agave around Umbra Solace pergolas. They show what we design and build around one, and none of them is a finished project.") + "\n" +
+    '    <div class="pg-cg">\n' +
+    "".join(CFIG(s, a, c, wide=(i == 0)) for i, (s, a, c) in enumerate(CONCEPTS)) +
+    "    </div>\n" +
+    P('More of these yards, with the pools and fire beside them, are on our <a href="umbra-solace-pergolas-austin-tx">Umbra Solace pergolas and pools</a> page.'))
 
 # 13. room
 SEC += S("room", "More Than a Pergola", "Can a Pergola Become a Room?", P(
@@ -624,9 +661,11 @@ CSS = ('<style id="pg2-css">.pg-sec{padding:76px 60px}.pg-sec[id]{scroll-margin-
        '.pg-t td{padding:11px 16px;border:1px solid rgba(201,168,76,.12);vertical-align:top;color:rgba(240,234,214,.62)}.pg-t td:first-child{color:var(--cream)}'
        '.pg-fig{margin:8px 0 28px;max-width:820px}.pg-figs{display:grid;gap:8px}.pg-f2{grid-template-columns:1fr 1fr}.pg-figs img{width:100%;height:auto;display:block}.pg-f2 img{height:100%;object-fit:cover;aspect-ratio:3/4}'
        '.pg-fig-sq{max-width:640px}.pg-fig figcaption{font-size:12px;line-height:1.7;color:var(--cream60);margin-top:10px;letter-spacing:.3px}'
+       '.pg-cg{display:grid;grid-template-columns:1fr 1fr;gap:24px 14px;max-width:820px;margin:8px 0 28px}.pg-cf{margin:0}.pg-cf-wide{grid-column:1/-1}.pg-cf img{width:100%;height:auto;display:block}'
+       '.pg-cf figcaption{font-size:13px;line-height:1.7;color:rgba(240,234,214,.78);margin-top:10px;letter-spacing:.3px}.pg-cf figcaption strong{color:var(--cream);font-weight:600}'
        '.content-body sup{font-size:.7em}.pg-sec .features-grid{margin-top:20px}.pg-sec .cross-links{margin:8px 0 28px;gap:8px}.pg-sec .cross-link{padding:9px 16px;letter-spacing:1.5px}'
        '.pg-sec .faq-list{margin-top:20px}.faq-a a{color:var(--gold);border-bottom:1px solid rgba(201,168,76,.3)}'
-       '@media(max-width:768px){.pg-sec{padding:52px 24px}.pg-tocsec{padding-top:32px;padding-bottom:32px}.pg-t{font-size:12px}.pg-t th{font-size:15px;padding:9px 9px}.pg-t td{padding:9px 9px}.pg-toc a{font-size:9px;padding:8px 12px}}</style>')
+       '@media(max-width:768px){.pg-cg{grid-template-columns:1fr}.pg-sec{padding:52px 24px}.pg-tocsec{padding-top:32px;padding-bottom:32px}.pg-t{font-size:12px}.pg-t th{font-size:15px;padding:9px 9px}.pg-t td{padding:9px 9px}.pg-toc a{font-size:9px;padding:8px 12px}}</style>')
 
 # ---------------------------------------------------------------- write
 s = open(PAGE, encoding="utf-8").read()

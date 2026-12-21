@@ -47,7 +47,7 @@ The wood frame stays in view under them: gray beams and posts below, and dark st
 
 [[fig images/projects/hopeland/IMG_9628-800.webp | Pergola capped with steel triangles above a dining table and black pendant lights beside the house in Circle C, Austin ;; images/projects/hopeland/IMG_9683-800.webp | Black dome pendant lights under pergola beams over a dining table at dusk, with a lit steel planter and a slatted cabana beyond, in Circle C, Austin || The steel cap by day, and the same pergola at dusk with the pendants on.]]
 
-Steel is the material we build new pergolas from too. Our post on [choosing a pergola builder](pergola-builder-austin-tx) shows a steel pergola built from scratch in Cedar Park, and our [custom pergolas](../services/pergolas-austin-tx) page covers every style we build.
+Steel is the material we build new pergolas from too. [Our Cedar Park build](pergola-builder-austin-tx) shows a steel pergola built from scratch, and our [pergola builder page](../services/pergolas-austin-tx) covers every style we build.
 
 ## How Is the Pergola Lit?
 

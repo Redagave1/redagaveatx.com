@@ -42,7 +42,7 @@ We kept the structure, reframed it, and capped it with custom-cut steel triangle
 - **What stayed:** the pergola frame and the flagstone under the deck
 - **What changed:** the top, the floor, and the light
 
-The rest of the yard was built around it: a slatted cabana, a boulder fire pit, and steel planters lit from under their rims. See [the Circle C project](../projects/hopeland) and our post on [choosing a pergola builder](pergola-builder-austin-tx).
+The rest of the yard was built around it: a slatted cabana, a boulder fire pit, and steel planters lit from under their rims. See [the Circle C project](../projects/hopeland), [a steel pergola we built new in Cedar Park](pergola-builder-austin-tx), and our [pergola builder page](../services/pergolas-austin-tx).
 
 The plan for that yard shows the same parts on paper: the decks, the deck steps, the fire pit, and concrete pavers cut on the diagonal, each field dimensioned. More of our drawings are on the [design plans page](../designs).
 

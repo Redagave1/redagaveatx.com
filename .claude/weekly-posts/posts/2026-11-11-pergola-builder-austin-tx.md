@@ -16,7 +16,7 @@ related:
   - steel-vs-aluminum-pergola-austin-tx | Steel vs Aluminum Pergola in Austin, TX | Strength, finish, and custom fabrication compared.
   - shade-structure-ideas-austin-tx | Shade Structure Ideas for Austin, TX | Pergolas, pavilions, and shade sails for Texas sun.
 ---
-**Red Agave Landscape is a pergola builder in Austin, TX, and we build two ways: new from scratch in steel, or by rebuilding a pergola that is already in the yard.** In Cedar Park we built a long steel pergola along a privacy fence, with square steel posts, steel beams, and wood rafters over a stone patio. In Circle C we kept a sun-bleached pergola, reframed it, and capped it with custom-cut steel triangles. Both were built by our own crew.
+**Red Agave Landscape is a [pergola builder in Austin, TX](../services/pergolas-austin-tx), and we build two ways: new from scratch in steel, or by rebuilding a pergola that is already in the yard.** In Cedar Park we built a long steel pergola along a privacy fence, with square steel posts, steel beams, and wood rafters over a stone patio. In Circle C we kept a sun-bleached pergola, reframed it, and capped it with custom-cut steel triangles. Both were built by our own crew.
 
 [[fig images/projects/cedar-park-pergola/rusted-steel-pergola-cedar-park-1200.webp | Rusted steel pergola with square posts and wood rafters over a stone patio along a horizontal wood fence in Cedar Park || The Cedar Park pergola: square steel posts, steel beams, and wood rafters over a stone patio.]]
 

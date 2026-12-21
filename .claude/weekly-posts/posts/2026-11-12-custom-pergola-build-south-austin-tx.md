@@ -85,7 +85,7 @@ Building it in steel means the frame that makes the pergola also carries the roo
 
 A roofed structure attached to a house is permitted differently from an open pergola. Our guide to [patio cover permits in Austin](patio-cover-permit-austin-tx) covers the rules.
 
-For two open pergolas, see our post on [choosing a pergola builder](pergola-builder-austin-tx), which shows a steel pergola in [Cedar Park](../locations/cedar-park-tx) and a rebuilt pergola in [Circle C](../locations/circle-c-tx). Our [pergola service](../services/pergolas-austin-tx) lists what we build.
+For two open pergolas, see [a new steel pergola and a rebuilt one](pergola-builder-austin-tx), in [Cedar Park](../locations/cedar-park-tx) and [Circle C](../locations/circle-c-tx). Our [pergola builder page](../services/pergolas-austin-tx) lists every kind we build.
 
 Every Red Agave project starts with a free consultation, and the CAD plan is included.
 

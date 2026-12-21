@@ -57,7 +57,7 @@ Yes. In Circle C the yard had a wood pergola that was sun-bleached and failing. 
 
 The pergola became the dining room. Black pendants hang under the beams and light the table. Past it are a slatted cabana, a boulder fire pit, and steel planters lit from under their rims.
 
-See [the Circle C project](../projects/hopeland), our [pergolas](../services/pergolas-austin-tx) page, and our post on [choosing a pergola builder](pergola-builder-austin-tx).
+See [the Circle C project](../projects/hopeland), our [pergola builder page](../services/pergolas-austin-tx), and [a steel pergola we built new in Cedar Park](pergola-builder-austin-tx).
 
 ## What If You Want Fire and Water, Not a Kitchen?
 

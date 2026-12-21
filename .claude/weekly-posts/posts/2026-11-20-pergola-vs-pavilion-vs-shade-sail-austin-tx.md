@@ -52,7 +52,7 @@ Two things decide how much shade a pergola gives:
 - **Direction:** rafters that run east to west block the high midday sun. Rafters that run north to south block the morning and late-afternoon sun
 - **Spacing:** close spacing blocks more sun in either direction
 
-Low sun late in the day comes in under any roof. In Cedar Park the fence along one side handles it. See our post on [choosing a pergola builder](pergola-builder-austin-tx).
+Low sun late in the day comes in under any roof. In Cedar Park the fence along one side handles it. See [how the Cedar Park pergola was built](pergola-builder-austin-tx).
 
 ## When Is a Pavilion or Patio Cover the Right Choice?
 

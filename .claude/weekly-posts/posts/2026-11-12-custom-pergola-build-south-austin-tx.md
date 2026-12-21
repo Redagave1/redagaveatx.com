@@ -12,7 +12,7 @@ image: images/projects/south-austin-screened-room/screened-room-interior-share.w
 cta_title: Design Your Pergola
 cta_sub: Owner-designed &middot; Built by our own crew &middot; Free consultation and CAD plan
 related:
-  - pergola-builder-austin-tx | Pergola Builder in Austin, TX | A steel pergola built from scratch in Cedar Park and a worn pergola rebuilt in Circle C.
+  - pergola-builder-austin-tx | Steel Pergola in Cedar Park, TX | A steel pergola built from scratch in Cedar Park and a worn pergola rebuilt in Circle C.
   - steel-vs-aluminum-pergola-austin-tx | Steel vs Aluminum Pergola in Austin, TX | Strength, finish, and custom fabrication compared.
   - patio-cover-permit-austin-tx | Do You Need a Permit for a Patio Cover in Austin, TX? | When a roofed structure needs a permit in Austin.
 ---

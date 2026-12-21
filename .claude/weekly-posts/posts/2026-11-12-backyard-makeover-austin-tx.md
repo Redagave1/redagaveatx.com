@@ -13,7 +13,7 @@ cta_title: Plan Your Backyard Makeover
 cta_sub: Owner-designed &middot; Built by our own crew &middot; Free consultation and CAD plan
 related:
   - landscape-design-build-austin-tx | Landscape Design Build in Austin, TX | The first yard in this post, followed from the plan to the finished build.
-  - pergola-builder-austin-tx | Pergola Builder in Austin, TX | Build new in steel, or rebuild the pergola you have.
+  - pergola-builder-austin-tx | Steel Pergola in Cedar Park, TX | Build new in steel, or rebuild the pergola you have.
   - backyard-renovation-guide-austin-tx | Backyard Renovation Guide for Austin | How to plan a renovation from start to finish.
 ---
 **Red Agave Landscape designs and builds backyard makeovers in Austin, TX, and the best ones keep what is worth keeping.** Here are three yards before and after: a bare slope at the Overlook at Lewis Mountain in Southwest Austin that became steel terraces, a failing pergola in Circle C that became a dining room, and a flat lawn in Southeast Austin that became a patio with water and fire. Each one was drawn by the owner and built by our own crew.

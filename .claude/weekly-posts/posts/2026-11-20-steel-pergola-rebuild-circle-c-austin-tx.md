@@ -13,7 +13,7 @@ image: images/projects/hopeland/steel-triangle-pergola-dining-share.webp
 cta_title: Rebuild Your Pergola
 cta_sub: Owner-designed &middot; Built by our own crew &middot; Free consultation and CAD plan
 related:
-  - pergola-builder-austin-tx | Pergola Builder in Austin, TX | Build new in steel, or rebuild the pergola you have.
+  - pergola-builder-austin-tx | Steel Pergola in Cedar Park, TX | Build new in steel, or rebuild the pergola you have.
   - landscape-lighting-installation-austin-tx | Landscape Lighting Installation in Austin, TX | Light under the beams, under planter rims, and along edges.
   - backyard-makeover-austin-tx | Backyard Makeover in Austin, TX | Three yards before and after, and what we kept in each.
 ---

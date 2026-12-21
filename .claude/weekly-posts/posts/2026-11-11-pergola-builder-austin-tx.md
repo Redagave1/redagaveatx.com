@@ -2,11 +2,11 @@
 slug: pergola-builder-austin-tx
 date: 2026-11-11
 format: project
-target: pergola builder austin; pergola builder; custom pergola builder; pergola installation austin tx; pergola installation cedar park
-title: Pergola Builder in Austin, TX: Built in Steel | Red Agave
-description: Red Agave builds custom pergolas across the Austin area. See a steel pergola built from scratch in Cedar Park and a worn pergola rebuilt in Circle C.
-h1: Pergola Builder in Austin, TX: Build New in Steel or Rebuild the One You Have?
-crumb: Pergola Builder in Austin
+target: steel pergola cedar park; pergola installation cedar park; pergolas cedar park; pergola builder cedar park (pergola builder austin now belongs to the service page)
+title: Steel Pergola in Cedar Park, TX: Built From Scratch
+description: Red Agave built a steel pergola from scratch in Cedar Park, TX: square steel posts, steel beams, and wood rafters. Plus a worn pergola rebuilt in Circle C.
+h1: Steel Pergola in Cedar Park, TX: Built From Scratch, and One Rebuilt in Circle C
+crumb: Steel Pergola in Cedar Park
 excerpt: Two real pergola builds: a steel pergola built from scratch along a fence in Cedar Park, and a sun-bleached pergola kept, reframed, and capped in steel in Circle C.
 image: images/projects/cedar-park-pergola/rusted-steel-pergola-cedar-park-share.webp
 cta_title: Design Your Pergola
@@ -109,6 +109,10 @@ Cedar Park and the other cities around Austin have their own rules. Many neighbo
 Every Red Agave project starts with a free consultation, and the CAD plan is included. We build pergolas across the Austin area, including [Cedar Park](../locations/cedar-park-tx) and [Circle C](../locations/circle-c-tx). For materials, see our [Austin pergola guide](pergola-guide-austin-tx). For prices, see our [pergola cost guide](pergola-cost-austin-tx).
 
 ## FAQ: Questions We Hear
+
+### Does Red Agave build pergolas in Cedar Park, TX?
+
+Yes. We built this steel pergola from scratch in Cedar Park, and the city is in our regular service area. Cedar Park has its own permit rules, and we handle the permit and the plans.
 
 ### Does Red Agave build pergolas from scratch?
 Yes. The Cedar Park pergola was built new, start to finish: square steel posts, long steel beams, and wood rafters over a stone patio.

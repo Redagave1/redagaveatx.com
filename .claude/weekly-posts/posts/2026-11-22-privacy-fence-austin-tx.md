@@ -14,7 +14,7 @@ cta_sub: Owner-designed &middot; Built by our own crew &middot; Free consultatio
 related:
   - fence-permit-austin-tx | Do You Need a Permit for a Fence in Austin, TX? | Corner lots, easements, the HOA, and a checklist before you build.
   - fence-cost-austin-tx | How Much Does a Fence Cost in Austin, TX? | What drives the price of a fence, by material and gate.
-  - pergola-builder-austin-tx | Pergola Builder in Austin, TX | A steel pergola built from scratch along a privacy fence in Cedar Park.
+  - pergola-builder-austin-tx | Steel Pergola in Cedar Park, TX | A steel pergola built from scratch along a privacy fence in Cedar Park.
 ---
 **A privacy fence in Austin, TX can stand 6 feet tall on a property line, and the City lists three cases that need a permit: a floodplain, a fence above 7 feet, and a fence above 6 feet along a public street.** Red Agave Landscape builds privacy fences in western red cedar and mild steel, with the boards run level from post to post. This post gives the City of Austin's rules and shows the fences, gates, and screens we have built. Every one was built by our own crew.
 

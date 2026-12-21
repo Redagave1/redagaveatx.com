@@ -15,12 +15,12 @@ ROOT = sys.argv[1]
 HERE = os.path.dirname(os.path.abspath(__file__))
 PAGE = f"{ROOT}/services/pergolas-austin-tx.html"
 URL = "https://www.redagaveatx.com/services/pergolas-austin-tx"
-DATE = "2026-12-16"
-DATE_TXT = "December 16, 2026"
+DATE = "2026-12-21"
+DATE_TXT = "December 21, 2026"
 
 TITLE = "Pergola Builder Austin TX | Custom Steel & Cedar Pergolas"
-DESC = ("Custom pergolas in Austin, TX: welded steel, steel with cedar, cedar, IPE, and louvered aluminum. "
-        "Shade, spans, footings, permits, and build times.")
+DESC = ("Pergola builder in Austin, TX: custom welded steel, cedar, IPE, and louvered aluminum pergolas, "
+        "built by our own crew. Free consultation and CAD plan.")
 
 # outside links used more than once
 EXEMPT = "https://www.austintexas.gov/development-services/work-exempt-building-permits"
@@ -89,7 +89,7 @@ SEC = ""
 
 # 1. answer
 SEC += S("pergola-builder", "Pergola Builder", "Who Builds Custom Pergolas in Austin, TX?", P(
-    B("Red Agave Landscape designs and builds custom pergolas in Austin, TX: welded steel frames, steel frames with cedar rafters, "
+    B("Red Agave Landscape designs, builds, and installs custom pergolas in Austin, TX: welded steel frames, steel frames with cedar rafters, "
       "wood pergolas in Western red cedar or IPE, and aluminum louvered pergolas from Umbra Solace and 4K.") +
     " Each one is drawn for its yard and built by our own crew, with lighting wired in so the space works after dark. "
     "We draw the plans and handle the permit when the City requires one.",
@@ -106,13 +106,20 @@ SEC += S("pergola-builder", "Pergola Builder", "Who Builds Custom Pergolas in Au
     P('See finished yards in our <a href="../featured">Signature Projects</a>, or <a href="../contact">request a free consultation</a>. '
       'Text <a href="sms:5126957566">(512) 695-7566</a>.'))
 
-TOC = [("what-is-a-pergola", "What a pergola is"), ("types", "Types we build"), ("materials", "Materials"), ("spans", "Spans"), ("sizes", "Posts and rafters"),
+# 1b. our work (kept block), moved up 2026-12-21 so built pergolas come before the guide
+proj = open(f"{HERE}/pergolas_projects.html", encoding="utf-8").read()
+SEC += ('<section class="sec pg-sec" id="our-work" style="background:var(--' + ("dark2" if (_n[0] + 1) % 2 else "dark") + ');padding-bottom:40px">\n'
+        '  <div class="s-eye rev">Our Work</div>\n'
+        '  <h2 class="s-title rev">Pergolas and Screened Porches <span class="slim-gold">We&rsquo;ve Built</span></h2>\n' + proj + "</section>\n\n")
+_n[0] += 1
+
+TOC = [("our-work", "Our work"), ("what-is-a-pergola", "What a pergola is"), ("types", "Types we build"), ("materials", "Materials"), ("spans", "Spans"), ("sizes", "Posts and rafters"),
        ("shade", "Shade"), ("rafters", "Rafter direction"), ("size", "Size and height"), ("footings", "Footings"),
        ("attached", "Attached to the house"), ("finish", "Finish and upkeep"), ("roof", "Roof options"), ("louvered", "Louvered roofs"),
        ("room", "Pergola to room"), ("lights", "Lights and fans"), ("vines", "Vines"), ("code", "Austin's code"),
        ("permit", "Permits"), ("process", "How we build"), ("cost", "Cost"), ("rebuild", "Rebuild or new"),
-       ("questions-to-ask", "Questions to ask"), ("our-work", "Our work"), ("areas", "Where we build"), ("faq", "FAQ")]
-SEC += ('<section class="sec pg-sec pg-tocsec" style="background:var(--dark)">\n  <div class="s-eye rev">On This Page</div>\n'
+       ("questions-to-ask", "Questions to ask"), ("areas", "Where we build"), ("faq", "FAQ")]
+SEC += ('<section class="sec pg-sec pg-tocsec" style="background:var(--dark2)">\n  <div class="s-eye rev">On This Page</div>\n'
         '  <nav class="pg-toc rev" aria-label="On this page">' + "".join(f'<a href="#{a}">{t}</a>' for a, t in TOC) + "</nav>\n</section>\n\n")
 _n[0] += 1
 
@@ -477,13 +484,6 @@ SEC += S("questions-to-ask", "Hiring", "What Should You Ask a Pergola Builder?",
         B("A written contract:") + " &ldquo;Insist on a written contract that specifically states what the contractor will do, when the work will start, and when it will be completed.&rdquo;",
         B("The last payment:") + " &ldquo;you should not pay in full until the work is complete and you have inspected it yourself and found it satisfactory.&rdquo;"]) + "\n" +
     P('Our guide to <a href="../blog/outdoor-living-contractor-austin-tx">reading three bids that look the same</a> goes through a bid line by line.'))
-
-# 22. our work (kept block)
-proj = open(f"{HERE}/pergolas_projects.html", encoding="utf-8").read()
-SEC += ('<section class="sec pg-sec" id="our-work" style="background:var(--' + ("dark2" if (_n[0] + 1) % 2 else "dark") + ');padding-bottom:40px">\n'
-        '  <div class="s-eye rev">Our Work</div>\n'
-        '  <h2 class="s-title rev">Pergolas and Screened Porches <span class="slim-gold">We&rsquo;ve Built</span></h2>\n' + proj + "</section>\n\n")
-_n[0] += 1
 
 # 23. areas
 LOC = [("westlake-hills-tx", "Westlake Hills"), ("rollingwood-tx", "Rollingwood"), ("tarrytown-tx", "Tarrytown"), ("barton-creek-tx", "Barton Creek"),

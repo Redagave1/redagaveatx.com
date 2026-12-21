@@ -252,7 +252,7 @@ In four steps.
 - **The quote.** Every quote is itemized and written. You approve it before construction starts.
 - **The build.** Our own crew builds it.
 
-See our [custom pergolas](../services/pergolas-austin-tx) page for every style we build, and our post on [choosing a pergola builder](pergola-builder-austin-tx). We have worked in Austin since 2009, with 4.8 stars across 87 Google reviews.
+See our [pergola builder page](../services/pergolas-austin-tx) for every style we build, and [a steel pergola we built new in Cedar Park](pergola-builder-austin-tx). We have worked in Austin since 2009, with 4.8 stars across 87 Google reviews.
 
 ## What Sources Did We Use?
 

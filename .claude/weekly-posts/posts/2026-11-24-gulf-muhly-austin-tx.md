@@ -143,7 +143,7 @@ It is a Texas native, and no record places it wild in Travis County.
 
 The nearest collections are close. At Bastrop State Park, about 30 miles east of Austin, collectors found it in deep sandy loam in the loblolly pine and post oak forest. In Fayette County it was collected on a hillside of calcareous clay in oak and juniper woodland, and in Lampasas County on gravelly clay loam.
 
-The muhly that is native to Travis County and blooms pink is a different species, seep muhly (Muhlenbergia reverchonii). Carr's checklist calls it common to locally abundant, and the Flora of North America notes that the two grasses resemble each other in many respects. Seep muhly is the featured plant on our [Round Rock page](../locations/round-rock-tx).
+The muhly that is native to Travis County and blooms pink is a different species, seep muhly (Muhlenbergia reverchonii). Carr's checklist calls it common to locally abundant, and the Flora of North America notes that the two grasses resemble each other in many respects. Gulf muhly is the featured plant on our [Round Rock page](../locations/round-rock-tx).
 
 ## How Do You Identify It?
 

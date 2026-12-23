@@ -1,9 +1,10 @@
 """Driveways service page.
 
-PHOTO NOTE (2026-11-20): the repo has no photo of a driveway Red Agave built. The photos on this page show our
-poured concrete, our pavers, and our steel-edged beds beside existing driveways, and each caption says exactly
-that. No caption or alt text calls any of them a driveway we built. When Jensen sends a photo of a finished
-driveway, put it in images/projects/svc-driveways-austin-tx/ and make it the first figure and the hero.
+PHOTO NOTE (2026-12-23): Jensen sent construction photos of a driveway Red Agave built (the East Austin ribbon
+driveway, crops in images/projects/east-austin-ribbon-driveway/, house number and license plate already left out).
+The first figure uses them. The older figures show our concrete, pavers, and steel-edged beds beside existing
+driveways, and their captions say exactly that.
+FACTS from Jensen 2026-12-23: driveways are poured 4 to 6 inches deep, reinforced with No. 4 or No. 5 rebar.
 """
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -14,6 +15,7 @@ ROOT = sys.argv[1]
 SLUG = "driveways-austin-tx"
 P = "images/projects/"
 D = P + "svc-driveways-austin-tx/"
+E = P + "east-austin-ribbon-driveway/"
 
 FAQS = [
     ("Who builds driveways in Austin, TX?",
@@ -21,13 +23,15 @@ FAQS = [
     ("What kinds of driveways do you build?",
      "Three: poured concrete driveways, paver driveways, and concrete driveways with stone bands."),
     ("What concrete do you pour for a driveway?",
-     "A 4,000 PSI mix with fiber mesh and rebar, over a compacted crushed limestone base. Many contractors pour the 3,000 PSI minimum."),
+     "A 4,000 PSI mix with fiber mesh and No. 4 or No. 5 rebar, over a compacted crushed limestone base. Many contractors pour the 3,000 PSI minimum."),
+    ("How thick is a concrete driveway?",
+     "We pour driveways 4 to 6 inches deep and reinforce them with No. 4 or No. 5 rebar, on a compacted crushed limestone base."),
     ("How long before I can drive on a new concrete driveway?",
      "7 to 10 days. You can walk on new concrete after 24 to 48 hours. Concrete reaches about 70 percent of its strength at 7 days and its full design strength at 28 days."),
     ("Do pavers hold up under cars?",
      "Yes. Interlocking pavers distribute the load across the units, and charcoal concrete pavers laid in herringbone handle vehicle weight. A paver driveway needs a thicker base than a patio."),
     ("How do you keep a driveway from cracking on Austin clay?",
-     "With the base, the steel, and the joints. We compact the subgrade, build a compacted crushed limestone base, reinforce the slab with fiber mesh and rebar, and cut control joints that give the concrete a planned place to crack."),
+     "With the base, the steel, and the joints. We compact the subgrade, build a compacted crushed limestone base, reinforce the slab with No. 4 or No. 5 rebar and fiber mesh, and cut control joints that give the concrete a planned place to crack."),
     ("How do you stop water from running down a driveway into the garage?",
      "With grade and a channel drain. A grated channel is set across the driveway at the low point. It catches the sheet of water at the surface and carries it to an outlet pipe."),
     ("Does a driveway count as impervious cover in Austin?",
@@ -47,6 +51,9 @@ S += sec("The Work", "What Driveways Do We Build?", f"""    <p>Three kinds, and 
       <tr><td>Concrete with stone bands</td><td>A concrete field divided by bands of stone</td><td>Two materials in one surface</td></tr>
       </tbody></table>
     <p>We form, pour, and finish our own concrete, and we set our own pavers. A driveway is drawn on the same plan as the front walk, the beds beside it, and the lighting, so each one meets the next at the right height.</p>
+    {fig([(E + "driveway-forms-crushed-limestone-base-1200.webp", 1200, 1066, "Lumber forms staked on a compacted crushed limestone base for two driveway strips, seen from the street where the strips bend, with a wood fence on the right, in East Austin"), (E + "driveway-broom-finish-two-strips-1200.webp", 1200, 1030, "Two concrete driveway strips with a fresh broom finish, still in their lumber forms, bending toward the street, with a plate compactor beside them, in East Austin")],
+         "A driveway we built in East Austin: lumber forms on a compacted crushed limestone base, and the same two strips with their broom finish.", wide=True)}
+    <p>The build is shown step by step in our <a href="../blog/driveway-contractor-austin-tx">concrete ribbon driveway post</a>.</p>
     {fig([(D + "concrete-pads-gravel-steel-planters-front-yard-1200.webp", 1200, 630, "Front walk of poured concrete pads beside a concrete driveway, with dark gravel joints edged in steel, white gravel, and three square steel planters, in front of a modern house")],
          "Our concrete beside a driveway: a front walk of poured pads with steel-edged gravel joints and steel planters.")}
     <p>Driveways are part of our <a href="hardscaping-austin-tx">hardscaping</a> and our <a href="masonry-concrete-austin-tx">masonry and concrete</a> work.</p>""")
@@ -57,7 +64,8 @@ S += sec("Structure", "How Is a Driveway Built to Carry Vehicles?", f"""    <p>F
       <tr><td>Subgrade</td><td>Graded and compacted before anything is poured</td></tr>
       <tr><td>Base</td><td>Compacted crushed limestone. Crushed stone is the base for heavy-load areas.</td></tr>
       <tr><td>Concrete</td><td>A 4,000 PSI mix, not the 3,000 PSI minimum many contractors pour</td></tr>
-      <tr><td>Reinforcement</td><td>Fiber mesh and rebar</td></tr>
+      <tr><td>Thickness</td><td>4 to 6 inches deep</td></tr>
+      <tr><td>Reinforcement</td><td>No. 4 or No. 5 rebar, with fiber mesh</td></tr>
       <tr><td>Joints</td><td>Jointed for expansion, with control joints that give the slab a planned place to crack</td></tr>
       <tr><td>Grade</td><td>Sloped so water leaves the surface</td></tr>
       </tbody></table>
@@ -126,7 +134,7 @@ S += sec("Lot Limits", "Does a Driveway Count as Impervious Cover?", f"""    <p>
 S += sec("How We Build", "How Is a Concrete Driveway Poured?", f"""    {step(1, "Consultation and Plan", "Free and on site. We walk the property with you, and the owner draws the driveway on a CAD plan, which is included. See our <a href=\"landscape-design-austin-tx\">landscape design</a> page.")}
     {step(2, "Grade and Compact", "We set the layout, grade for drainage, and compact the subgrade. This is the work that decides whether a slab stays flat.")}
     {step(3, "Base and Forms", "Crushed limestone is compacted, and then the forms and the reinforcement go in.")}
-    {step(4, "Pour and Finish", "4,000 PSI concrete with fiber mesh and rebar, finished to the look you chose.")}
+    {step(4, "Pour and Finish", "4,000 PSI concrete, 4 to 6 inches deep, with No. 4 or No. 5 rebar and fiber mesh, finished to the look you chose.")}
     {step(5, "Cure", "Walk on it after 24 to 48 hours. Keep vehicles off for 7 to 10 days.")}""", alt=True)
 
 S += sec("Our Work", "Where Can You See Our Concrete and Pavers?", f"""    <p>On the patios and walks we have built across the Austin area. The same crew and the same mix build our driveways.</p>
@@ -142,7 +150,7 @@ S += sec("Our Work", "Where Can You See Our Concrete and Pavers?", f"""    <p>On
 
 ANSWER = ("<strong>Red Agave Landscape</strong> builds driveways in Austin, TX in poured concrete, in pavers, and in concrete with stone bands. "
           "Each one is reinforced for vehicles, jointed for expansion, and graded to drain. "
-          "Our concrete is a 4,000 PSI mix with fiber mesh and rebar, poured over a compacted crushed limestone base, and our own crew forms, pours, and finishes it. "
+          "Our concrete is a 4,000 PSI mix poured 4 to 6 inches deep, reinforced with No. 4 or No. 5 rebar and fiber mesh, over a compacted crushed limestone base, and our own crew forms, pours, and finishes it. "
           "We have built in Austin since 2009. "
           "Each project starts with a free consultation, and the CAD plan is included. Text 512-695-7566.")
 check(S, ANSWER, *[q + " " + a for q, a in FAQS])
@@ -150,7 +158,7 @@ check(S, ANSWER, *[q + " " + a for q, a in FAQS])
 build(ROOT, dict(
     slug=SLUG, crumb="Driveways", h1="Driveways",
     title="Driveways Austin TX | Concrete & Paver Driveways",
-    desc="Red Agave builds concrete and paver driveways in Austin, TX: a 4,000 PSI mix with rebar on compacted limestone, jointed and graded to drain.",
+    desc="Red Agave builds concrete and paver driveways in Austin, TX: poured 4 to 6 inches deep with No. 4 or No. 5 rebar on compacted limestone.",
     og_img="https://www.redagaveatx.com/images/projects/svc-driveways-austin-tx/concrete-pads-gravel-steel-planters-front-yard-1200.webp",
     bg_l="../images/projects/svc-driveways-austin-tx/concrete-pads-gravel-steel-planters-front-yard-1200.webp",
     bg_s="../images/projects/svc-driveways-austin-tx/concrete-pads-gravel-steel-planters-front-yard-800.webp",
@@ -158,10 +166,10 @@ build(ROOT, dict(
     answer=ANSWER,
     sections=S, faqs=FAQS, cta="Plan Your Driveway",
     service_name="Concrete and Paver Driveways", service_type="Driveway construction",
-    service_desc="Driveways built in Austin, TX in poured concrete, pavers, and concrete with stone bands: a 4,000 PSI mix with fiber mesh and rebar over a compacted crushed limestone base, reinforced for vehicles, jointed for expansion, and graded to drain. Built by Red Agave's own crew, with a free consultation and the CAD plan included."))
+    service_desc="Driveways built in Austin, TX in poured concrete, pavers, and concrete with stone bands: a 4,000 PSI mix poured 4 to 6 inches deep with No. 4 or No. 5 rebar and fiber mesh over a compacted crushed limestone base, reinforced for vehicles, jointed for expansion, and graded to drain. Built by Red Agave's own crew, with a free consultation and the CAD plan included."))
 
 card = ('  <a href="services/' + SLUG + '" class="svc-card rev"><img src="images/projects/svc-driveways-austin-tx/concrete-pads-gravel-steel-planters-front-yard-800.webp" '
         'sizes="(max-width:768px) 80vw, 33vw" alt="Poured concrete pads with steel-edged gravel joints beside a driveway" loading="lazy"><div class="svc-ov"></div>'
         '<div class="svc-info"><div class="svc-n">{N}</div><div class="svc-name">Driveways</div><div class="svc-desc">Poured concrete, pavers &amp; stone bands</div></div></a>\n')
 if "--register" in sys.argv:
-    register(ROOT, SLUG, card, "- Driveways (poured concrete, pavers, and concrete with stone bands; 4,000 PSI concrete with fiber mesh and rebar on compacted crushed limestone, jointed for expansion and graded to drain): redagaveatx.com/services/" + SLUG, "2026-11-20")
+    register(ROOT, SLUG, card, "- Driveways (poured concrete, pavers, and concrete with stone bands; 4,000 PSI concrete poured 4 to 6 inches deep with No. 4 or No. 5 rebar and fiber mesh on compacted crushed limestone, jointed for expansion and graded to drain): redagaveatx.com/services/" + SLUG, "2026-12-23")

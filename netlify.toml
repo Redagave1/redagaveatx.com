@@ -1707,6 +1707,12 @@
   force = true
 
 [[redirects]]
+  from = "/services/driveways-austin-tx.html"
+  to = "/services/driveways-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/services/steel-retaining-walls-austin-tx.html"
   to = "/services/steel-retaining-walls-austin-tx"
   status = 301

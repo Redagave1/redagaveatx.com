@@ -76,7 +76,7 @@ The 811 request itself is the law. Texas811's [homeowner page](https://texas811.
 
 One more check while the heads are flagged: AgriLife says sprinkler heads belong 1/2 to 3/4 inch above the final grade when a yard is sodded, and it says to use qualified and licensed irrigation designers and installers for work on the system.
 
-## How Do You Level and Grade the Ground?
+## How Do You Level and Grade the Ground for Sod?
 
 **Humps come out with the sod cutter. A really uneven yard gets dug out with a machine.** We use a mini skid steer for that, a stand-on machine in the class of the [Ditch Witch SK1000](https://www.ditchwitch.com/stand-on-skid-steers/mini-skid-steers/sk1000/), which Ditch Witch rates at 1,015 pounds of operating capacity. It digs out the yard so the whole lawn starts from one even grade.
 
@@ -97,7 +97,7 @@ Where water already stands in a yard, the fix comes before the sod. Our [drainag
 
 **The final surface.** We level with a large landscape rake. It is tough to get a lawn level with a small one. AgriLife's finish is a firm, rolled surface, lightly raked, and "free of footprints, stones, depressions and mounds." For a yard where the rake hits rock, see our guide to [caliche soil](caliche-soil-preparation-austin-tx).
 
-## What Goes Under Sod: Topsoil or Compost?
+## How Do You Prepare the Soil Under Sod: Topsoil or Compost?
 
 **Compost, or a sand and compost mix. Not topsoil.** This is where our method parts from the usual advice.
 

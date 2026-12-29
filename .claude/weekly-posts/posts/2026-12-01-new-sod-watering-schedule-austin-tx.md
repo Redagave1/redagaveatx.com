@@ -2,7 +2,7 @@
 slug: new-sod-watering-schedule-austin-tx
 date: 2026-12-01
 format: decision
-target: new sod watering schedule; how often to water new sod; how long to water new sod; watering new sod in summer texas; new sod watering austin tx; austin water new sod variance; new sod care austin; when to mow new sod; compost under sod
+target: new sod watering schedule; how often to water new sod; how long to water new sod; watering new sod in summer texas; new sod watering austin tx; austin water new sod variance; new sod care austin; when to mow new sod; compost under sod; overwatering new sod; best time of day to water new sod
 title: New Sod Watering Schedule for Austin, TX | Red Agave
 description: How to water new sod in Austin, TX: a week-by-week schedule, short runs twice a day in summer heat, and what the City watering rules allow.
 h1: New Sod Watering Schedule for Austin, TX: Week by Week, With the City Rules
@@ -143,6 +143,12 @@ Check the sod, not the clock.
 | A patch is turning brown | Too little water there. The leaves have died, not the grass. Caught early and given more water, it puts out new green leaves in seven to ten days | The Grass Outlet |
 | The soil stays soaked week after week | Too much water. The roots stay shallow and run short of oxygen | James McAfee |
 
+## Can You Overwater New Sod?
+
+Yes, and it is the more common mistake. McAfee, the Texas A&M turfgrass specialist, writes that he sees more people over water new sod than give it too little. Sod kept soaked for a month does not send roots down into the native soil. The roots stay shallow and run short of oxygen.
+
+The sign of overwatering is soil that stays soaked week after week. New sod needs to stay moist, not soaked, which is why our summer runs are sometimes only 2 to 5 minutes long. Watering at night adds a second risk. The Grass Outlet's guide warns that it "can create conditions favorable for fungus issues."
+
 ## When Do You Cut Back the Water?
 
 When the sod has rooted. Give a corner a gentle tug. The Grass Outlet's guide says that at this stage it "should be difficult to pull the sod up," and that if it lifts easily, or shows no "small, white roots," you go back to watering every day.
@@ -194,6 +200,15 @@ We read each of these on December 1, 2026. City rules and stages change, so chec
 
 ### How often should I water new sod in Austin?
 In summer heat, Red Agave Landscape waters brand new sod 2 times a day in short runs, sometimes only 2 to 5 minutes each. In spring and fall, once a day or every other day covers the first two weeks. By the end of the first month the lawn is on a weekly or twice a week schedule.
+
+### Can you overwater new sod?
+Yes. James McAfee, a Texas A&M turfgrass specialist, writes that he sees more people over water new sod than give it too little. Sod kept soaked for a month does not root down into the soil. Keep new sod moist, not soaked.
+
+### How long should I water new sod each time?
+A few minutes. In summer heat our runs for brand new sod are short, sometimes only 2 to 5 minutes each, twice a day. On a steep slope we run 2 to 3 minutes, three times a day. Once the sod has rooted, the runs get fewer and longer. One grower's guide calls for about 30 to 45 minutes at least every other day from day 10.
+
+### What is the best time of day to water new sod?
+Morning. Texas A&M AgriLife's checklist puts the ideal time between about 3 a.m. and 9 a.m. When summer sod needs a second run, set it close to 7 p.m. and not in the middle of the night, because watering at night can lead to fungus.
 
 ### Can I water new sod every day under Austin's watering rules?
 With a hand-held hose, yes. The City allows watering with a hand-held hose at any time on any day. An automatic sprinkler system is limited to one day a week unless Austin Water approves a variance. The New Xeriscape Landscape variance permits daily irrigation for the first 10 days after installation, before 10 a.m. and after 7 p.m., and twice a week from day 11 through day 40.

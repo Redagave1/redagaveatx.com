@@ -22,7 +22,7 @@ FAQS = [
     ("Do you build walkways and steps?",
      "Yes. We build walkways in concrete, flagstone, and pavers, and as stepping pads set in gravel or turf. We pour concrete steps, set stone treads, and weld steel risers."),
     ("Which patio surface stays coolest in the Austin sun?",
-     "Travertine. It stays cooler than concrete in direct sun, which is why it is used around pools."),
+     "The light ones. Light colors reflect more sunlight than dark ones, so buff limestone and light brushed concrete stay cooler, and charcoal stone gets the hottest. A pergola or a roof over the patio does the rest."),
     ("Do you design the hardscape too?",
      "Yes. The owner draws every plan, and our own crew builds it. The consultation is free, and the CAD plan is included."),
     ("What does hardscaping cost in Austin?",
@@ -33,7 +33,7 @@ S = ""
 S += sec("What We Build", "What Hardscaping Do We Build?", f"""    <p>Everything in a yard that is built and not grown. One crew builds all of it, so the patio, the walls, and the steps meet where the plan says they meet.</p>
     <table class="cost-table">
       <thead><tr><th>Element</th><th>Built In</th><th>More</th></tr></thead><tbody>
-      <tr><td>Patios</td><td>Poured concrete, marbled concrete, pavers, travertine, flagstone</td><td><a href="patios-austin-tx">Patios</a></td></tr>
+      <tr><td>Patios</td><td>Poured and marbled concrete, tile, porcelain and concrete pavers, brick, limestone, slate, black cantera, flagstone</td><td><a href="patios-austin-tx">Patios</a></td></tr>
       <tr><td>Walkways and paths</td><td>Concrete, flagstone, pavers, stepping pads in gravel or turf</td><td><a href="masonry-concrete-austin-tx">Masonry and concrete</a></td></tr>
       <tr><td>Steps</td><td>Poured concrete, stone treads, steel risers</td><td><a href="masonry-concrete-austin-tx">Masonry and concrete</a></td></tr>
       <tr><td>Driveways</td><td>Poured concrete, pavers, concrete with stone bands</td><td><a href="masonry-concrete-austin-tx">Masonry and concrete</a></td></tr>
@@ -43,7 +43,7 @@ S += sec("What We Build", "What Hardscaping Do We Build?", f"""    <p>Everything
       <tr><td>Fire and water</td><td>Steel, boulders, concrete</td><td><a href="fire-pits-austin-tx">Fire pits</a></td></tr>
       </tbody></table>
     <p>Fire, water, and planters are hardscape too. Red Agave is the only company in Austin that builds floating welded steel fire pits, and the only one that builds custom LED planters with custom light channels. We carve fire pits into boulders, and we build water features fed from a boulder. See our <a href="fire-pits-austin-tx">fire pits</a>, <a href="water-features-austin-tx">water features</a>, and <a href="custom-planters-austin-tx">custom steel planters</a>.</p>
-    <p>New to the word? Our post on <a href="../blog/hardscaping-austin-tx">what hardscaping is</a> shows each material on a real build.</p>
+    <p>New to the word? Our post on <a href="../blog/hardscaping-austin-tx">what hardscaping is</a> shows each material on a real build. Our post on <a href="../blog/paver-patio-installation-austin-tx">paver patio installation</a> shows pavers laid in a grid and large pavers poured in place.</p>
     {fig([(P + "se-austin-fire-water/24-water-feature-fire-pits-overview-1200.webp", 1200, 900, "Concrete patio pads beside a round water feature with a curved steel fire pit, a second fire pit between boulders, and lit steel edging at dusk in Southeast Austin")],
          "Southeast Austin: concrete pads, a round water feature, two fire pits, and lit steel edging, all hardscape.")}""")
 
@@ -55,28 +55,34 @@ S += sec("Materials", "Which Hardscape Materials Do We Build With?", f"""    <p>
     <h3 {H3}>Concrete</h3>
     <p>We form, pour, and finish our own concrete, in a 4,000 PSI mix with fiber mesh and rebar. Finishes are brushed, exposed aggregate, smooth trowel, and <a href="marbled-concrete-patios-austin-tx">marbled concrete</a>. We often pour a patio as separate pads, with gravel, river rock, or turf in the joints. Pads let rain soak in between them, and they read as lighter than one large slab.</p>
 
-    <h3 {H3}>Stone and Pavers</h3>
-    <p>Travertine stays cooler than concrete in direct sun. Flagstone gives an irregular, natural floor, in Oklahoma flagstone, Pennsylvania bluestone, or Texas limestone. Manufactured pavers come in consistent sizes for clean patterns, and a single paver can be lifted and replaced. Limestone block builds walls, and boulders sit where one level turns into the next. Our guide to <a href="../blog/travertine-vs-flagstone-vs-pavers-austin-tx">travertine, flagstone, and pavers</a> compares them.</p>
+    <h3 {H3}>Stone, Brick, and Pavers</h3>
+    <p>Limestone runs from buff to charcoal Lueders. Slate and black cantera give a dark floor. Flagstone gives an irregular, natural floor, in Oklahoma flagstone, Pennsylvania bluestone, or Texas limestone. Brick runs from traditional to adobe. Manufactured pavers come in consistent sizes for clean patterns, and a single paver can be lifted and replaced. Thick porcelain pavers from Belgard are wet set on a poured slab, and tile set on a slab is our high-end patio finish. Travertine we use mostly for pool coping. Limestone block builds walls, and boulders sit where one level turns into the next. Our guide to <a href="../blog/travertine-vs-flagstone-vs-pavers-austin-tx">travertine, flagstone, and pavers</a> compares them.</p>
 
     <h3 {H3}>Wood</h3>
     <p>Wood is the right hardscape where the surface has to meet the house. A deck can be set at the exact height of a door, with no step. In East Austin we built a teak deck that runs flush from a screened porch to an outdoor kitchen. In Bee Cave, a wood deck with steel cable railing sits low on a Hill Country slope. See our <a href="custom-decks-austin-tx">custom decks</a>.</p>
 
     <h3 {H3}>Gravel</h3>
-    <p>A gravel court is a floor that drains. Gravel needs an edge to stay where it is put, so our gravel courts are edged in steel. See our <a href="../blog/gravel-landscaping-ideas-austin-tx">gravel landscaping ideas</a>.</p>
+    <p>A gravel court is a floor that drains. Gravel needs an edge to stay where it is put, so our gravel courts are edged in steel. For a court you sit on, we use crushed angular rock, which locks together and packs firm. Rounded gravel such as pea gravel rolls underfoot. See our <a href="../blog/gravel-landscaping-ideas-austin-tx">gravel landscaping ideas</a>.</p>
 
     {fig([(P + "blazyk/IMG_3173-800.webp", 800, 1067, "Low steel retaining walls with dark gravel, boulders, and a raised steel planter at the Overlook at Lewis Mountain, Southwest Austin"),
           (P + "hopeland/IMG_9622-800.webp", 800, 1067, "Concrete pavers cut on the diagonal with river rock joints beside a long steel planter lit under its rim in Circle C, Austin"),
           (P + "bee-cave-deck/deck-stairs.webp", 768, 1024, "Wood deck with steel cable railing and a stair to an upper level, set on gravel under live oaks in Bee Cave")],
          "Steel walls at the Overlook at Lewis Mountain in Southwest Austin, diagonal concrete pavers with river rock joints in Circle C, and a wood deck in Bee Cave.")}""", alt=True)
 
-S += sec("Patio Surfaces", "How Do the Patio Surfaces Compare?", f"""    <p>Each one suits a different house and a different use. We build all five, and we often mix them.</p>
+S += sec("Patio Surfaces", "How Do the Patio Surfaces Compare?", f"""    <p>Each one suits a different house and a different use. We build all of them, and we often mix them.</p>
     <table class="cost-table">
       <thead><tr><th>Surface</th><th>What It Is</th><th>Best For</th></tr></thead><tbody>
       <tr><td>Poured concrete</td><td>Formed and poured on site. Brushed, exposed aggregate, or smooth trowel finish</td><td>Modern houses, large patios, pads with gravel or turf joints</td></tr>
       <tr><td>Marbled concrete</td><td>Concrete finished with a marbled surface</td><td>A patio that is the feature of the yard</td></tr>
+      <tr><td>Tile over concrete</td><td>Tile set on a poured concrete slab</td><td>Our high-end patio finish</td></tr>
       <tr><td>Pavers</td><td>Manufactured units in consistent sizes, laid in a pattern</td><td>Clean geometry, driveways, surfaces you want to be able to repair</td></tr>
-      <tr><td>Travertine</td><td>Natural stone pavers, tumbled or honed</td><td>Pool decks and patios in full sun</td></tr>
+      <tr><td>Porcelain pavers</td><td>Thick porcelain pavers from Belgard, wet set on a poured slab</td><td>The look of stone, wood, or concrete in a surface Belgard rates stain resistant</td></tr>
+      <tr><td>Brick</td><td>Brick in styles from traditional to adobe</td><td>A classic floor or a Southwest one</td></tr>
+      <tr><td>Limestone</td><td>Texas stone, from buff to charcoal Lueders</td><td>Light patios that stay cooler, dark ones for contrast</td></tr>
+      <tr><td>Slate and black cantera</td><td>Dark natural stone</td><td>A dark, rich floor</td></tr>
       <tr><td>Flagstone</td><td>Irregular natural stone, set in decomposed granite, in mortar, or on a slab</td><td>A natural, rustic floor</td></tr>
+      <tr><td>Travertine</td><td>Natural stone, tumbled or honed</td><td>Pool coping</td></tr>
+      <tr><td>Crushed angular rock</td><td>Crushed rock that locks together and packs firm</td><td>Fire pit and seating courts</td></tr>
       </tbody></table>
     <p>Mixing defines zones in a large patio: a concrete field with stone bands, a paver border around flagstone, or a steel edge where one material meets the next. See our <a href="patios-austin-tx">patios</a> page and our <a href="../blog/patio-design-ideas-austin-tx">patio design ideas</a>.</p>""")
 
@@ -160,3 +166,16 @@ build(ROOT, dict(
     sections=S, faqs=FAQS, cta="Plan Your Hardscape",
     service_name="Hardscape Design and Construction", service_type="Hardscaping",
     service_desc="Hardscaping designed and built in Austin, TX in steel, concrete, stone, wood, and gravel: patios, walkways, steps, driveways, retaining walls, decks, steel edging, fire pits, and water features. Built by Red Agave's own crew, with a free consultation and the CAD plan included."))
+
+# Austin Backyard Guide companion note. svc_lib strips the template's note, so this page puts its own back.
+import re
+PAGE = f"{ROOT}/services/{SLUG}.html"
+NOTE = ('<div class="abg-note" style="max-width:900px;margin:0 auto;padding:0 24px 48px;font-size:13px;line-height:1.7;color:rgba(240,234,214,0.45)">'
+        'Also covered on Austin Backyard Guide: <a href="https://austinbackyardguide.com/hardscape-and-lighting-contractor/" rel="noopener" '
+        'style="color:var(--gold);text-decoration:none">Luxury Hardscape and Outdoor Lighting Contractor in Austin</a>.</div>')
+s = open(PAGE, encoding="utf-8").read()
+if "abg-note" not in s:
+    s2 = re.sub(r"</main>\s*<footer>", lambda m: "</main>\n\n" + NOTE + "\n<footer>", s, count=1)
+    assert s2 != s
+    open(PAGE, "w", encoding="utf-8").write(s2)
+print("guide note:", open(PAGE, encoding="utf-8").read().count('class="abg-note"'))

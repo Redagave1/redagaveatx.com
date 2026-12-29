@@ -10,7 +10,7 @@ V = P + "svc-paver-patios-austin-tx/"
 
 FAQS = [
     ("Who builds paver patios in Austin, TX?",
-     "Red Agave Landscape designs and builds paver patios in Austin in manufactured concrete pavers, large-format pavers, limestone and travertine pavers, and concrete pavers poured in place. Every patio sits on 6 to 8 inches of compacted crushed limestone with steel edging at the perimeter, and our own crew builds it."),
+     "Red Agave Landscape designs and builds paver patios in Austin in manufactured concrete pavers, large-format pavers, porcelain pavers, limestone pavers, and concrete pavers poured in place. Every patio sits on 6 to 8 inches of compacted crushed limestone with steel edging at the perimeter, and our own crew builds it."),
     ("What goes under a paver patio?",
      "A compacted base. We excavate, compact the subgrade, lay geotextile fabric over the clay, and build 6 to 8 inches of compacted crushed limestone. The pavers are set on a 1-inch bed of coarse sand or screenings."),
     ("Do pavers crack on Austin clay?",
@@ -22,7 +22,7 @@ FAQS = [
     ("Can you put turf between pavers?",
      "Yes. In Cedar Creek we poured large concrete pavers around a pool and ran a strip of artificial turf through every joint."),
     ("Which pavers stay coolest in the Austin sun?",
-     "Travertine. It stays cooler than concrete in direct sun. Light colors reflect more sunlight than dark ones, and charcoal pavers get the hottest."),
+     "The light ones. Light colors reflect more sunlight than dark ones, so buff limestone and light gray pavers stay cooler, and charcoal pavers get the hottest."),
     ("Are pavers better than poured concrete?",
      "Each suits a different job. Pavers flex with the ground, and a single paver can be lifted and replaced. Poured concrete gives one clean, seamless surface. We build both."),
     ("Do I need a permit for a paver patio in Austin?",
@@ -32,17 +32,18 @@ FAQS = [
 ]
 
 S = ""
-S += sec("The Work", "What Paver Patios Do We Build?", f"""    <p>A paver patio is a floor made of separate pieces. The pieces sit on a compacted base, and the joints between them let the floor move with the ground. We build with four kinds of paver.</p>
+S += sec("The Work", "What Paver Patios Do We Build?", f"""    <p>A paver patio is a floor made of separate pieces. The pieces sit on a compacted base, and the joints between them let the floor move with the ground. We build with five kinds of paver.</p>
     <table class="cost-table">
       <thead><tr><th>Paver</th><th>What It Is</th><th>Where</th></tr></thead><tbody>
       <tr><td>Manufactured concrete pavers</td><td>Made in consistent sizes and laid in a pattern</td><td>Patios, walks, and drives</td></tr>
       <tr><td>Large-format pavers</td><td>Pavers 24 by 24 inches and 24 by 48 inches, from Belgard and other makers</td><td>Modern patios with few joints</td></tr>
-      <tr><td>Stone pavers</td><td>Limestone and travertine cut to size</td><td>Built in South Austin</td></tr>
+      <tr><td>Porcelain pavers</td><td>Thick porcelain pavers from Belgard, wet set on a poured concrete slab</td><td>Patios and walks with the look of stone, wood, or concrete</td></tr>
+      <tr><td>Stone pavers</td><td>Limestone cut to size, from buff to charcoal Lueders</td><td>Built in South Austin</td></tr>
       <tr><td>Poured concrete pavers</td><td>Each paver formed and poured in place as its own pad</td><td>Built in Cedar Creek and Circle C</td></tr>
       </tbody></table>
     {fig([(V + "grid-paver-patio-dark-bands-1200.webp", 1200, 900, "Raised patio of pale square pavers divided into a grid by bands of dark pavers, edged in steel, with stepped steel beds of black gravel at its corner, behind a limestone house")],
          "A grid patio: pale square pavers divided by bands of dark pavers, raised on a steel edge.")}
-    <p>A paver patio is one of five patio surfaces we build. Our <a href="patios-austin-tx">patios</a> page covers poured concrete, travertine, and flagstone, and our <a href="hardscaping-austin-tx">hardscaping</a> page shows how the patio meets the walls and the steps.</p>""")
+    <p>A paver patio is one of several patio surfaces we build. Our <a href="patios-austin-tx">patios</a> page covers poured and marbled concrete, tile, brick, and natural stone, and our <a href="hardscaping-austin-tx">hardscaping</a> page shows how the patio meets the walls and the steps.</p>""")
 
 S += sec("Austin Clay", "Why Pavers on Austin Clay?", f"""    <p>Because the ground here moves. Austin clay swells when it is wet and shrinks when it is dry, and whatever is built on it has to answer that.</p>
     <ul>
@@ -100,7 +101,7 @@ S += sec("The Edge", "What Holds the Edge of a Paver Patio?", f"""    <p>Steel. 
 
 S += sec("Heat", "Which Pavers Stay Cool in the Austin Sun?", f"""    <p>The light ones. Color and material decide how hot a patio gets underfoot.</p>
     <ul>
-      <li><strong>Travertine:</strong> stays cooler than concrete in direct sun, which is why it is used around pools.</li>
+      <li><strong>Travertine:</strong> a light stone that we use mostly for pool coping.</li>
       <li><strong>Light pavers:</strong> limestone, cream, and light gray reflect more sunlight and stay cooler.</li>
       <li><strong>Charcoal pavers:</strong> the hottest in full sun. They suit a shaded patio, a walk, or a drive.</li>
     </ul>
@@ -139,7 +140,7 @@ S += sec("Our Work", "Where Have We Built Paver Patios?", f"""    <ul>
     <p>For what drives the price, see our <a href="../blog/patio-cost-austin-tx">patio cost guide</a>. For layouts, see our <a href="../blog/patio-design-ideas-austin-tx">patio design ideas</a>. More of our built work is on the <a href="../featured">Signature Projects</a> page.</p>""", alt=True)
 
 ANSWER = ("<strong>Red Agave Landscape</strong> designs and builds paver patios in Austin, TX in manufactured concrete pavers, large-format pavers, "
-          "limestone and travertine pavers, and concrete pavers poured in place. "
+          "porcelain pavers, limestone pavers, and concrete pavers poured in place. "
           "Every patio sits on 6 to 8 inches of compacted crushed limestone, graded so water moves away from the house, with steel edging at the perimeter. "
           "The joints are polymeric sand, gravel, river rock, or artificial turf. "
           "We have built in Austin since 2009, and every patio is built by our own crew. "
@@ -157,7 +158,7 @@ build(ROOT, dict(
     answer=ANSWER,
     sections=S, faqs=FAQS, cta="Plan Your Paver Patio",
     service_name="Paver Patio Design and Installation", service_type="Paver patio installation",
-    service_desc="Paver patios designed and built in Austin, TX in manufactured concrete pavers, large-format pavers, limestone and travertine pavers, and concrete pavers poured in place, on 6 to 8 inches of compacted crushed limestone with steel edging and joints of polymeric sand, gravel, river rock, or artificial turf. Built by Red Agave's own crew, with a free consultation and the CAD plan included."))
+    service_desc="Paver patios designed and built in Austin, TX in manufactured concrete pavers, large-format pavers, porcelain pavers, limestone pavers, and concrete pavers poured in place, on 6 to 8 inches of compacted crushed limestone with steel edging and joints of polymeric sand, gravel, river rock, or artificial turf. Built by Red Agave's own crew, with a free consultation and the CAD plan included."))
 
 card = ('  <a href="services/' + SLUG + '" class="svc-card rev"><img src="images/projects/svc-paver-patios-austin-tx/grid-paver-patio-dark-bands-800.webp" '
         'sizes="(max-width:768px) 80vw, 33vw" alt="Grid patio of pale square pavers with dark paver bands, raised on a steel edge" loading="lazy"><div class="svc-ov"></div>'

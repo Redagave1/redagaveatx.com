@@ -15,6 +15,7 @@ related:
   - landscape-design-services-austin-tx | Landscape Design Services in Austin, TX | A real plan next to the finished yard built from it.
   - landscape-designer-austin-tx | Landscape Designer in Austin, TX | Who draws the plan, and how you see it on your own house.
   - small-backyard-landscaping-austin-tx | Small Backyard Landscaping in Austin | Ideas for getting more from a small lot.
+  - landscape-design-cost-austin-tx | Landscape Design Cost in Austin, TX | What a plan costs on its own, and when it comes with the build.
 ---
 **Red Agave Landscape designs backyards in Austin, TX, and no two plans come out alike, because no two yards do.** Here are four plans from our files, each drawn by the owner: a pool with a paver terrace, a narrow side yard built around water, a flat yard divided into decks and pads, and a courtyard beside a pool. Each one starts at the house and gives every use its own surface.
 
@@ -85,7 +86,7 @@ Lawn stays only where it gets used. That matters in Austin, where watering is li
 
 With a free visit to your yard. We walk it with you, take measurements, and study sun, shade, drainage, soil, and existing trees. Design development takes 2 to 4 weeks, depending on scope, and the CAD plan is included. Then our own crew builds what we draw.
 
-See our [landscape design](../services/landscape-design-austin-tx) service, more drawings on our [design plans](../designs) page, and a plan next to its finished yard in our post on [landscape design services](landscape-design-services-austin-tx). For a fifth layout, with a kitchen, a fire pit and a stream, see [backyard layout ideas](backyard-layout-ideas-austin-tx).
+See our [landscape design](../services/landscape-design-austin-tx) service, more drawings on our [design plans](../designs) page, and a plan next to its finished yard in our post on [landscape design services](landscape-design-services-austin-tx). For a fifth layout, with a kitchen, a fire pit and a stream, see [backyard layout ideas](backyard-layout-ideas-austin-tx). Everything we build in a backyard is on our [backyard landscaping and design](../services/backyard-landscaping-austin-tx) page.
 
 For the full scope of what we design and build, see our [high-end landscaping in Austin](../services/luxury-landscaping-austin-tx).
 

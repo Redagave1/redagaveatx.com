@@ -139,7 +139,7 @@ These prices are from one estimate, written in December 2026, for one yard. For 
 
 With a free visit to your yard. We walk it with you, take measurements, and study sun, shade, drainage, soil, and existing trees. Design development takes 2 to 4 weeks, depending on scope, and the CAD plan is included. Then our own crew builds what we draw.
 
-See our [landscape design](../services/landscape-design-austin-tx) service, more drawings on our [design plans](../designs) page, and four more layouts in our post on [backyard design](backyard-design-austin-tx).
+See our [landscape design](../services/landscape-design-austin-tx) service, more drawings on our [design plans](../designs) page, and four more layouts in our post on [backyard design](backyard-design-austin-tx). Everything we build in a backyard is on our [backyard landscaping](../services/backyard-landscaping-austin-tx) page.
 
 ## FAQ: Questions We Hear
 

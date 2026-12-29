@@ -210,6 +210,18 @@ A few minutes. In summer heat our runs for brand new sod are short, sometimes on
 ### What is the best time of day to water new sod?
 Morning. Texas A&M AgriLife's checklist puts the ideal time between about 3 a.m. and 9 a.m. When summer sod needs a second run, set it close to 7 p.m. and not in the middle of the night, because watering at night can lead to fungus.
 
+### How much water does new sod need?
+Enough to keep the soil under it moist. San Antonio Water System's schedule gives new turf a half inch a day for the first two weeks. The Grass Outlet's guide wants the soil under the sod wet to a depth of 1 inch for the first three weeks. In summer we reach that with short runs twice a day.
+
+### Should you water sod right after laying it?
+Yes. Soak the sod and the soil under it the day it goes down, and stop before water runs off. James McAfee writes that new sod is watered "until the soil is thoroughly soaked" as soon as it is planted.
+
+### How often do you water new sod in fall or cool weather?
+Once a day, or every other day in mild weather, for the first two weeks. The Grass Outlet's guide waters twice a day only when it is sunny and above 65°F. After the first month the lawn is on a once or twice a week schedule.
+
+### What should new sod look like after one or two weeks?
+It should be rooting. Give a corner a gentle tug. The Grass Outlet's guide says it "should be difficult to pull the sod up." If it lifts easily or shows no small white roots, keep watering every day. Seams that open between pieces mean the sod is not getting enough water.
+
 ### Can I water new sod every day under Austin's watering rules?
 With a hand-held hose, yes. The City allows watering with a hand-held hose at any time on any day. An automatic sprinkler system is limited to one day a week unless Austin Water approves a variance. The New Xeriscape Landscape variance permits daily irrigation for the first 10 days after installation, before 10 a.m. and after 7 p.m., and twice a week from day 11 through day 40.
 

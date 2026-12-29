@@ -220,6 +220,11 @@ def main():
     print(f"blog/{slug}.html: {words} words, {content.count('<figure')} photo blocks, {len(faqs)} FAQs, "
           f"title {len(meta['title'])}, description {len(meta['description'])}")
     if check_only: print("checks passed (nothing written)"); return
+    # A rebuild must not drop the hand-added Austin Backyard Guide note that sits between </main> and <footer>.
+    old = open(f"blog/{slug}.html", encoding="utf-8").read() if os.path.exists(f"blog/{slug}.html") else ""
+    note = re.search(r'<div class="abg-note"[\s\S]*?</div>', old)
+    if note and 'class="abg-note"' not in s:
+        s = s.replace("<footer>", note.group(0) + "\n<footer>", 1)
     open(f"blog/{slug}.html", "w", encoding="utf-8").write(s)
     register(meta, slug, d, url)
     inbound = [f for f in os.popen("git ls-files '*.html'").read().split() if f != f"blog/{slug}.html"

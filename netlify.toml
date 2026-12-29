@@ -1713,6 +1713,12 @@
   force = true
 
 [[redirects]]
+  from = "/services/backyard-landscaping-austin-tx.html"
+  to = "/services/backyard-landscaping-austin-tx"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/services/steel-retaining-walls-austin-tx.html"
   to = "/services/steel-retaining-walls-austin-tx"
   status = 301

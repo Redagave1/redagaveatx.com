@@ -71,7 +71,7 @@ Trees are the clearest case. Inside Austin city limits, the City Arborist progra
 
 The plan. Every Red Agave project starts with a free consultation, and the CAD plan is included. We walk the yard with you, take measurements, and study sun, shade, drainage, soil, and existing trees. Design development takes 2 to 4 weeks, depending on scope.
 
-Then the work goes in order: drainage first, then the hardscape that sets the levels, then planting and lighting. See our [design and build](../services/design-build-austin-tx) service, more results on our [before and after](../before-after) page, and our [backyard renovation guide](backyard-renovation-guide-austin-tx).
+Then the work goes in order: drainage first, then the hardscape that sets the levels, then planting and lighting. See our [design and build](../services/design-build-austin-tx) service, more results on our [before and after](../before-after) page, and our [backyard renovation guide](backyard-renovation-guide-austin-tx). Everything we build in a backyard is on our [backyard landscaping](../services/backyard-landscaping-austin-tx) page.
 
 ## FAQ: Questions We Hear
 

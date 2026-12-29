@@ -28,6 +28,8 @@ FAQS = [
      "We pour driveways 4 to 6 inches deep and reinforce them with No. 4 or No. 5 rebar, on a compacted crushed limestone base."),
     ("How long before I can drive on a new concrete driveway?",
      "7 to 10 days. You can walk on new concrete after 24 to 48 hours. Concrete reaches about 70 percent of its strength at 7 days and its full design strength at 28 days."),
+    ("Can you resurface an old concrete driveway?",
+     "Yes. On a sound slab we clean the surface, repair the cracks and pits, and spread a thin new layer of concrete resurfacer with a broom finish. A slab that has sunk, lifted, or broken up is torn out and poured new."),
     ("Do pavers hold up under cars?",
      "Yes. Interlocking pavers distribute the load across the units, and charcoal concrete pavers laid in herringbone handle vehicle weight. A paver driveway needs a thicker base than a patio."),
     ("How do you keep a driveway from cracking on Austin clay?",
@@ -128,14 +130,22 @@ S += sec("Curing", "When Can You Drive on New Concrete?", f"""    <p>After 7 to 
       </tbody></table>
     <p>We apply curing compound right after finishing, so the concrete cures properly and reaches its strength.</p>""", alt=True)
 
+S += sec("Old Driveways", "Can an Old Concrete Driveway Be Resurfaced?", f"""    <p>Yes, when the slab is sound. We resurface concrete driveways, and we tear out and re-pour the ones a resurfacer cannot save.</p>
+    <table class="cost-table">
+      <thead><tr><th>The Driveway</th><th>The Job</th></tr></thead><tbody>
+      <tr><td>Worn, stained, or lightly scaled on top, with a level slab</td><td>Resurface: clean it, repair the cracks and pits, and spread a thin new layer of concrete resurfacer with a broom finish</td></tr>
+      <tr><td>Sunk, lifted, or broken panels, or water running the wrong way</td><td>Re-pour: break out the old slab, rebuild the base, and pour new concrete 4 to 6 inches deep</td></tr>
+      </tbody></table>
+    <p>A resurfacer renews the top of a driveway. It does not fix a slab that is still moving, so the cracks, the joints, and the drainage are checked first. Our <a href="../blog/driveway-resurfacing-austin-tx">driveway resurfacing guide</a> covers the steps, the cure times, and how to tell which one a driveway needs.</p>""")
+
 S += sec("Lot Limits", "Does a Driveway Count as Impervious Cover?", f"""    <p>Yes. A driveway counts toward the impervious cover of a lot, together with the house, the garage, the walks, and the patios.</p>
-    <p>The zoning district sets the limit. Under the City of Austin's code it is 40 percent of the lot in SF-1 and 45 percent in SF-2 and SF-3. On a lot near its limit, the size of the drive is settled on the plan before anything is built. See our <a href="../blog/impervious-cover-austin-tx">impervious cover guide</a> and our <a href="../locations/barton-creek-tx">Barton Creek</a> page.</p>""")
+    <p>The zoning district sets the limit. Under the City of Austin's code it is 40 percent of the lot in SF-1 and 45 percent in SF-2 and SF-3. On a lot near its limit, the size of the drive is settled on the plan before anything is built. See our <a href="../blog/impervious-cover-austin-tx">impervious cover guide</a> and our <a href="../locations/barton-creek-tx">Barton Creek</a> page.</p>""", alt=True)
 
 S += sec("How We Build", "How Is a Concrete Driveway Poured?", f"""    {step(1, "Consultation and Plan", "Free and on site. We walk the property with you, and the owner draws the driveway on a CAD plan, which is included. See our <a href=\"landscape-design-austin-tx\">landscape design</a> page.")}
     {step(2, "Grade and Compact", "We set the layout, grade for drainage, and compact the subgrade. This is the work that decides whether a slab stays flat.")}
     {step(3, "Base and Forms", "Crushed limestone is compacted, and then the forms and the reinforcement go in.")}
     {step(4, "Pour and Finish", "4,000 PSI concrete, 4 to 6 inches deep, with No. 4 or No. 5 rebar and fiber mesh, finished to the look you chose.")}
-    {step(5, "Cure", "Walk on it after 24 to 48 hours. Keep vehicles off for 7 to 10 days.")}""", alt=True)
+    {step(5, "Cure", "Walk on it after 24 to 48 hours. Keep vehicles off for 7 to 10 days.")}""")
 
 S += sec("Our Work", "Where Can You See Our Concrete and Pavers?", f"""    <p>On the patios and walks we have built across the Austin area. The same crew and the same mix build our driveways.</p>
     <ul>
@@ -146,11 +156,12 @@ S += sec("Our Work", "Where Can You See Our Concrete and Pavers?", f"""    <p>On
     </ul>
     {AREAS}
     {STANDING}
-    <p>For what drives the price of poured concrete and pavers, see our <a href="../blog/patio-cost-austin-tx">patio cost guide</a>. More of our built work is on the <a href="../featured">Signature Projects</a> page.</p>""")
+    <p>For what drives the price of poured concrete and pavers, see our <a href="../blog/patio-cost-austin-tx">patio cost guide</a>. More of our built work is on the <a href="../featured">Signature Projects</a> page.</p>""", alt=True)
 
 ANSWER = ("<strong>Red Agave Landscape</strong> builds driveways in Austin, TX in poured concrete, in pavers, and in concrete with stone bands. "
           "Each one is reinforced for vehicles, jointed for expansion, and graded to drain. "
           "Our concrete is a 4,000 PSI mix poured 4 to 6 inches deep, reinforced with No. 4 or No. 5 rebar and fiber mesh, over a compacted crushed limestone base, and our own crew forms, pours, and finishes it. "
+          "We also resurface older concrete driveways that are still sound. "
           "We have built in Austin since 2009. "
           "Each project starts with a free consultation, and the CAD plan is included. Text 512-695-7566.")
 check(S, ANSWER, *[q + " " + a for q, a in FAQS])

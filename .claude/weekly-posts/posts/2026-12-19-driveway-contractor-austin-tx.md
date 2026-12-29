@@ -98,6 +98,8 @@ Joints are the line to ask about first. The National Ready Mixed Concrete Associ
 
 Our [patio contractor guide](patio-contractor-austin-tx) lists what a patio bid should say, and our guide to [comparing bids](outdoor-living-contractor-austin-tx) covers the rest of the yard.
 
+If the driveway you have is sound and only worn on top, a new pour is not the only answer. See our guide to [driveway resurfacing](driveway-resurfacing-austin-tx).
+
 ## Does a Driveway Need a Permit in Austin?
 
 The answer turns on where the concrete is. Austin Development Services publishes a list of [work exempt from building permits](https://www.austintexas.gov/development-services/work-exempt-building-permits). Its residential list includes a sidewalk, driveway, or concrete flatwork that is not in the public right-of-way. The same page says exempt work still has to meet the building codes and city codes, and that a property in a floodplain can still need a permit.

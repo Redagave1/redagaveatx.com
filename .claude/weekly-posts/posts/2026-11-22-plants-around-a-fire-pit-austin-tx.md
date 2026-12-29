@@ -2,7 +2,7 @@
 slug: plants-around-a-fire-pit-austin-tx
 date: 2026-12-01
 format: decision
-target: plants around a fire pit; fire pit landscaping austin; fire pit planting ideas austin; fire resistant plants austin; native plants around a fire pit texas
+target: plants around a fire pit; fire pit landscaping austin; fire pit planting ideas austin; fire resistant plants austin; native plants around a fire pit texas; landscaping around a fire pit; backyard fire pit landscaping; where to place a fire pit
 title: Plants Around a Fire Pit in Austin, TX | Red Agave
 description: What to plant around a fire pit in Austin, TX: the City's rules for plants near a fire, and the real planting beside three Red Agave fire pits.
 h1: Plants Around a Fire Pit in Austin, TX: What We Planted Beside Three
@@ -87,14 +87,29 @@ One vine, on steel. On Signal Point the fire pit is poured concrete, and it sits
 
 See the [Signal Point project](../projects/signal-point).
 
-## Where Should Plants Go Around a Fire Pit?
+## Where Do You Place a Fire Pit in a Backyard?
 
-Here is where they go in our three yards.
+On hard ground, at the distances the City sets. For a wood fire at an Austin single-family home or duplex, that is at least 25 feet from structures and other combustible materials, with dry grass and leaves cleared for 10 feet around it. A portable outdoor fireplace needs 15 feet.
 
-- **Hard ground at the fire:** gravel in Crestview and East Austin, and concrete, river rock, and boulders in Pearson Ranch
-- **Water next to the flame:** in Pearson Ranch the ferns and reeds grow beside two running boulder fountains
-- **Trees lifted or set apart:** redbuds in steel planters in Crestview, and an orchid tree in its own pocket of river rock in Pearson Ranch
-- **Vines on steel:** in East Austin the jasmine climbs a steel trellis at the edge of the court
+In our three yards, each fire pit has ground of its own:
+
+- **Crestview:** a court of dark gravel, with the boulder over a square of turf framed in concrete
+- **East Austin:** a raised court of dark gravel framed in steel
+- **Pearson Ranch:** poured concrete pads, with river rock and boulders beside them
+
+One plan covers the fire pit, its court, and the planting, so the beds are drawn around the fire.
+
+## How Do You Landscape Around a Fire Pit?
+
+From the fire outward. This is the order of fire pit landscaping in our three yards.
+
+- **Look up the address first.** The City maps the wildland-urban interface by address. On a lot inside it, the guide calls for only fire-resistive plants within 30 feet of a fire pit.
+- **Put hard ground at the fire.** Gravel in Crestview and East Austin, and concrete, river rock, and boulders in Pearson Ranch.
+- **Plant the nearest beds from the encouraged lists.** Cast iron plant, gayfeather, bicolor iris, and silver ponyfoot are all on them.
+- **Put water next to the flame where the yard has it.** In Pearson Ranch the ferns and reeds grow beside two running boulder fountains.
+- **Lift the trees or set them apart.** Redbuds stand in steel planters in Crestview, and an orchid tree has its own pocket of river rock in Pearson Ranch.
+- **Run vines on steel.** In East Austin the jasmine climbs a steel trellis at the edge of the court.
+- **Light the planting.** In Pearson Ranch the orchid tree is lit from below with COB strips.
 
 The City's guide says a buildup of dead leaves and small branches is easily ignited, so the beds near a fire are the ones to keep clean.
 
@@ -116,6 +131,15 @@ Plants that stay green and moist and drop little dead material. The City of Aust
 
 ### How much clear ground does a wood fire need in Austin?
 At single-family homes and duplexes, Austin Fire requires dry grass, leaves, and other combustibles to be cleared for at least 10 feet around a recreational fire. The fire itself must be at least 25 feet from structures and other combustible materials.
+
+### How do you landscape around a fire pit?
+Start with hard ground at the fire: gravel, concrete, river rock, or boulders. Then plant the nearest beds with plants that stay green and moist and drop little dead material, and keep those beds clean. On a lot in Austin's wildland-urban interface, the City's guide calls for only fire-resistive plants within 30 feet of a fire pit.
+
+### Where should a fire pit go in a backyard?
+On hard ground, away from the house. For a wood fire at an Austin single-family home, Austin Fire requires at least 25 feet from structures and other combustible materials. A portable outdoor fireplace needs 15 feet.
+
+### What goes on the ground around a fire pit?
+Gravel, concrete, or rock. Our fire pits in Crestview and East Austin stand in courts of dark gravel, and the one in Pearson Ranch stands on poured concrete beside river rock and boulders.
 
 ### Which plants does the City of Austin's wildfire guide say to avoid?
 Its list to avoid within 30 feet of a structure includes Japanese yew, Anacacho orchid tree, star jasmine, Carolina jasmine, and ornamental grasses, and it discourages sedges entirely. The guide applies to new construction and development in the wildland-urban interface.

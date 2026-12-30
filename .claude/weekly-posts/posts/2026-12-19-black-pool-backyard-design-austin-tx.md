@@ -17,7 +17,7 @@ related:
   - pavers-with-artificial-turf-austin-tx | Pavers With Artificial Turf in Austin, TX | Concrete and turf together in a pool yard in Cedar Creek.
   - pool-landscaping-ideas-austin-tx | Pool Landscaping Ideas in Austin, TX | What to plant and build around the water.
 ---
-**Red Agave Landscape designed this backyard in Austin, TX around a black tile pool.** A cantilever pergola stands at the edge of the water and drops a curtain of rain into it. Grey decks, marble-finish concrete pavers, a floating steel fire pit, and four stepped steel planters with pindo palms fill in the rest. The whole plan, pool and spa included, is priced at $181,967. It is a design, so the pictures are renderings, drawn to the plan.
+**Red Agave Landscape designed this backyard in Austin, TX around a black tile pool.** A cantilever pergola stands at the edge of the water and drops a curtain of rain into it. Grey decks, marble-finish concrete pavers, a floating steel fire pit, and four stepped steel planters with pindo palms fill in the rest. The whole plan, pool and spa included, is priced at $181,967. It is a design, so the pictures are [3D renderings](3d-landscape-design-austin-tx), drawn to the plan.
 
 [[fig images/designs/black-pool-pergola-water-curtain-dusk-1200.webp | Rendering at dusk of a backyard with a black tile pool, a black cantilever pergola dropping a curtain of water into the pool, a grey deck with a sofa, a steel fire pit, marble-finish pavers in turf, and a row of junipers along a cedar fence || From the back patio at dusk. The water falls from the roof edge straight into the pool.]]
 

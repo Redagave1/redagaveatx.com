@@ -15,8 +15,9 @@ related:
   - landscape-design-services-austin-tx | Landscape Design Services in Austin, TX | A real plan next to the finished yard built from it.
   - backyard-design-austin-tx | Backyard Design in Austin, TX: Four Real Plans | A pool terrace, a side yard, a deck yard, and a courtyard, each on paper.
   - how-to-choose-landscaper-austin-tx | How to Choose a Landscaper in Austin | What to ask before you hire.
+  - landscape-design-cost-austin-tx | Landscape Design Cost in Austin, TX | What a plan costs on its own, and when it comes with the build.
 ---
-**The landscape designer at Red Agave Landscape in Austin, TX is the owner, Jensen Mehrens, who draws every plan.** A design starts with a free visit to your property, where we walk the yard and measure it. Then the yard is drawn in plan, and where a plan is hard to picture, the design is sketched over a photo of your own house. The same company builds it with its own crew.
+**The landscape designer at [Red Agave Landscape in Austin, TX](../) is the owner, Jensen Mehrens, who draws every plan.** A design starts with a free visit to your property, where we walk the yard and measure it. Then the yard is drawn in plan, and where a plan is hard to picture, the design is sketched over a photo of your own house. The same company builds it with its own crew.
 
 [[fig images/designs/cantilever-planter-steps-sketch.webp | Design sketch drawn over a photo of the back of a house, showing a black steel cantilever planter with lights under it, black pavers, and steel steps || A design sketched over a photo of the house. The notes call out a cantilever planter with COB lights under it and black pavers, 4 feet by 2 feet, extending the patio.]]
 
@@ -30,7 +31,7 @@ It shows three things a plan cannot:
 - **The steps are steel.** They come down from the patio in black steel, with light-colored treads.
 - **The patio grows to one side.** Black pavers, 4 feet by 2 feet, extend it past the planter.
 
-A sketch like this answers the question a plan leaves open: what will it look like from the back door? For complex projects, 3D renderings show materials and elevations before you sign off.
+A sketch like this answers the question a plan leaves open: what will it look like from the back door? For complex projects, [3D renderings](3d-landscape-design-austin-tx) show materials and elevations before you sign off.
 
 See our [custom steel planters](../services/custom-planters-austin-tx) and [landscape lighting](../services/landscape-lighting-austin-tx) pages for how the planter and its light are built.
 
@@ -77,6 +78,8 @@ No. In Texas, "landscape architect" is a registered title. Section 1052.003 of t
 The same section exempts landscape designers, landscape contractors, and anyone preparing plans for a single-family residence. That is the work we do: Red Agave designs and builds residential landscapes.
 
 Every Red Agave project starts with a free consultation, and the CAD plan is included. See our [landscape design](../services/landscape-design-austin-tx) service, and four more plans in our post on [backyard design in Austin](backyard-design-austin-tx).
+
+For the full scope of what we design and build, see our [high-end landscaping in Austin](../services/luxury-landscaping-austin-tx).
 
 ## FAQ: Questions We Hear
 

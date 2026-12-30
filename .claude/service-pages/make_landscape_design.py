@@ -150,7 +150,7 @@ S += sec("Our Process", "How Does the Design Process Work?", f"""    <p>In six s
       </tbody></table>
     <p>Before the first visit, read our <a href="../blog/landscape-consultation-checklist-austin-tx">consultation checklist</a>.</p>""")
 
-S += sec("See It First", "Can You See the Design on Your House Before It Is Built?", f"""    <p>Yes. Where a plan is hard to picture, we draw the design over a photo of your house. For complex projects, 3D renderings show materials and elevations before you sign off.</p>
+S += sec("See It First", "Can You See the Design on Your House Before It Is Built?", f"""    <p>Yes. Where a plan is hard to picture, we draw the design over a photo of your house. For complex projects, <a href="../blog/3d-landscape-design-austin-tx">3D renderings</a> show materials and elevations before you sign off.</p>
     <div class="pb-pair pb-wide" style="margin-top:28px">{frame(D + "cantilever-planter-steps-sketch-900.webp", "Design sketch drawn over a photo of the back of a house, showing a black steel cantilever planter with lights under it, black pavers, and steel steps", "Sketch over a photo", D + "cantilever-planter-steps-sketch.webp")}{frame(D + "east-austin-sketch-screened-porch-800.webp", "Hand-drawn concept sketch of a screened dining porch beside a pool, with an outdoor kitchen behind it, for an East Austin backyard", "Concept sketch", D + "east-austin-outdoor-living-sketches.webp")}</div>
     <ul>
       <li><strong>Sketch over a photo:</strong> a cantilever planter with COB lights under it, black pavers extending the patio, and steps in black steel, drawn on a photo of the back of the house</li>

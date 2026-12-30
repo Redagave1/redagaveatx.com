@@ -38,6 +38,8 @@ Cut it into levels, and give each level a job. Nobody puts a chair on a hill.
 
 [[fig images/designs/sloped-front-yard-plan-1200.webp | Red Agave design plan of a three-level front yard, with upper turf and pavers at the house, a gray gravel landing between two flights of steps, and a lower patio with a pergola outline and an L-shaped fire pit || The plan. The house is at the top and the street corner is at the bottom right. Each dashed color is a run of steel.]]
 
+The pictures in this post are 3D renderings made from this plan. Here is [how a plan becomes a 3D rendering](3d-landscape-design-austin-tx).
+
 - **Top, at the house:** artificial turf with three large white pavers. A flat yard outside the front door.
 - **Middle:** gray gravel with one white paver. A landing, so the climb comes in two short flights.
 - **Bottom:** turf, white pavers, a pergola, and a fire pit. The place to sit down and stay a while.

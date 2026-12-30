@@ -47,6 +47,30 @@ Every kitchen is custom-built on site. Ask any builder what is under the finish,
 
 [[fig images/designs/east-austin-build-outdoor-kitchen-800.webp | Outdoor kitchen during the build in East Austin with a steel-faced base, a stainless grill, stainless door and drawer frames set in the steel, and rebar laid in the countertop form ;; images/projects/ulit/033-800.webp | Finished outdoor kitchen with a stainless grill and stainless doors in front of a backlit perforated Corten steel screen at dusk in East Austin || East Austin, mid-build and finished: the steel face is on, the stainless frames are set, and rebar sits in the countertop form. Finished photo by Kieran Reeves.]]
 
+## How Is a Steel Outdoor Kitchen Built?
+
+In four steps, shown here on one of our builds. This kitchen stands against a low wall, under its own steel roof, and every part of it was welded on site by our own crew.
+
+### 1. Posts and beams
+
+Steel tube posts go up first. The beams are welded across them and checked with a level before the next piece goes on.
+
+### 2. The base frame
+
+A frame of square steel tube is welded for the grill and the counter and bolted to the slab. The grill is set in the frame while it is still in its wrap, so the opening is fitted to the grill and not the other way around.
+
+[[fig images/blog/outdoor-kitchen-steel-frame/steel-posts-beam-leveled-800.webp | Steel tube posts and a beam for an outdoor kitchen roof being checked with a level beside a low wall, with welding gloves and tools on the wall in front, during a build by Red Agave Landscape ;; images/blog/outdoor-kitchen-steel-frame/grill-on-welded-steel-frame-800.webp | Stainless built-in grill still in its wrap, set on a welded square steel tube frame that is bolted to a concrete slab against a low wall, during an outdoor kitchen build || Steps 1 and 2: the roof posts and beam are leveled, then the grill is fitted to the welded base frame.]]
+
+### 3. Doors
+
+Steel plate doors are hung on hinges under the grill and under the counter. They close the base without any wood in it.
+
+### 4. The roof
+
+Steel plate goes over the steel rafters, and the grill is set in place. What is left at this point is the countertop and the finish. The photos show the steel before the black penetrating sealer.
+
+[[fig images/blog/outdoor-kitchen-steel-frame/steel-cabinet-door-hung-800.webp | Steel plate cabinet door hung on hinges in a welded square tube outdoor kitchen frame beside a steel roof post, with the frame bolted to the slab, during the build ;; images/blog/outdoor-kitchen-steel-frame/steel-roof-doors-grill-installed-800.webp | Outdoor kitchen under a steel plate roof on four steel posts, with a stainless built-in grill, steel doors under the grill and the counter, and the counter frame still open, before the countertop and the sealer || Steps 3 and 4: the first door is hung, then the roof is on and the grill is in, before the countertop and the black penetrating sealer.]]
+
 ## Who Should Run the Gas and the Power?
 
 A licensed plumber and a licensed electrician. Both are state law, and both can be looked up.
@@ -104,7 +128,7 @@ Enough that two bids can be compared line by line. The Attorney General's guide 
 - Insist on a contract that says what will be done, when the work starts, and when it will be finished
 - Hold the final payment until the work is complete and you have inspected it
 
-At Red Agave you approve the materials and every detail in writing, with an itemized quote, before construction starts. Every project starts with a free consultation, and the CAD plan is included. See our [outdoor kitchens](../services/outdoor-kitchens-austin-tx) service. For pricing, see our [outdoor kitchen cost guide](outdoor-kitchen-cost-austin-tx).
+At Red Agave you approve the materials and every detail in writing, with an itemized quote, before construction starts. Every project starts with a free consultation, and the CAD plan is included. See our [landscape design in Austin](../services/landscape-design-austin-tx). See our [outdoor kitchens](../services/outdoor-kitchens-austin-tx) service. For pricing, see our [outdoor kitchen cost guide](outdoor-kitchen-cost-austin-tx).
 
 ## What Sources Did We Use?
 
@@ -129,6 +153,9 @@ Austin Development Services lists countertops, cabinets, and concrete flatwork a
 
 ### What does Red Agave build outdoor kitchens from?
 IPE, steel, concrete, CMU block with stone or brick over it, and tile on a wood frame sheathed in concrete board. Every kitchen is custom-built on site.
+
+### How is a steel outdoor kitchen built?
+On site, in four steps: steel tube posts and beams for the roof, a welded square tube frame bolted to the slab for the grill and the counter, steel plate doors on hinges, then the steel roof. The countertop and the black penetrating sealer come last.
 
 ### Which outdoor kitchens has Red Agave built in Austin?
 A covered kitchen under its own roof in West Lake Hills, an L-shaped kitchen on a covered patio in East Austin, and a grill station in front of a backlit Corten steel screen on a pool project in East Austin.

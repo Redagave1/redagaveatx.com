@@ -124,6 +124,16 @@ Get these in writing before the turf goes down:
 - The maker's sales order number and invoice number. AST's claim process asks for both, with photos
 - Your installer's standing with the maker, where the warranty requires a certified installer or a registration
 
+## Is Artificial Turf Worth It in Austin?
+
+Yes, once you add up what a grass lawn takes to keep. Turf needs no water to stay green, and that removes three costs.
+
+- **No irrigation system to put in.** A yard without sprinklers does not need a system for the lawn. If the yard already has sprinklers, keep them: a rinse every week or two keeps turf fresh, as our [turf care guide](artificial-turf-care-austin-tx) explains
+- **No mower or lawn equipment to buy.** There is nothing to mow, edge, or trim
+- **No lawn service to pay.** The weekly visit a grass lawn needs goes away
+
+What turf asks in return is in the rest of this guide. It costs more up front than sod, and our [synthetic turf cost guide](synthetic-turf-cost-austin-tx) shows what drives the price. It runs hot in full summer sun. And the product matters: a turf with a written warranty and a full spec sheet is the one that is still worth it in year ten.
+
 ## What Should Austin Homeowners Know Before Buying?
 
 **Heat.** Artificial turf runs hot in full sun. University of California Cooperative Extension [measured synthetic lawns](https://ucanr.edu/blog/fresno-gardening-green/article/fake-grass-makes-hot-environments-hotter) in Palm Springs and Redlands on summer afternoons. Synthetic lawns, asphalt, and black mulch ran more than 65 degrees hotter than plants in Palm Springs and 60 degrees hotter in Redlands, and the highest reading on synthetic turf was 173 degrees. Plan shade, and pick infill for heat: organic cork or coconut stays cooler, and crumb rubber holds heat.
@@ -198,6 +208,12 @@ No. Austin Water's WaterWise Landscaping Rebate Guide lists "Artificial turf and
 
 ### Does my HOA allow artificial turf?
 Read its rule before you buy. Circle C and Steiner Ranch do not allow artificial turf in the front yard, and Mueller reviews it. Texas Property Code Section 202.007 protects drought-resistant landscaping and water-conserving natural turf, and that protection names natural turf.
+
+### Is artificial turf worth it?
+Yes, for most Austin yards that would otherwise carry a grass lawn. Turf needs no water to stay green, so a yard without sprinklers does not need a system for the lawn, and there is no mower, lawn equipment, or lawn service to pay for. It costs more up front than sod and runs hot in full summer sun.
+
+### Does fake grass look real?
+Good turf does. Look for several face colors and a two-tone thatch, and look at the sample outside in the sun. Cheap turf gives itself away: the colors are off and the blades are bristly.
 
 ### What is wrong with cheap artificial turf?
 In our experience it needs more infill, the colors are off, it is more bristly, and it is not as durable.

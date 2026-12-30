@@ -67,6 +67,20 @@ We build privacy fences in western red cedar. It takes stain well, and left alon
 
 Outside its wildland-urban interface, the City does not regulate what a fence is made of. Inside it, Austin Fire's [WUI code page](https://www.austintexas.gov/fire/wildland-urban-interface-code) lists ignition-resistant or other approved materials for a fence within 10 feet of a building, and the fencing page adds that a fence taller than 6 feet there can need review.
 
+## What Is the Longest Lasting Privacy Fence?
+
+A fence welded from 2-by-2 square steel tube with perforated or expanded metal panels. It has no wood in it to warp or rot.
+
+For a wood fence, the posts decide how long it lasts. We always recommend metal posts.
+
+| Fence | How it holds up |
+|---|---|
+| 2-by-2 square steel tube with perforated or expanded metal panels | The longest lasting fence we build |
+| Cedar boards on metal posts, stained | The longest lasting wood fence. The posts do not rot, and the stain protects the cedar |
+| Cedar boards on pressure-treated 4-by-4 wood posts | The posts tend to warp, and they can rot where they sit in water |
+
+So the answer to how long a wood fence lasts is: as long as its posts. Our [fences and gates](../services/fences-gates-austin-tx) page shows both kinds.
+
 ## What Privacy Fences and Screens Have We Built?
 
 - **Chestnut, East Austin:** a horizontal cedar privacy fence closes a pool yard, and string lights trace the fence line. See [the project](../projects/ulit).
@@ -124,6 +138,12 @@ The City of Austin requires a fence permit in three cases: the fence stands in a
 
 ### Is cedar a good wood for a privacy fence?
 Yes. The USDA Forest Service's Wood Handbook groups the heartwood of western redcedar as resistant to decay. Red Agave builds privacy fences in western red cedar.
+
+### What is the longest lasting privacy fence?
+A welded fence of 2-by-2 square steel tube with perforated or expanded metal panels. In wood, it is stained cedar on metal posts.
+
+### How long does a wood fence last?
+As long as its posts. Pressure-treated 4-by-4 wood posts tend to warp, and they can rot where they sit in water. Cedar boards on metal posts, kept stained, last longer.
 
 ### Can a privacy fence follow a sloped yard?
 Yes. A stepped fence keeps each section level and drops at the posts, and a racked fence follows the ground.

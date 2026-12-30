@@ -34,6 +34,10 @@ A roof also gives you a ceiling, and the ceiling is where the best parts of an o
 
 A kitchen with its own roof can sit wherever the yard works best, and its ceiling is designed around the cooking. A covered patio uses walls that are already standing as the back of the kitchen. For a third approach, see our [Ulit project in East Austin](../projects/ulit), where the grill station sits in front of a backlit Corten steel screen beside a glass-walled screened porch.
 
+The roof can be steel too. On another of our builds the posts, the rafters, the roof, the base frame, and the cabinet doors are all steel, welded on site. Our [outdoor kitchen builders guide](outdoor-kitchen-builders-austin-tx) shows it going up in four steps.
+
+[[fig images/blog/outdoor-kitchen-steel-frame/steel-roof-doors-grill-installed-800.webp | Outdoor kitchen under a steel plate roof on four steel posts, with a stainless built-in grill and steel cabinet doors, during the build before the countertop and the sealer || A kitchen under its own steel roof, during the build: the steel is shown before the black penetrating sealer.]]
+
 ## What Went Into the West Lake Hills Kitchen?
 
 - **Roof:** flat roof on black posts, tongue-and-groove wood ceiling

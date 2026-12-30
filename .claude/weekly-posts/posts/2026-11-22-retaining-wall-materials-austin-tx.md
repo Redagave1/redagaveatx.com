@@ -54,6 +54,10 @@ See our [steel retaining walls](../services/steel-retaining-walls-austin-tx) pag
 
 When the wall should match the house. Limestone is quarried in Central Texas, and it suits a Hill Country house. Dry stacked, chopped limestone block makes a low garden wall. Set in mortar on a footing, it goes taller.
 
+The stone block we build with is limestone, including Lueders, a dense Texas limestone that runs from buff to charcoal. It works for a retaining wall and for a low garden wall. The wall below is charcoal Lueders block. It sits on a concrete footer, and a drain runs behind it.
+
+[[fig images/blog/retaining-wall-materials-austin-tx/charcoal-lueders-block-retaining-wall-800.webp | Retaining wall of charcoal Lueders limestone block laid in even courses with a block cap, turning a corner and holding a raised lawn above a lower lawn || Charcoal Lueders block on a concrete footer, with a drain behind the wall.]]
+
 For a tall wall, block does the structural work and the face is chosen to match the house. We face block in limestone, chopped stone, ledgestone, and Austin stone, or finish it in stucco.
 
 Our wall in Holly, East Austin, shows the method. It is a freestanding CMU block wall, so it holds no soil. We filled the blocks with concrete, bolted 2-inch angle iron onto the wall, and set and mortared 2-by-4-foot pieces of black cantera on it. COB strip light runs under the steel. See [Riverview](../projects/riverview) and our [masonry and concrete](../services/masonry-concrete-austin-tx) page.
@@ -105,6 +109,12 @@ A wall of wire baskets filled with rock. The Missouri Department of Transportati
 
 ### How tall can a retaining wall be without a permit in Austin?
 Austin Development Services lists a residential retaining wall as exempt from a building permit when it is not over 4 feet tall, measured from the bottom of the footing to the top of the wall, unless it supports a surcharge or sits in a flood hazard area.
+
+### What is the best base for a retaining wall?
+A concrete footer. Our retaining walls in CMU block, stone block, and steel all start on a poured concrete footer. Landscape blocks set on bare dirt have nothing to keep the first course level.
+
+### What stone is used for retaining walls and garden walls in Austin?
+Limestone. We build stone block walls in Texas limestone, including charcoal Lueders block set on a concrete footer with a drain behind it. For a tall wall, CMU block does the structural work and stone goes on the face.
 
 ### What goes behind a retaining wall?
 A perforated drain pipe wrapped in filter fabric at the base of the wall, clean drainage gravel between the pipe and the wall, and an exit for the water. We use both rigid PVC and corrugated pipe.

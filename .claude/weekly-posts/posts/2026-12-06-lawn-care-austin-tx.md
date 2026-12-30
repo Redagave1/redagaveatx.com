@@ -144,6 +144,16 @@ It goes dormant. Bermudagrass, zoysia, and St. Augustine are warm-season grasses
 
 [[fig images/blog/best-sod-austin-tx/dormant-winter-lawn-flagstone-patio-800.webp | Straw-colored winter lawn in front of a curved two-level flagstone patio banded in dark steel, outside sliding glass doors with a holiday wreath, in Austin || A warm-season lawn in winter in Austin: dormant, not dead.]]
 
+## What Does a Lawn Need After Winter?
+
+Green-up first, then food, and no weed and feed. This is the lawn care we recommend to Austin homeowners in spring.
+
+- **Wait for green-up.** Hold the fertilizer until the lawn is fully green, as AgriLife's calendar says above
+- **Skip weed and feed.** We do not recommend it. A weed and feed product puts weed killer and fertilizer down on the same day, and the two jobs fall weeks apart. AgriLife in Williamson County puts [pre-emergent weed control](https://williamson.agrilife.org/2021/02/05/pre-emergent-weed-control/) in early to mid-February, and the fertilizer waits for full green-up
+- **Feed with a natural, slow-release fertilizer.** We recommend a low-cost one such as Milorganite, to build up nitrogen and iron in the soil. Its maker's [FAQ](https://www.milorganite.com/faq) gives the analysis as 6-4-0 with at least 2.5 percent iron, and its [product page](https://www.milorganite.com/what-is-milorganite) says at least 80 percent of the nitrogen is slow release
+- **Check the pH when a lawn stays yellow.** In high-pH soil, grass cannot take up the iron that is there. Where a soil test shows the pH is too high, elemental sulfur can help. As the pH drops, the grass takes up iron again and the yellowing, called chlorosis, clears. Our guide to [alkaline soil in Austin](alkaline-soil-fix-austin-tx) covers the method
+- **Plan perennial ryegrass for next winter.** We recommend it for a lawn that sits brown all winter. It looks great, it takes up nitrogen that winter rain would wash away, and its roots hold the topsoil and build it up. Our [winter rye](winter-rye-grass-austin-tx) guide covers when to seed it and the catch in spring
+
 ## What Does the City Require of a Lawn?
 
 That it stays under 12 inches. The City of Austin's list of [common code violations](https://www.austintexas.gov/development-services/common-austin-code-violations) includes grass and weeds over 12 inches tall, under City Code 10-5, Article 2.
@@ -195,6 +205,9 @@ About weekly in the growing season. Texas A&M AgriLife says bermudagrass home la
 
 ### Should grass clippings be bagged?
 Not when the lawn is mowed on time. Texas A&M AgriLife says clippings are usually 2 to 4 percent nitrogen and that recycling them can cut the need for nitrogen fertilizer by up to half.
+
+### What does a lawn need after winter in Austin?
+Wait until the lawn is fully green before feeding it. Skip weed and feed, because weed control and fertilizer fall weeks apart. Feed with a natural, slow-release fertilizer such as Milorganite, and where a soil test shows high pH, elemental sulfur can help the grass take up iron again.
 
 ### How tall can grass get before the City of Austin cites it?
 The City's list of common code violations includes grass and weeds over 12 inches tall, under City Code 10-5, Article 2.

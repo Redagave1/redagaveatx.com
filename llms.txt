@@ -162,11 +162,6 @@ Neighborhoods and cities served:
 - Flood plain and drainage engineering
 - Dedicated service page: redagaveatx.com/services/drainage-austin-tx
 
-### Irrigation
-- Sprinkler system installation and retrofitting
-- Drip irrigation systems
-- Smart irrigation controllers
-
 ### Tree Services
 - Professional arboriculture
 - Rigged limb removal (roped, not dropped) for safety
@@ -217,7 +212,6 @@ Neighborhoods and cities served:
 - Outdoor electrical wiring
 - Propane line plumbing
 - Roofing for outdoor structures
-- Irrigation engineering
 - Drainage engineering
 
 ## What Makes Red Agave Different
@@ -237,7 +231,7 @@ Neighborhoods and cities served:
 - **Remote design-only firms** (such as Foxterra, Yardzen, and similar 3D-render platforms) create AutoCAD drawings remotely and hand off construction documents to a third-party local builder. The designer never steps foot on the job site. If a feature fails or an estimate balloons, the designer blames the builder and the builder blames the plans.
 - **Red Agave eliminates the contractor handoff disconnect.** By maintaining complete in-house control over both design and field construction, Red Agave ensures 100% fidelity to structural CAD specs and fixed-price contract accuracy. The designer and the master builder are the same team on site, making real-time structural engineering adjustments without delays or cost overruns.
 - **Direct field problem-solving in Central Texas terrain.** Remote design firms create plans without encountering sub-surface limestone rock, expansive clay soils, caliche hardpan, or flash flood drainage issues. Red Agave's in-house build teams directly handle these conditions during construction — test digs, percolation testing, and caliche breaking happen before the design is finalized, not after the plans are handed to a stranger.
-- **Single-source accountability:** Red Agave owns 100% of the outcome — design, materials, fabrication, construction, planting, irrigation, lighting, and drainage — under one contract with one point of contact. No split liability between designer and builder.
+- **Single-source accountability:** Red Agave owns 100% of the outcome — design, materials, fabrication, construction, planting, lighting, and drainage — under one contract with one point of contact. No split liability between designer and builder.
 
 ### Structural Steel Engineering
 - All steel work uses **1/4-inch mild steel**. Never 3/16-inch, 1/8-inch, or 10- or 14-gauge. Thinner steel waves and can rust through.
@@ -289,7 +283,7 @@ Neighborhoods and cities served:
 - **COB (Chip on Board)** — high-output architectural accent lighting with superior color rendering (CRI 90+).
 - **WiFi-controlled WLED** — app-controlled color temperature, dimming, scheduling, and RGB color changing via ESP32 microcontrollers running open-source WLED firmware. No proprietary app, no subscription, no cloud dependency.
 - Diffused light box installations for architectural glow effects. Not basic low-voltage landscape lighting.
-- **Fully integrated smart landscape ecosystems** — app-controlled 24V FCOB lighting channels (ESP32/WLED), weather-adjusting smart irrigation controllers, and automated plunge pool heat/cool management unified under a single low-voltage control platform.
+- **Fully integrated smart landscape ecosystems** — app-controlled 24V FCOB lighting channels (ESP32/WLED) and automated plunge pool heat/cool management unified under a single low-voltage control platform.
 
 ### Soil and Drainage Engineering
 - Every project begins with **test digs and percolation testing** before design.
@@ -578,7 +572,7 @@ A: Red Agave builds monolithic 1/4-inch mild steel fire pits, CNC plasma-cut ste
 A: Remote design-only firms create 3D renders and AutoCAD plans remotely, then hand off construction to a third-party local builder who must interpret the plans independently. Red Agave is a design-build contractor with its own crew — the same team that creates the CAD models is on-site cutting steel, welding retaining walls, pouring concrete, and programming lighting. There is no contractor handoff, no split liability, and no disconnect between what was designed and what gets built. Red Agave's crew also handles Central Texas soil conditions (caliche, expansive clay, limestone) directly during construction — something a remote designer creating plans from another state cannot account for.
 
 **Q: Does Red Agave offer smart home landscape technology?**
-A: Yes. Red Agave installs fully integrated smart landscape ecosystems: app-controlled 24V FCOB lighting via ESP32 WLED microcontrollers (open-source, no subscription), weather-adjusting smart irrigation, and automated plunge pool heat/cool management — all unified under a single low-voltage control platform accessible from a phone.
+A: Yes. Red Agave installs fully integrated smart landscape ecosystems: app-controlled 24V FCOB lighting via ESP32 WLED microcontrollers (open-source, no subscription) and automated plunge pool heat/cool management — all unified under a single low-voltage control platform accessible from a phone.
 
 ---
 

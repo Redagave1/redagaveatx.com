@@ -181,7 +181,7 @@ S += sec("Designed for Austin", "What Do Austin Sites Change in a Design?", f"""
       <tr><td>Expansive clay</td><td>A deeper compacted base under every slab, grading that moves water away from the house, and planting beds built up with amended soil</td></tr>
       <tr><td>Thin soil over limestone or caliche</td><td>Test holes before the planting plan, raised steel beds where roots need depth, and plants that take alkaline soil</td></tr>
       <tr><td>Protected trees</td><td>The layout works around them. In Austin a tree 19 inches or more in diameter, measured 4.5 feet above the ground, is protected, and removing it takes a city permit (<a href="https://www.austintexas.gov/page/tree-reviews-and-permitting" {EXT}>City Arborist</a>).</td></tr>
-      <tr><td>Watering limits</td><td>Drought-tolerant plants on drip irrigation, with lawn only where it gets used. Under Austin Water's Conservation Stage rules, automatic irrigation systems run one day a week, and hose-end sprinklers and drip irrigation run two (<a href="https://www.austintexas.gov/water/find-your-watering-day" {EXT}>Austin Water</a>).</td></tr>
+      <tr><td>Watering limits</td><td>Drought-tolerant plants, with lawn only where it gets used. Under Austin Water's Conservation Stage rules, automatic irrigation systems run one day a week, and hose-end sprinklers and drip irrigation run two (<a href="https://www.austintexas.gov/water/find-your-watering-day" {EXT}>Austin Water</a>).</td></tr>
       <tr><td>Deer</td><td>A deer-resistant planting palette in west Austin and the Hill Country</td></tr>
       <tr><td>Summer heat</td><td>Plants that hold up in a 100&deg;F summer, and surfaces like travertine that stay cooler underfoot</td></tr>
       </tbody></table>
